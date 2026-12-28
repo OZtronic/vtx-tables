@@ -21,17 +21,65 @@ i pobierasz plik JSON gotowy do wgrania w konfiguratorze Betaflight.
 
 ## Modele w indeksie
 
-| Model (nazwa z obudowy) | Protokół | Pasma | Moce | Źródło |
-|---|---|---|---|---|
-| JHEMCU RuiBet VTX20-600 | IRC Tramp | A/B/E/F/R (40 kanałów) | 25/100/200/400/600 mW | oficjalne repo producenta jhemcu/FC-ESC-Firmware |
-| TBS Unify Pro32 HV | SmartAudio | A/B/E/F/R (40 kanałów) | 25/100/400/1000 mW | Jackjan4/betaflight-vtx-tables |
-| TBS Unify Pro32 Nano 5G8 | SmartAudio | A/B/E/F/R (40 kanałów) | 25/100/400 mW | Jackjan4/betaflight-vtx-tables |
-| TBS Unify EVO | SmartAudio | A/B/E/F/R (40 kanałów) | 25/100/400/800 mW | Jackjan4/betaflight-vtx-tables |
-| TBS Unify Pro 5G8 HV Race 2 | SmartAudio | A/B/E/F/R (40 kanałów) | 25/100/400 mW | Jackjan4/betaflight-vtx-tables |
-| AKK FX3 Ultimate | SmartAudio | A/B/E/F/R (40 kanałów) | 25/200/400/600 mW | Jackjan4/betaflight-vtx-tables |
-| Eachine TX805 | SmartAudio | A/B/E/F/R (40 kanałów) | 25/200/600/800 mW | Jackjan4/betaflight-vtx-tables |
-| Eachine TX805S | SmartAudio | A/B/E/F/R (40 kanałów) | 25/500/1000/1600 mW | Jackjan4/betaflight-vtx-tables |
-| T-Motor FT200 | SmartAudio | A/B/E/F/R (40 kanałów) | 25/50/200/500 mW | Jackjan4/betaflight-vtx-tables |
+**AKK**
+
+- [AKK FX3 Ultimate](https://oztronic.github.io/vtx-tables/model/akk-fx3-ultimate.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/200/400/600 mW
+- [AKK Race Ranger 1.6W](https://oztronic.github.io/vtx-tables/model/akk-race-ranger.html) — SmartAudio · 5 pasm · 40 kanałów · moce 200/400/800/1600 mW
+
+**Eachine**
+
+- [Eachine TX805](https://oztronic.github.io/vtx-tables/model/eachine-tx805.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/200/600/800 mW
+- [Eachine TX805S](https://oztronic.github.io/vtx-tables/model/eachine-tx805s.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/500/1000/1600 mW
+
+**GEPRC**
+
+- [GEPRC MATEN 1.2G 5W VTX PRO](https://oztronic.github.io/vtx-tables/model/geprc-maten-1-2g-5w-pro.html) — IRC Tramp · 2 pasm · 16 kanałów · moce 25/400/800/5000 mW
+- [GEPRC MATEN 5.8G 10W VTX PRO](https://oztronic.github.io/vtx-tables/model/geprc-maten-10w-pro.html) — IRC Tramp · 8 pasm · 64 kanałów · moce 25/2500/5000/10000 mW
+
+**iFlight**
+
+- [iFlight SucceX Force](https://oztronic.github.io/vtx-tables/model/iflight-succex-force.html) — IRC Tramp · 5 pasm · 40 kanałów · moce 25/100/400/800 mW
+
+**ImmersionRC**
+
+- [ImmersionRC Tramp HV](https://oztronic.github.io/vtx-tables/model/immersionrc-tramp-hv.html) — IRC Tramp · 5 pasm · 40 kanałów · moce 25/100/200/400/600 mW
+
+**JHEMCU**
+
+- [JHEMCU RuiBet VTX20-600](https://oztronic.github.io/vtx-tables/model/jhemcu-vtx20-600.html) — IRC Tramp · 5 pasm · 40 kanałów · moce 25/100/200/400/600 mW
+- [JHEMCU VTX16-400](https://oztronic.github.io/vtx-tables/model/jhemcu-vtx16-400.html) — IRC Tramp · 5 pasm · 40 kanałów · moce 25/100/200/300/400 mW
+- [JHEMCU VTX30-800](https://oztronic.github.io/vtx-tables/model/jhemcu-vtx30-800.html) — IRC Tramp · 5 pasm · 40 kanałów · moce 25/100/200/400/800 mW
+
+**Matek**
+
+- [Matek VTX-1G3SE](https://oztronic.github.io/vtx-tables/model/matek-vtx-1g3se.html) — IRC Tramp · 2 pasm · 16 kanałów · moce 25/200/800 mW
+
+**RDQ (RaceDayQuads)**
+
+- [RDQ Mach 3](https://oztronic.github.io/vtx-tables/model/rdq-mach3.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/200/600/1000 mW
+
+**RushFPV**
+
+- [Rush Tank Solo](https://oztronic.github.io/vtx-tables/model/rush-tank-solo.html) — SmartAudio · 6 pasm · 48 kanałów · moce 25/400/800/MAX mW
+- [Rush Tiny Tank](https://oztronic.github.io/vtx-tables/model/rush-tiny-tank.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/200/350 mW
+
+**SpeedyBee**
+
+- [SpeedyBee TX1600 Ultra](https://oztronic.github.io/vtx-tables/model/speedybee-tx1600-ultra.html) — IRC Tramp · 6 pasm · 48 kanałów · moce 25/200/800/MAX mW
+- [SpeedyBee TX800](https://oztronic.github.io/vtx-tables/model/speedybee-tx800.html) — IRC Tramp · 5 pasm · 40 kanałów · moce 25/200/400/800 mW
+
+**T-Motor**
+
+- [T-Motor FT200](https://oztronic.github.io/vtx-tables/model/t-motor-ft200.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/50/200/500 mW
+
+**Team BlackSheep**
+
+- [TBS Unify EVO](https://oztronic.github.io/vtx-tables/model/tbs-unify-evo.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/400/800 mW
+- [TBS Unify Pro 5G8 HV Race 2](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro-5g8-hv-race2.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/400 mW
+- [TBS Unify Pro 5G8 V3](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro-5g8-v3.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/200/500/800 mW
+- [TBS Unify Pro32 HV](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro32-hv.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/400/1000 mW
+- [TBS Unify Pro32 Nano 5G8](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro32-nano.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/400 mW
+
 
 Wszystkie tabele zweryfikowano 2026-12-28.
 
@@ -51,7 +99,9 @@ Tabel niespełniających zasad **nie poprawiamy ręcznie** —
 odrzucamy je z powrotem do źródła. Przykład z pierwszej
 weryfikacji: cała rodzina Rush Tank miała w źródle literówkę
 (pasmo B, kanał 5: 5999 MHz zamiast kanonicznych 5809 MHz),
-więc żaden model Rush nie jest na razie w indeksie.
+więc modele Rush weszły do indeksu dopiero później,
+po weryfikacji z czystych źródeł (manual producenta
+i oficjalny preset Betaflight).
 
 Uwaga o formacie: w tabelach SmartAudio pole `value` to
 indeks poziomu (SA 2.0) albo dBm (SA 2.1) — właściwa moc
