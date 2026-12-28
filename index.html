@@ -27,6 +27,8 @@ a{color:#1f7a9e}
 .langbar button{background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.55);font-weight:700;padding:6px 18px;border-radius:10px}
 .langbar button.on{background:#fff;color:#1f5f7e;border-color:#fff}
 input[type=search]{font-size:16px;padding:10px 12px;border-radius:8px;border:1px solid #c9d2da;width:100%;box-sizing:border-box;margin:4px 0 10px}
+.pasmo{font-size:19px;font-weight:800;color:#16222e;margin:18px 0 4px;padding-bottom:5px;border-bottom:3px solid #1f7a9e}
+.pasmo:first-child{margin-top:4px}
 .firma{font-size:12.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#1f5f7e;margin:14px 0 7px;padding-bottom:3px;border-bottom:2px solid #e3e8ec}
 .firma:first-child{margin-top:2px}
 .siatka{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;margin:2px 0 10px}
@@ -168,38 +170,62 @@ function warianty(m){
   if(m.file_lbt)v.push({k:'file_lbt',etyk:'LBT (EU)'});
   return v;
 }
+function pasmoZ(freqs){
+  var mx=Math.max.apply(null,freqs);
+  if(mx<=1000)return{klucz:900,etyk:'900 MHz'};
+  if(mx<=1500)return{klucz:1200,etyk:'1.2 GHz'};
+  if(mx<=2600)return{klucz:2400,etyk:'2.4 GHz'};
+  if(mx<=3600)return{klucz:3300,etyk:'3.3 GHz'};
+  if(mx<=6100)return{klucz:5800,etyk:'5.8 GHz'};
+  return{klucz:mx,etyk:(Math.round(mx/100)/10)+' GHz'};
+}
 function rysujListe(){
   var d=document.getElementById('lista');if(!d)return;
   var q=(document.getElementById('szukaj').value||'').toLowerCase();
-  var firmy={};
+  var sekcje={},bwPas=[];
   indeks.forEach(function(m){
     if(q&&m.model.toLowerCase().indexOf(q)<0&&m.manufacturer.toLowerCase().indexOf(q)<0)return;
-    (firmy[m.manufacturer]=firmy[m.manufacturer]||[]).push(m);
+    var p=m._pasmo||{klucz:5800,etyk:'5.8 GHz'};
+    var s=sekcje[p.klucz]=sekcje[p.klucz]||{etyk:p.etyk,firmy:{}};
+    (s.firmy[m.manufacturer]=s.firmy[m.manufacturer]||[]).push(m);
   });
   bezw.forEach(function(b){
     if(q&&b.model.toLowerCase().indexOf(q)<0&&b.firma.toLowerCase().indexOf(q)<0)return;
-    (firmy[b.firma]=firmy[b.firma]||[]).push({_bw:b});
+    bwPas.push(b);
   });
-  var nazwy=Object.keys(firmy).sort(function(a,b){return a.localeCompare(b);});
+  if(bwPas.length){
+    // Modele bez tabeli nie maja zakresu czestotliwosci — trafiaja do sekcji 5.8 GHz
+    // (jedyny taki wpis, TS832, to nadajnik 5.8 GHz; inny przypadek wymagalby znacznika pasma w bez-wsparcia.json).
+    var klucze0=Object.keys(sekcje);
+    var cel=sekcje[5800]||(klucze0.length?sekcje[Math.max.apply(null,klucze0)]:null);
+    if(!cel){cel=sekcje[5800]={etyk:'5.8 GHz',firmy:{}};}
+    bwPas.forEach(function(b){(cel.firmy[b.firma]=cel.firmy[b.firma]||[]).push({_bw:b});});
+  }
+  var klucze=Object.keys(sekcje).sort(function(a,b){return b-a;});
   var h='';
-  nazwy.forEach(function(f){
-    h+='<div class="firma">'+escHtml(f)+'</div><div class="siatka">';
-    firmy[f].sort(function(a,b){return (a._bw?a._bw.model:a.model).localeCompare(b._bw?b._bw.model:b.model);}).forEach(function(m){
-      if(m._bw){
-        var b=m._bw,bi=bezw.indexOf(b),onb=otwarte&&wybranyBw===b;
-        h+='<button type="button" id="kaf-bw'+bi+'" class="kaf bw'+(onb?' on':'')+'" onclick="wybierzBw('+bi+')">';
-        h+='<span class="nm">'+escHtml(b.model)+'</span> <span class="pill bw">'+L('tagBw')+'</span>';
-        h+='<div class="mt">'+L('noBfT')+'</div>';
+  klucze.forEach(function(k){
+    var s=sekcje[k];
+    h+='<div class="pasmo">'+escHtml(s.etyk)+'</div>';
+    var nazwy=Object.keys(s.firmy).sort(function(a,b){return a.localeCompare(b);});
+    nazwy.forEach(function(f){
+      h+='<div class="firma">'+escHtml(f)+'</div><div class="siatka">';
+      s.firmy[f].sort(function(a,b){return (a._bw?a._bw.model:a.model).localeCompare(b._bw?b._bw.model:b.model);}).forEach(function(m){
+        if(m._bw){
+          var b=m._bw,bi=bezw.indexOf(b),onb=otwarte&&wybranyBw===b;
+          h+='<button type="button" id="kaf-bw'+bi+'" class="kaf bw'+(onb?' on':'')+'" onclick="wybierzBw('+bi+')">';
+          h+='<span class="nm">'+escHtml(b.model)+'</span> <span class="pill bw">'+L('tagBw')+'</span>';
+          h+='<div class="mt">'+L('noBfT')+'</div>';
+          h+='</button>';
+          return;
+        }
+        var on=otwarte&&wybrany&&wybrany.id===m.id;
+        h+='<button type="button" id="kaf-'+m.id+'" class="kaf'+(on?' on':'')+'" onclick="wybierz(\''+m.id+'\')">';
+        h+='<span class="nm">'+escHtml(m.model)+'</span> <span class="pill">'+escHtml(m.protocol)+'</span>';
+        h+='<div class="mt">'+m.bands+' '+L('bands')+' · '+m.channels+' '+L('channels')+' · '+m.powers_mw.join('/')+' mW</div>';
         h+='</button>';
-        return;
-      }
-      var on=otwarte&&wybrany&&wybrany.id===m.id;
-      h+='<button type="button" id="kaf-'+m.id+'" class="kaf'+(on?' on':'')+'" onclick="wybierz(\''+m.id+'\')">';
-      h+='<span class="nm">'+escHtml(m.model)+'</span> <span class="pill">'+escHtml(m.protocol)+'</span>';
-      h+='<div class="mt">'+m.bands+' '+L('bands')+' · '+m.channels+' '+L('channels')+' · '+m.powers_mw.join('/')+' mW</div>';
-      h+='</button>';
+      });
+      h+='</div>';
     });
-    h+='</div>';
   });
   d.innerHTML=h||('<p class="hint">'+L('noMatch')+'</p>');
   wstawRozwiniecie();
@@ -292,8 +318,14 @@ function tabelaHtml(){
 document.getElementById('szukaj').addEventListener('input',rysujListe);
 fetch('bez-wsparcia.json').then(function(r){return r.json();}).then(function(d){bezw=d;}).catch(function(){bezw=[];}).then(function(){
 fetch('index.json').then(function(r){return r.json();}).then(function(d){
-  indeks=d;applyLang();
-}).catch(function(){
+  indeks=d;
+  return Promise.all(indeks.map(function(m){
+    return fetch(m.file).then(function(r){return r.json();}).then(function(t){
+      var f=[];t.vtx_table.bands_list.forEach(function(b){f=f.concat(b.frequencies);});
+      m._pasmo=pasmoZ(f);
+    }).catch(function(){m._pasmo={klucz:5800,etyk:'5.8 GHz'};});
+  }));
+}).then(function(){applyLang();}).catch(function(){
   document.getElementById('lista').innerHTML='<p class="err">'+L('loadErr')+'</p>';
   applyLang();
 });
