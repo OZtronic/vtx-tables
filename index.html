@@ -32,6 +32,9 @@ input[type=search]{font-size:16px;padding:10px 12px;border-radius:8px;border:1px
 .kaf{display:block;width:100%;text-align:left;background:#f7fafc;border:1px solid #dde4ea;border-radius:12px;padding:12px 14px;margin:0;cursor:pointer}
 .kaf:hover{border-color:#1f7a9e}
 .kaf.on{border-color:#1f7a9e;background:#e9f6f2;box-shadow:0 2px 8px rgba(31,122,158,.18)}
+.kaf.bw{border-style:dashed;background:#eef0f2}
+.kaf.bw .nm{color:#5a6a76}
+.pill.bw{background:#dfe3e6;color:#5a6a76}
 .kaf .nm{font-size:16px;font-weight:800;color:#16222e}
 .kaf .mt{color:#6a7683;font-size:13px;margin-top:3px;line-height:1.5}
 .rozwin{grid-column:1/-1;background:#fff;border:1px solid #1f7a9e;border-radius:12px;padding:8px 14px 12px;box-shadow:0 2px 8px rgba(31,122,158,.14)}
@@ -103,7 +106,8 @@ variantWarn:'Wybór regionu nie zmienia nadajnika — tabela musi pasować do we
 missingT:'Brakuje Twojego modelu?',missing:'Zgłoś go w',missing2:'albo komentarzem na kanale',
 missing3:'— dopiszemy model po weryfikacji tabeli z dwóch niezależnych źródeł. Do tego czasu wgraj tabelę ręcznie w Betaflight.',
 supportT:'Wsparcie',support:'FCbridge i CamTrigger to darmowe projekty hobbystyczne. Jeśli Ci się przydają, możesz postawić nam kawę:',
-foot:'Tabele pochodzą ze źródeł podanych przy każdym modelu i są zebrane jako dane konfiguracyjne dla użytkowników.'},
+foot:'Tabele pochodzą ze źródeł podanych przy każdym modelu i są zebrane jako dane konfiguracyjne dla użytkowników.',
+noBfT:'Brak wsparcia dla tabel Betaflight',tagBw:'brak tabel Betaflight',manualT:'Manual producenta',manualOpen:'otwórz manual',manualBrak:'Brak zweryfikowanego linku od producenta.'},
 en:{title:'VTX Tables',subtitle:'Verified video transmitter band and power tables',
 introT:'The FCbridge project library',
 intro:'This is the VTX table library of the FCbridge project. The FCbridge panel downloads the table of the model you pick from here and loads it into the flight controller. Here you can preview every table and download its file — the same file FCbridge and the Betaflight configurator load. Every table is verified before it is added; the firmware never guesses.',
@@ -118,7 +122,8 @@ variantWarn:'Picking a region does not change your transmitter — the table mus
 missingT:'Your model is missing?',missing:'Report it in',missing2:'or as a comment on the',
 missing3:'channel — we will add the model after verifying its table from two independent sources. Until then, load the table manually in Betaflight.',
 supportT:'Support',support:'FCbridge and CamTrigger are free hobby projects. If they help you, you can buy us a coffee:',
-foot:'The tables come from the sources listed with each model and are collected as configuration data for users.'},
+foot:'The tables come from the sources listed with each model and are collected as configuration data for users.',
+noBfT:'No Betaflight table support',tagBw:'no Betaflight tables',manualT:"Manufacturer's manual",manualOpen:'open the manual',manualBrak:'No verified link from the manufacturer.'},
 de:{title:'VTX-Tabellen',subtitle:'Geprüfte Band- und Leistungstabellen für Videosender',
 introT:'Die Bibliothek des FCbridge-Projekts',
 intro:'Das ist die VTX-Tabellenbibliothek des FCbridge-Projekts. Das FCbridge-Panel lädt die Tabelle deines Modells von hier und spielt sie in den Flugcontroller. Hier kannst du jede Tabelle ansehen und ihre Datei herunterladen — dieselbe Datei, die FCbridge und der Betaflight-Konfigurator laden. Jede Tabelle wird vor dem Hinzufügen geprüft; die Firmware rät nie.',
@@ -133,11 +138,12 @@ variantWarn:'Die Regionswahl ändert deinen Sender nicht — die Tabelle muss zu
 missingT:'Dein Modell fehlt?',missing:'Melde es in den',missing2:'oder als Kommentar auf dem Kanal',
 missing3:'— wir ergänzen das Modell, nachdem wir die Tabelle aus zwei unabhängigen Quellen geprüft haben. Bis dahin lade die Tabelle von Hand in Betaflight.',
 supportT:'Unterstützung',support:'FCbridge und CamTrigger sind kostenlose Hobbyprojekte. Wenn sie dir helfen, kannst du uns einen Kaffee spendieren:',
-foot:'Die Tabellen stammen aus den bei jedem Modell angegebenen Quellen und sind als Konfigurationsdaten für Nutzer gesammelt.'}
+foot:'Die Tabellen stammen aus den bei jedem Modell angegebenen Quellen und sind als Konfigurationsdaten für Nutzer gesammelt.',
+noBfT:'Keine Unterstützung für Betaflight-Tabellen',tagBw:'keine Betaflight-Tabellen',manualT:'Hersteller-Handbuch',manualOpen:'Handbuch öffnen',manualBrak:'Kein geprüfter Link vom Hersteller.'}
 };
 var lang=localStorage.getItem('vtxweb-lang')||'pl';
 if(!T[lang])lang='pl';
-var indeks=[],wybrany=null,wariant='file',otwarte=false,stanTab='ok';
+var indeks=[],bezw=[],wybrany=null,wybranyBw=null,wariant='file',otwarte=false,stanTab='ok';
 function L(k){return T[lang][k];}
 function escHtml(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function setLang(l){lang=l;localStorage.setItem('vtxweb-lang',l);applyLang();}
@@ -168,11 +174,23 @@ function rysujListe(){
     if(q&&m.model.toLowerCase().indexOf(q)<0&&m.manufacturer.toLowerCase().indexOf(q)<0)return;
     (firmy[m.manufacturer]=firmy[m.manufacturer]||[]).push(m);
   });
+  bezw.forEach(function(b){
+    if(q&&b.model.toLowerCase().indexOf(q)<0&&b.firma.toLowerCase().indexOf(q)<0)return;
+    (firmy[b.firma]=firmy[b.firma]||[]).push({_bw:b});
+  });
   var nazwy=Object.keys(firmy).sort(function(a,b){return a.localeCompare(b);});
   var h='';
   nazwy.forEach(function(f){
     h+='<div class="firma">'+escHtml(f)+'</div><div class="siatka">';
-    firmy[f].sort(function(a,b){return a.model.localeCompare(b.model);}).forEach(function(m){
+    firmy[f].sort(function(a,b){return (a._bw?a._bw.model:a.model).localeCompare(b._bw?b._bw.model:b.model);}).forEach(function(m){
+      if(m._bw){
+        var b=m._bw,bi=bezw.indexOf(b),onb=otwarte&&wybranyBw===b;
+        h+='<button type="button" id="kaf-bw'+bi+'" class="kaf bw'+(onb?' on':'')+'" onclick="wybierzBw('+bi+')">';
+        h+='<span class="nm">'+escHtml(b.model)+'</span> <span class="pill bw">'+L('tagBw')+'</span>';
+        h+='<div class="mt">'+L('noBfT')+'</div>';
+        h+='</button>';
+        return;
+      }
       var on=otwarte&&wybrany&&wybrany.id===m.id;
       h+='<button type="button" id="kaf-'+m.id+'" class="kaf'+(on?' on':'')+'" onclick="wybierz(\''+m.id+'\')">';
       h+='<span class="nm">'+escHtml(m.model)+'</span> <span class="pill">'+escHtml(m.protocol)+'</span>';
@@ -185,24 +203,46 @@ function rysujListe(){
   wstawRozwiniecie();
 }
 function wstawRozwiniecie(){
-  if(!otwarte||!wybrany)return;
-  var kaf=document.getElementById('kaf-'+wybrany.id);
+  if(!otwarte)return;
+  var kaf=null;
+  if(wybranyBw)kaf=document.getElementById('kaf-bw'+bezw.indexOf(wybranyBw));
+  else if(wybrany)kaf=document.getElementById('kaf-'+wybrany.id);
   if(!kaf)return;
   var div=document.createElement('div');
   div.className='rozwin';div.id='rozwin';
-  if(stanTab==='laduje')div.innerHTML='<p class="hint">'+L('loading')+'</p>';
+  if(wybranyBw)div.innerHTML=bwHtml();
+  else if(stanTab==='laduje')div.innerHTML='<p class="hint">'+L('loading')+'</p>';
   else if(stanTab==='blad')div.innerHTML='<p class="err">'+L('loadErr')+'</p>';
   else div.innerHTML=tabelaHtml();
   kaf.after(div);
 }
 function wybierz(id){
-  if(otwarte&&wybrany&&wybrany.id===id){otwarte=false;rysujListe();return;}
+  if(otwarte&&wybrany&&wybrany.id===id){otwarte=false;wybranyBw=null;rysujListe();return;}
+  wybranyBw=null;
   indeks.forEach(function(m){if(m.id===id)wybrany=m;});
   if(!wybrany)return;
   otwarte=true;
   wariant=warianty(wybrany)[0].k;
   if(wybrany._tabela&&wybrany._plik===wybrany[wariant]){stanTab='ok';rysujListe();}
   else{stanTab='laduje';rysujListe();pobierzTabele();}
+}
+function wybierzBw(i){
+  if(otwarte&&wybranyBw===bezw[i]){otwarte=false;wybranyBw=null;rysujListe();return;}
+  wybrany=null;wybranyBw=bezw[i];otwarte=true;rysujListe();
+}
+function manualLinia(m){
+  if(m&&m.manual)return '<b>'+L('manualT')+':</b> <a href="'+escHtml(m.manual)+'" target="_blank" rel="noopener">'+L('manualOpen')+'</a>';
+  return '<b>'+L('manualT')+':</b> '+L('manualBrak');
+}
+function bwHtml(){
+  var b=wybranyBw;if(!b)return '';
+  var h='<div style="padding-top:2px">';
+  h+='<div style="font-size:15.5px;font-weight:800;margin-bottom:4px">'+escHtml(b.model)+'</div>';
+  h+='<p style="margin:6px 0"><b>'+L('noBfT')+'</b></p>';
+  h+='<p style="margin:6px 0;line-height:1.5">'+escHtml(b.powod[lang]||b.powod.pl)+'</p>';
+  h+='<div class="meta">'+manualLinia(b)+'</div>';
+  h+='</div>';
+  return h;
 }
 function pobierzTabele(){
   var m=wybrany,plik=m[wariant];
@@ -243,16 +283,18 @@ function tabelaHtml(){
   h+='</div>';
   h+='<p style="margin-top:14px"><a class="dbtn" href="'+escHtml(wybrany[wariant])+'" download="'+escHtml(wybrany[wariant])+'">'+L('download')+'</a></p>';
   h+='<p class="hint">'+L('dlNote')+'</p>';
-  h+='<div class="meta"><b>'+L('protocol')+':</b> '+escHtml(wybrany.protocol)+' · <b>'+L('verified')+':</b> '+escHtml(wybrany.verified)+'<br><b>'+L('source')+':</b> '+escHtml(wybrany.source)+'</div>';
+  h+='<div class="meta"><b>'+L('protocol')+':</b> '+escHtml(wybrany.protocol)+' · <b>'+L('verified')+':</b> '+escHtml(wybrany.verified)+'<br><b>'+L('source')+':</b> '+escHtml(wybrany.source)+'<br>'+manualLinia(wybrany)+'</div>';
   h+='</div>';
   return h;
 }
 document.getElementById('szukaj').addEventListener('input',rysujListe);
+fetch('bez-wsparcia.json').then(function(r){return r.json();}).then(function(d){bezw=d;}).catch(function(){bezw=[];}).then(function(){
 fetch('index.json').then(function(r){return r.json();}).then(function(d){
   indeks=d;applyLang();
 }).catch(function(){
   document.getElementById('lista').innerHTML='<p class="err">'+L('loadErr')+'</p>';
   applyLang();
+});
 });
 </script>
 </body>

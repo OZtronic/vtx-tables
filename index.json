@@ -177,7 +177,8 @@
     ],
     "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/immersionrc/irc-tramp-hv-global.json); siatki częstotliwości zgodne cyfra w cyfrę z oficjalną instrukcją ImmersionRC Tramp HV (International Rev 1.2), drabinka mocy 25/100/200/400/600 mW zgodna z dokumentacją Betaflight dla Tramp HV",
     "status": "zweryfikowana",
-    "verified": "2026-12-28"
+    "verified": "2026-12-28",
+    "manual": "https://myosuploads3.banggood.com/products/20190604/20190604032312TrampHVInstructionManualEnglishv1.2.pdf"
   },
   {
     "id": "jhemcu-vtx30-800",
@@ -252,5 +253,61 @@
     "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (sekcja TBS Unify Pro V3, SA 2.0); zgodna cyfra w cyfrę z niezależną kopią fpv-db.com",
     "status": "zweryfikowana",
     "verified": "2026-12-28"
+  },
+  {
+    "id": "akk-race-ranger",
+    "model": "AKK Race Ranger 1.6W",
+    "manufacturer": "AKK",
+    "protocol": "SmartAudio",
+    "file": "akk-race-ranger.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      200,
+      400,
+      800,
+      1600
+    ],
+    "source": "oficjalny dokument producenta „AKK VTX Table” (wariant „AKK Race Ranger VTX Table (International Version)”); tabela zgodna cyfra w cyfrę z niezależną kopią vtx.p12s.ru; sprzedawcy potwierdzają wersję International 200/400/800/1600 mW",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "iflight-succex-force",
+    "model": "iFlight SucceX Force",
+    "manufacturer": "iFlight",
+    "protocol": "IRC Tramp",
+    "file": "iflight-succex-force.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      100,
+      400,
+      800
+    ],
+    "source": "struktura i pary Tramp (25/100/400/600→800) z oficjalnego pliku JSON iFlight; pełne pasmo E z oficjalnego manuala producenta (pełna tabela RF); pary mocy zgodne z materiałami iFlight u sprzedawców (GetFPV i in.)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28",
+    "manual": "http://myosuploads3.banggood.com/products/20200601/20200601222115Force800mWVTXManual.pdf"
+  },
+  {
+    "id": "speedybee-tx800",
+    "model": "SpeedyBee TX800",
+    "manufacturer": "SpeedyBee",
+    "protocol": "IRC Tramp",
+    "file": "speedybee-tx800.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      200,
+      400,
+      800
+    ],
+    "source": "manual producenta: pełna siatka A/B/E/F/R i cztery stopnie mocy 25/200/400/800 mW; siatka zgodna cyfra w cyfrę z tabelą w recenzji Oscara Lianga (oscarliang.com/speedybee-tx800); pary Tramp 25/200/400/600→etykiety 25/200/400/800 z oficjalnego pliku JSON producenta (wariant USA, bez zduplikowanego piątego poziomu) i reprodukcji tabeli producenta u sprzedawcy",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28",
+    "manual": "https://www.greathobbies.com/manuals/s/spb/spbtx800_manual.pdf"
   }
 ]

@@ -1,0 +1,11 @@
+[
+  {
+    "firma": "Eachine",
+    "model": "TS832 48CH",
+    "powod": {
+      "pl": "Brak protokołu SmartAudio i IRC Tramp — kanały i moc ustawia się przełącznikami DIP i przyciskiem na nadajniku, więc nie istnieje tabela, którą Betaflight mógłby wgrać.",
+      "en": "No SmartAudio or IRC Tramp protocol — channels and power are set with DIP switches and a button on the transmitter, so there is no table Betaflight could load.",
+      "de": "Kein SmartAudio- und kein IRC-Tramp-Protokoll — Kanäle und Leistung werden per DIP-Schalter und Taste am Sender eingestellt, daher gibt es keine Tabelle, die Betaflight laden könnte."
+    }
+  }
+]
