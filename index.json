@@ -345,5 +345,40 @@
     "source": "oficjalny manual producenta „TANK SOLO 5.8GHz VTX USER MANUAL” (wydruk: siatka 48CH z pasmem LowRace, B5 = 5809 MHz, drabinka PIT/25/400/800/MAX) zgodny cyfra w cyfrę z opcją „Tank Solo” i opcją 48CH oficjalnego presetu Betaflight (betaflight/firmware-presets, presets/4.3/vtx/rush_sa2.1_vtx_tables.txt: wartości SA 14/26/29/32, etykiety 25/400/800/MAX)",
     "status": "zweryfikowana",
     "verified": "2026-12-28"
+  },
+  {
+    "id": "matek-vtx-1g3se",
+    "model": "Matek VTX-1G3SE",
+    "manufacturer": "Matek",
+    "protocol": "IRC Tramp",
+    "file": "matek-vtx-1g3se.json",
+    "bands": 2,
+    "channels": 16,
+    "powers_mw": [
+      25,
+      200,
+      800
+    ],
+    "source": "oficjalny manual producenta Matek (VTX-1G3SE: 9CH INTL 1080/1120/1160/1200/1240/1280/1320/1360/1258 MHz, moce PIT/25/200/800 mW, sterowanie CMS przez wariant protokołu Tramp dla 1.3G) oraz blok CLI producenta (vtxtable bands 2, channels 8; 1G3_A: 1080 1120 1160 1200 1240 1280 1320 1360; 1G3_B: 1080 1120 1160 1200 1258 1280 1320 1360; powervalues 25 200 800) powielony identycznie przez niezależnych sprzedawców (DefianceRC, MercadoRC, Team Legit, RisingSunFPV, FlyingRobot)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "speedybee-tx1600-ultra",
+    "model": "SpeedyBee TX1600 Ultra",
+    "manufacturer": "SpeedyBee",
+    "protocol": "IRC Tramp",
+    "file": "speedybee-tx1600-ultra.json",
+    "bands": 6,
+    "channels": 48,
+    "powers_mw": [
+      25,
+      200,
+      800,
+      "MAX"
+    ],
+    "source": "oficjalny plik JSON producenta SpeedyBee-TX-ULTRA(USA).json (artykuł „TX1600 VTX table” na support.speedybee.cn; 6 pasm A/B/E/F/R/LowRace, wartości Tramp 25/100/200/500, etykiety 25/200/800/MAX) zgodny cyfra w cyfrę z tabelą CLI w niezależnej recenzji Oscara Lianga (oscarliang.com/speedybee-tx1600-ultra-vtx); etykieta „25” bez końcowej spacji (w pliku producenta „25 ” — normalizacja zapisu jak przy SucceX Force); wariant CE producenta ma etykietę „1W6” i nie wchodzi",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
   }
 ]
