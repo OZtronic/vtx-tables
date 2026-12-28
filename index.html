@@ -221,6 +221,10 @@ input[type=search]{font-size:16px;padding:10px 12px;border-radius:8px;border:1px
 .pasmo:first-child{margin-top:4px}
 .firma{font-size:12.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#1f5f7e;margin:14px 0 7px;padding-bottom:3px;border-bottom:2px solid #e3e8ec}
 .firma:first-child{margin-top:2px}
+.firmaBtn{display:flex;align-items:center;gap:8px;width:100%;text-align:left;background:none;border:none;border-bottom:2px solid #e3e8ec;border-radius:0;padding:4px 2px 3px;margin:14px 0 7px;font-size:12.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#1f5f7e;cursor:pointer}
+.firmaBtn:hover{color:#159a7d;border-bottom-color:#159a7d}
+.firmaBtn .arr{margin-left:auto;font-size:11px;transition:transform .15s}
+.firmaBtn.on .arr{transform:rotate(90deg)}
 .siatka{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;margin:2px 0 10px}
 .kaf{display:block;width:100%;text-align:left;background:#f7fafc;border:1px solid #dde4ea;border-radius:12px;padding:12px 14px;margin:0;cursor:pointer}
 .kaf:hover{border-color:#1f7a9e}
@@ -269,7 +273,7 @@ footer{max-width:860px;margin:0 auto;padding:0 12px 26px;text-align:center;color
 <div class="card">
 <h2 data-t="pickT">Wybierz model nadajnika</h2>
 <input type="search" id="szukaj" data-tph="searchPh" placeholder="Szukaj modelu, np. Unify albo TX805">
-<p class="hint" data-t="pickHint">Kliknij kafelek modelu — jego tabela rozwinie się pod spodem.</p>
+<p class="hint" data-t="pickHint">Kliknij nazwę marki, aby rozwinąć jej modele. Potem kliknij kafelek modelu — jego tabela rozwinie się pod spodem.</p>
 <div id="lista">
 <div class="pasmo">5.8 GHz</div>
 <div class="firma">AKK</div>
@@ -817,7 +821,7 @@ pl:{title:'Tabele VTX',subtitle:'Zweryfikowane tabele pasm i mocy nadajników wi
 introT:'Baza projektu FCbridge',
 intro:'To jest baza tabel VTX projektu FCbridge. Panel FCbridge pobiera stąd tabelę wybranego modelu i wgrywa ją do kontrolera lotu. Tutaj podejrzysz każdą tabelę i pobierzesz jej plik — ten sam, który wgrywa FCbridge i konfigurator Betaflight. Każda tabela jest zweryfikowana przed dodaniem; firmware nigdy nie zgaduje.',
 pickT:'Wybierz model nadajnika',searchPh:'Szukaj modelu, np. Unify albo TX805',loading:'Ładuję…',
-pickHint:'Kliknij kafelek modelu — jego tabela rozwinie się pod spodem.',
+pickHint:'Kliknij nazwę marki, aby rozwinąć jej modele. Potem kliknij kafelek modelu — jego tabela rozwinie się pod spodem.',
 loadErr:'Nie udało się wczytać bazy. Odśwież stronę.',noMatch:'Brak modeli dla tego zapytania.',
 bands:'pasm',channels:'kanałów',previewT:'Tabela do wgrania',factory:'fabryczne',custom:'własne',
 powers:'Poziomy mocy',download:'Pobierz plik JSON',
@@ -833,7 +837,7 @@ en:{title:'VTX Tables',subtitle:'Verified video transmitter band and power table
 introT:'The FCbridge project library',
 intro:'This is the VTX table library of the FCbridge project. The FCbridge panel downloads the table of the model you pick from here and loads it into the flight controller. Here you can preview every table and download its file — the same file FCbridge and the Betaflight configurator load. Every table is verified before it is added; the firmware never guesses.',
 pickT:'Pick your transmitter model',searchPh:'Search a model, e.g. Unify or TX805',loading:'Loading…',
-pickHint:'Tap a model tile — its table expands right below it.',
+pickHint:'Tap a brand name to expand its models. Then tap a model tile — its table expands right below it.',
 loadErr:'Could not load the library. Refresh the page.',noMatch:'No models match your search.',
 bands:'bands',channels:'channels',previewT:'Table',factory:'factory',custom:'custom',
 powers:'Power levels',download:'Download the JSON file',
@@ -849,7 +853,7 @@ de:{title:'VTX-Tabellen',subtitle:'Geprüfte Band- und Leistungstabellen für Vi
 introT:'Die Bibliothek des FCbridge-Projekts',
 intro:'Das ist die VTX-Tabellenbibliothek des FCbridge-Projekts. Das FCbridge-Panel lädt die Tabelle deines Modells von hier und spielt sie in den Flugcontroller. Hier kannst du jede Tabelle ansehen und ihre Datei herunterladen — dieselbe Datei, die FCbridge und der Betaflight-Konfigurator laden. Jede Tabelle wird vor dem Hinzufügen geprüft; die Firmware rät nie.',
 pickT:'Wähle dein Sendermodell',searchPh:'Modell suchen, z. B. Unify oder TX805',loading:'Lade…',
-pickHint:'Tippe auf eine Modellkachel — die Tabelle klappt direkt darunter auf.',
+pickHint:'Tippe auf einen Markennamen, um seine Modelle zu öffnen. Tippe dann auf eine Modellkachel — die Tabelle klappt direkt darunter auf.',
 loadErr:'Die Bibliothek konnte nicht geladen werden. Lade die Seite neu.',noMatch:'Keine Modelle für diese Suche.',
 bands:'Bänder',channels:'Kanäle',previewT:'Tabelle',factory:'Werksband',custom:'eigen',
 powers:'Leistungsstufen',download:'JSON-Datei herunterladen',
@@ -865,6 +869,7 @@ noBfT:'Keine Unterstützung für Betaflight-Tabellen',tagBw:'keine Betaflight-Ta
 var lang=localStorage.getItem('vtxweb-lang')||'pl';
 if(!T[lang])lang='pl';
 var indeks=[],bezw=[],pelne=[],wybrany=null,wybranyBw=null,wariant='file',otwarte=false,stanTab='ok';
+var otwarteFirmy={},firmyLista=[];
 function L(k){return T[lang][k];}
 function escHtml(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function setLang(l){lang=l;localStorage.setItem('vtxweb-lang',l);applyLang();}
@@ -896,8 +901,14 @@ function pasmoZ(freqs){
   if(mx<=6100)return{klucz:5800,etyk:'5.8 GHz'};
   return{klucz:mx,etyk:(Math.round(mx/100)/10)+' GHz'};
 }
+function przelaczFirme(i){
+  var kluczF=firmyLista[i];if(!kluczF)return;
+  otwarteFirmy[kluczF]=!otwarteFirmy[kluczF];
+  rysujListe();
+}
 function rysujListe(){
   var d=document.getElementById('lista');if(!d)return;
+  firmyLista=[];
   var q=(document.getElementById('szukaj').value||'').toLowerCase();
   var sekcje={},bwPas=[];
   indeks.forEach(function(m){
@@ -925,7 +936,11 @@ function rysujListe(){
     h+='<div class="pasmo">'+escHtml(s.etyk)+'</div>';
     var nazwy=Object.keys(s.firmy).sort(function(a,b){return a.localeCompare(b);});
     nazwy.forEach(function(f){
-      h+='<div class="firma">'+escHtml(f)+'</div><div class="siatka">';
+      var kluczF=k+'|'+f,otwF=q?true:!!otwarteFirmy[kluczF],idxF=firmyLista.length;
+      firmyLista.push(kluczF);
+      h+='<button type="button" class="firmaBtn'+(otwF?' on':'')+'" aria-expanded="'+(otwF?'true':'false')+'" onclick="przelaczFirme('+idxF+')"><span>'+escHtml(f)+'</span> <span class="pill">'+s.firmy[f].length+'</span><span class="arr">&#9656;</span></button>';
+      if(!otwF)return;
+      h+='<div class="siatka">';
       s.firmy[f].sort(function(a,b){return (a._bw?a._bw.model:a.model).localeCompare(b._bw?b._bw.model:b.model);}).forEach(function(m){
         if(m._bw){
           var b=m._bw,bi=bezw.indexOf(b),onb=otwarte&&wybranyBw===b;
