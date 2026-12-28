@@ -31,6 +31,14 @@ input[type=search]{font-size:16px;padding:10px 12px;border-radius:8px;border:1px
 .model.on{border-color:#1f7a9e;background:#e9f6f2;box-shadow:0 2px 8px rgba(31,122,158,.18)}
 .model .nm{font-size:16px;font-weight:800;color:#16222e}
 .model .mt{color:#6a7683;font-size:13px;margin-top:3px;line-height:1.5}
+.uklad{display:flex;gap:18px;align-items:flex-start}
+.bok{flex:0 0 264px;max-height:680px;overflow-y:auto;padding-right:4px}
+.tresc{flex:1;min-width:0}
+.firma{font-size:12.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#1f5f7e;margin:14px 0 7px;padding-bottom:3px;border-bottom:2px solid #e3e8ec}
+.firma:first-child{margin-top:2px}
+.bok .model{padding:9px 11px;margin:0 0 6px}
+.bok .model .nm{font-size:14.5px}
+@media(max-width:760px){.uklad{flex-direction:column}.bok{flex:none;width:100%;max-height:none;overflow:visible;padding-right:0}.tresc{width:100%}}
 .chips{display:flex;flex-wrap:wrap;gap:4px}
 .chip{background:#eef2f5;border:1px solid #dde4ea;border-radius:6px;padding:2px 7px;font-size:13px}
 .bandh{margin:10px 0 3px;font-size:15px}
@@ -49,6 +57,7 @@ footer{max-width:860px;margin:0 auto;padding:0 12px 26px;text-align:center;color
 <div class="langbar">
 <button id="btnPl" type="button" onclick="setLang('pl')">PL</button>
 <button id="btnEn" type="button" onclick="setLang('en')">EN</button>
+<button id="btnDe" type="button" onclick="setLang('de')">DE</button>
 </div>
 </header>
 <main>
@@ -63,8 +72,10 @@ footer{max-width:860px;margin:0 auto;padding:0 12px 26px;text-align:center;color
 <div class="card">
 <h2 data-t="pickT">Wybierz model nadajnika</h2>
 <input type="search" id="szukaj" data-tph="searchPh" placeholder="Szukaj modelu, np. Unify albo TX805">
-<div id="lista"><p class="hint" data-t="loading">Ładuję…</p></div>
-<div id="podglad"></div>
+<div class="uklad">
+<div class="bok" id="lista"><p class="hint" data-t="loading">Ładuję…</p></div>
+<div class="tresc"><div id="podglad"><p class="hint" data-t="pickHint">Wybierz model z listy z boku — tu pojawi się jego tabela.</p></div></div>
+</div>
 </div>
 <div class="card">
 <h2 data-t="missingT">Brakuje Twojego modelu?</h2>
@@ -88,6 +99,7 @@ pl:{title:'Tabele VTX',subtitle:'Zweryfikowane tabele pasm i mocy nadajników wi
 introT:'Baza projektu FCbridge',
 intro:'To jest baza tabel VTX projektu FCbridge. Panel FCbridge pobiera stąd tabelę wybranego modelu i wgrywa ją do kontrolera lotu. Tutaj podejrzysz każdą tabelę i pobierzesz jej plik — ten sam, który wgrywa FCbridge i konfigurator Betaflight. Każda tabela jest zweryfikowana przed dodaniem; firmware nigdy nie zgaduje.',
 pickT:'Wybierz model nadajnika',searchPh:'Szukaj modelu, np. Unify albo TX805',loading:'Ładuję…',
+pickHint:'Wybierz model z listy z boku — tu pojawi się jego tabela.',
 loadErr:'Nie udało się wczytać bazy. Odśwież stronę.',noMatch:'Brak modeli dla tego zapytania.',
 bands:'pasm',channels:'kanałów',previewT:'Tabela do wgrania',factory:'fabryczne',custom:'własne',
 powers:'Poziomy mocy',download:'Pobierz plik JSON',
@@ -102,6 +114,7 @@ en:{title:'VTX Tables',subtitle:'Verified video transmitter band and power table
 introT:'The FCbridge project library',
 intro:'This is the VTX table library of the FCbridge project. The FCbridge panel downloads the table of the model you pick from here and loads it into the flight controller. Here you can preview every table and download its file — the same file FCbridge and the Betaflight configurator load. Every table is verified before it is added; the firmware never guesses.',
 pickT:'Pick your transmitter model',searchPh:'Search a model, e.g. Unify or TX805',loading:'Loading…',
+pickHint:'Pick a model from the list on the side — its table will appear here.',
 loadErr:'Could not load the library. Refresh the page.',noMatch:'No models match your search.',
 bands:'bands',channels:'channels',previewT:'Table',factory:'factory',custom:'custom',
 powers:'Power levels',download:'Download the JSON file',
@@ -111,7 +124,22 @@ variantWarn:'Picking a region does not change your transmitter — the table mus
 missingT:'Your model is missing?',missing:'Report it in',missing2:'or as a comment on the',
 missing3:'channel — we will add the model after verifying its table from two independent sources. Until then, load the table manually in Betaflight.',
 supportT:'Support',support:'FCbridge and CamTrigger are free hobby projects. If they help you, you can buy us a coffee:',
-foot:'The tables come from the sources listed with each model and are collected as configuration data for users.'}
+foot:'The tables come from the sources listed with each model and are collected as configuration data for users.'},
+de:{title:'VTX-Tabellen',subtitle:'Geprüfte Band- und Leistungstabellen für Videosender',
+introT:'Die Bibliothek des FCbridge-Projekts',
+intro:'Das ist die VTX-Tabellenbibliothek des FCbridge-Projekts. Das FCbridge-Panel lädt die Tabelle deines Modells von hier und spielt sie in den Flugcontroller. Hier kannst du jede Tabelle ansehen und ihre Datei herunterladen — dieselbe Datei, die FCbridge und der Betaflight-Konfigurator laden. Jede Tabelle wird vor dem Hinzufügen geprüft; die Firmware rät nie.',
+pickT:'Wähle dein Sendermodell',searchPh:'Modell suchen, z. B. Unify oder TX805',loading:'Lade…',
+pickHint:'Wähle links ein Modell aus der Liste — seine Tabelle erscheint hier.',
+loadErr:'Die Bibliothek konnte nicht geladen werden. Lade die Seite neu.',noMatch:'Keine Modelle für diese Suche.',
+bands:'Bänder',channels:'Kanäle',previewT:'Tabelle',factory:'Werksband',custom:'eigen',
+powers:'Leistungsstufen',download:'JSON-Datei herunterladen',
+dlNote:'Die Datei lädst du im Betaflight-Konfigurator (Tab VTX) oder automatisch mit FCbridge.',
+protocol:'Protokoll',source:'Quelle',verified:'Geprüft',
+variantWarn:'Die Regionswahl ändert deinen Sender nicht — die Tabelle muss zu der Version passen, die du wirklich im Copter hast.',
+missingT:'Dein Modell fehlt?',missing:'Melde es in den',missing2:'oder als Kommentar auf dem Kanal',
+missing3:'— wir ergänzen das Modell, nachdem wir die Tabelle aus zwei unabhängigen Quellen geprüft haben. Bis dahin lade die Tabelle von Hand in Betaflight.',
+supportT:'Unterstützung',support:'FCbridge und CamTrigger sind kostenlose Hobbyprojekte. Wenn sie dir helfen, kannst du uns einen Kaffee spendieren:',
+foot:'Die Tabellen stammen aus den bei jedem Modell angegebenen Quellen und sind als Konfigurationsdaten für Nutzer gesammelt.'}
 };
 var lang=localStorage.getItem('vtxweb-lang')||'pl';
 if(!T[lang])lang='pl';
@@ -128,6 +156,7 @@ function applyLang(){
   for(var j=0;j<ph.length;j++)ph[j].placeholder=L(ph[j].getAttribute('data-tph'));
   document.getElementById('btnPl').className=lang==='pl'?'on':'';
   document.getElementById('btnEn').className=lang==='en'?'on':'';
+  document.getElementById('btnDe').className=lang==='de'?'on':'';
   rysujListe();
   if(wybrany)rysujPodglad();
 }
@@ -141,14 +170,22 @@ function warianty(m){
 function rysujListe(){
   var d=document.getElementById('lista');if(!d)return;
   var q=(document.getElementById('szukaj').value||'').toLowerCase();
-  var h='';
+  var firmy={};
   indeks.forEach(function(m){
     if(q&&m.model.toLowerCase().indexOf(q)<0&&m.manufacturer.toLowerCase().indexOf(q)<0)return;
-    var on=wybrany&&wybrany.id===m.id;
-    h+='<button type="button" class="model'+(on?' on':'')+'" onclick="wybierz(\''+m.id+'\')">';
-    h+='<span class="nm">'+escHtml(m.model)+'</span> <span class="pill">'+escHtml(m.protocol)+'</span>';
-    h+='<div class="mt">'+escHtml(m.manufacturer)+' · '+m.bands+' '+L('bands')+' · '+m.channels+' '+L('channels')+' · '+m.powers_mw.join('/')+' mW</div>';
-    h+='</button>';
+    (firmy[m.manufacturer]=firmy[m.manufacturer]||[]).push(m);
+  });
+  var nazwy=Object.keys(firmy).sort(function(a,b){return a.localeCompare(b);});
+  var h='';
+  nazwy.forEach(function(f){
+    h+='<div class="firma">'+escHtml(f)+'</div>';
+    firmy[f].sort(function(a,b){return a.model.localeCompare(b.model);}).forEach(function(m){
+      var on=wybrany&&wybrany.id===m.id;
+      h+='<button type="button" class="model'+(on?' on':'')+'" onclick="wybierz(\''+m.id+'\')">';
+      h+='<span class="nm">'+escHtml(m.model)+'</span> <span class="pill">'+escHtml(m.protocol)+'</span>';
+      h+='<div class="mt">'+m.bands+' '+L('bands')+' · '+m.channels+' '+L('channels')+' · '+m.powers_mw.join('/')+' mW</div>';
+      h+='</button>';
+    });
   });
   d.innerHTML=h||('<p class="hint">'+L('noMatch')+'</p>');
 }
@@ -166,13 +203,14 @@ function wczytajTabele(){
   fetch(wybrany[wariant]).then(function(r){return r.json();}).then(function(t){
     wybrany._tabela=t;
     rysujPodglad();
+    if(window.innerWidth<760&&d.scrollIntoView)d.scrollIntoView({behavior:'smooth',block:'start'});
   }).catch(function(){d.innerHTML='<p class="err">'+L('loadErr')+'</p>';});
 }
 function ustawWariant(k){wariant=k;wczytajTabele();}
 function rysujPodglad(){
   var d=document.getElementById('podglad');if(!d||!wybrany||!wybrany._tabela)return;
   var t=wybrany._tabela.vtx_table;if(!t){d.innerHTML='';return;}
-  var h='<div style="border-top:1px solid #e3e8ec;margin-top:6px;padding-top:10px">';
+  var h='<div style="padding-top:2px">';
   h+='<div style="font-size:15.5px;font-weight:800;margin-bottom:4px">'+escHtml(wybrany.model)+' — '+L('previewT')+'</div>';
   var vs=warianty(wybrany);
   if(vs.length>1){
