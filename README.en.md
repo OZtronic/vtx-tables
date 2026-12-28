@@ -34,6 +34,10 @@ Betaflight configurator.
 - [Eachine TX805](https://oztronic.github.io/vtx-tables/model/eachine-tx805.html) — SmartAudio · 5 bands · 40 channels · powers 25/200/600/800 mW
 - [Eachine TX805S](https://oztronic.github.io/vtx-tables/model/eachine-tx805s.html) — SmartAudio · 5 bands · 40 channels · powers 25/500/1000/1600 mW
 
+**Foxeer**
+
+- [Foxeer Reaper Infinity 4.9-6.0G 10W](https://oztronic.github.io/vtx-tables/model/foxeer-reaper-infinity.html) — IRC Tramp · 8 bands · 64 channels · powers 1000/2500/5000/7500/10000 mW
+
 **FT Systems**
 
 - [FT VTX 1.2GHz 4W](https://oztronic.github.io/vtx-tables/model/ft-vtx-1-2g-4w.html) — IRC Tramp · 2 bands · 16 channels · powers 25/2000/4000 mW
