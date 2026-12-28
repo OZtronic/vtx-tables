@@ -1,593 +1,629 @@
 [
-  {
-    "id": "jhemcu-vtx20-600",
-    "model": "JHEMCU RuiBet VTX20-600",
-    "manufacturer": "JHEMCU",
-    "protocol": "IRC Tramp",
-    "file": "jhemcu-vtx20-600.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      100,
-      200,
-      400,
-      600
-    ],
-    "source": "oficjalne repo producenta github.com/jhemcu/FC-ESC-Firmware (folder VTX20-600, plik VTX20-600MW.json z archiwum RAR)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "tbs-unify-pro32-hv",
-    "model": "TBS Unify Pro32 HV (starsza rewizja)",
-    "manufacturer": "TBS Team Blacksheep",
-    "protocol": "SmartAudio",
-    "file": "tbs-unify-pro32-hv.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      100,
-      400,
-      1000
-    ],
-    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-pro32-hv-global.json)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28",
-    "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
-  },
-  {
-    "id": "tbs-unify-pro32-nano",
-    "model": "TBS Unify Pro32 Nano 5G8 (starsza rewizja)",
-    "manufacturer": "TBS Team Blacksheep",
-    "protocol": "SmartAudio",
-    "file": "tbs-unify-pro32-nano.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      100,
-      400
-    ],
-    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-pro32-nano-5g8-global.json)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28",
-    "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
-  },
-  {
-    "id": "tbs-unify-evo",
-    "model": "TBS Unify EVO (starsza rewizja)",
-    "manufacturer": "TBS Team Blacksheep",
-    "protocol": "SmartAudio",
-    "file": "tbs-unify-evo.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      100,
-      400,
-      800
-    ],
-    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-evo-global.json)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "tbs-unify-pro-5g8-hv-race2",
-    "model": "TBS Unify Pro 5G8 HV Race 2",
-    "manufacturer": "TBS Team Blacksheep",
-    "protocol": "SmartAudio",
-    "file": "tbs-unify-pro-5g8-hv-race2.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      100,
-      400
-    ],
-    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-pro-5g8-hv-race2-global.json)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "akk-fx3-ultimate",
-    "model": "AKK FX3 Ultimate",
-    "manufacturer": "AKK",
-    "protocol": "SmartAudio",
-    "file": "akk-fx3-ultimate.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      200,
-      400,
-      600
-    ],
-    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/akk/akk-fx3-ultimate-global.json)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "eachine-tx805",
-    "model": "Eachine TX805",
-    "manufacturer": "Eachine",
-    "protocol": "SmartAudio",
-    "file": "eachine-tx805.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      200,
-      600,
-      800
-    ],
-    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/eachine/eachine-tx805-global.json)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "eachine-tx805s",
-    "model": "Eachine TX805S",
-    "manufacturer": "Eachine",
-    "protocol": "SmartAudio",
-    "file": "eachine-tx805s.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      500,
-      1000,
-      1600
-    ],
-    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/eachine/eachine-tx805s-global.json)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "t-motor-ft200",
-    "model": "T-Motor FT200",
-    "manufacturer": "T-Motor",
-    "protocol": "SmartAudio",
-    "file": "t-motor-ft200.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      50,
-      200,
-      500
-    ],
-    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/t-motor/t-motor-ft200-global.json)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "immersionrc-tramp-hv",
-    "model": "ImmersionRC Tramp HV",
-    "manufacturer": "ImmersionRC",
-    "protocol": "IRC Tramp",
-    "file": "immersionrc-tramp-hv.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      100,
-      200,
-      400,
-      600
-    ],
-    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/immersionrc/irc-tramp-hv-global.json); siatki częstotliwości zgodne cyfra w cyfrę z oficjalną instrukcją ImmersionRC Tramp HV (International Rev 1.2), drabinka mocy 25/100/200/400/600 mW zgodna z dokumentacją Betaflight dla Tramp HV",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28",
-    "manual": "https://myosuploads3.banggood.com/products/20190604/20190604032312TrampHVInstructionManualEnglishv1.2.pdf"
-  },
-  {
-    "id": "jhemcu-vtx30-800",
-    "model": "JHEMCU VTX30-800",
-    "manufacturer": "JHEMCU",
-    "protocol": "IRC Tramp",
-    "file": "jhemcu-vtx30-800.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      100,
-      200,
-      400,
-      800
-    ],
-    "source": "oficjalne repo producenta github.com/jhemcu/FC-ESC-Firmware (folder VTX30-800, plik VTX30-800.json z archiwum RAR); moce zgodne ze specyfikacją u niezależnych sprzedawców (25/100/200/400/800 mW, 40CH, IRC Tramp)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "jhemcu-vtx16-400",
-    "model": "JHEMCU VTX16-400",
-    "manufacturer": "JHEMCU",
-    "protocol": "IRC Tramp",
-    "file": "jhemcu-vtx16-400.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      100,
-      200,
-      300,
-      400
-    ],
-    "source": "oficjalne repo producenta github.com/jhemcu/FC-ESC-Firmware (folder VTX16-400, plik VTX16-400.json z archiwum RAR); moce zgodne ze specyfikacją sprzedawców (Banggood: 25/100/200/300/400 mW, Tramp)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "rdq-mach3",
-    "model": "RDQ Mach 3",
-    "manufacturer": "RDQ (RaceDayQuads)",
-    "protocol": "SmartAudio",
-    "file": "rdq-mach3.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      200,
-      600,
-      1000
-    ],
-    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/rdq/rdq-mach3-global.json); siatka i moce 25/200/600/1000 mW zgodne z instrukcją producenta i ofertą RaceDayQuads",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "tbs-unify-pro-5g8-v3",
-    "model": "TBS Unify Pro 5G8 V3",
-    "manufacturer": "TBS Team Blacksheep",
-    "protocol": "SmartAudio",
-    "file": "tbs-unify-pro-5g8-v3.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      200,
-      500,
-      800
-    ],
-    "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (sekcja TBS Unify Pro V3, SA 2.0); zgodna cyfra w cyfrę z niezależną kopią fpv-db.com",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28",
-    "manual": "https://github.com/Machtap/SmartAudiov2/raw/refs/heads/master/tbs-unify-pro-5g8-manual.pdf"
-  },
-  {
-    "id": "akk-race-ranger",
-    "model": "AKK Race Ranger 1.6W",
-    "manufacturer": "AKK",
-    "protocol": "SmartAudio",
-    "file": "akk-race-ranger.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      200,
-      400,
-      800,
-      1600
-    ],
-    "source": "oficjalny dokument producenta „AKK VTX Table” (wariant „AKK Race Ranger VTX Table (International Version)”); tabela zgodna cyfra w cyfrę z niezależną kopią vtx.p12s.ru; sprzedawcy potwierdzają wersję International 200/400/800/1600 mW",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "iflight-succex-force",
-    "model": "iFlight SucceX Force",
-    "manufacturer": "iFlight",
-    "protocol": "IRC Tramp",
-    "file": "iflight-succex-force.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      100,
-      400,
-      800
-    ],
-    "source": "struktura i pary Tramp (25/100/400/600→800) z oficjalnego pliku JSON iFlight; pełne pasmo E z oficjalnego manuala producenta (pełna tabela RF); pary mocy zgodne z materiałami iFlight u sprzedawców (GetFPV i in.)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28",
-    "manual": "http://myosuploads3.banggood.com/products/20200601/20200601222115Force800mWVTXManual.pdf"
-  },
-  {
-    "id": "speedybee-tx800",
-    "model": "SpeedyBee TX800",
-    "manufacturer": "SpeedyBee",
-    "protocol": "IRC Tramp",
-    "file": "speedybee-tx800.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      200,
-      400,
-      800
-    ],
-    "source": "manual producenta: pełna siatka A/B/E/F/R i cztery stopnie mocy 25/200/400/800 mW; siatka zgodna cyfra w cyfrę z tabelą w recenzji Oscara Lianga (oscarliang.com/speedybee-tx800); pary Tramp 25/200/400/600→etykiety 25/200/400/800 z oficjalnego pliku JSON producenta (wariant USA, bez zduplikowanego piątego poziomu) i reprodukcji tabeli producenta u sprzedawcy",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28",
-    "manual": "https://www.greathobbies.com/manuals/s/spb/spbtx800_manual.pdf"
-  },
-  {
-    "id": "rush-tiny-tank",
-    "model": "Rush Tiny Tank",
-    "manufacturer": "RushFPV",
-    "protocol": "SmartAudio",
-    "file": "rush-tiny-tank.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      100,
-      200,
-      350
-    ],
-    "source": "oficjalny preset Betaflight (betaflight/firmware-presets, presets/4.3/vtx/rush_sa2.1_vtx_tables.txt, opcja „Tiny Tank”: wartości SA 14/20/23/25, etykiety 25/100/200/350; wariant 48CH daje pełne pasmo E); wartości i etykiety zgodne cyfra w cyfrę z tabelą CLI w recenzji Oscara Lianga (oscarliang.com/rush-vtx-tank-plus-race-mini-tiny), pasma A/B/F/R identyczne w obu źródłach",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "rush-tank-solo",
-    "model": "Rush Tank Solo",
-    "manufacturer": "RushFPV",
-    "protocol": "SmartAudio",
-    "file": "rush-tank-solo.json",
-    "bands": 6,
-    "channels": 48,
-    "powers_mw": [
-      25,
-      400,
-      800,
-      "MAX"
-    ],
-    "source": "oficjalny manual producenta „TANK SOLO 5.8GHz VTX USER MANUAL” (wydruk: siatka 48CH z pasmem LowRace, B5 = 5809 MHz, drabinka PIT/25/400/800/MAX) zgodny cyfra w cyfrę z opcją „Tank Solo” i opcją 48CH oficjalnego presetu Betaflight (betaflight/firmware-presets, presets/4.3/vtx/rush_sa2.1_vtx_tables.txt: wartości SA 14/26/29/32, etykiety 25/400/800/MAX)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "matek-vtx-1g3se",
-    "model": "Matek VTX-1G3SE",
-    "manufacturer": "Matek",
-    "protocol": "IRC Tramp",
-    "file": "matek-vtx-1g3se.json",
-    "bands": 2,
-    "channels": 16,
-    "powers_mw": [
-      25,
-      200,
-      800
-    ],
-    "source": "oficjalny manual producenta Matek (VTX-1G3SE: 9CH INTL 1080/1120/1160/1200/1240/1280/1320/1360/1258 MHz, moce PIT/25/200/800 mW, sterowanie CMS przez wariant protokołu Tramp dla 1.3G) oraz blok CLI producenta (vtxtable bands 2, channels 8; 1G3_A: 1080 1120 1160 1200 1240 1280 1320 1360; 1G3_B: 1080 1120 1160 1200 1258 1280 1320 1360; powervalues 25 200 800) powielony identycznie przez niezależnych sprzedawców (DefianceRC, MercadoRC, Team Legit, RisingSunFPV, FlyingRobot)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "speedybee-tx1600-ultra",
-    "model": "SpeedyBee TX1600 Ultra",
-    "manufacturer": "SpeedyBee",
-    "protocol": "IRC Tramp",
-    "file": "speedybee-tx1600-ultra.json",
-    "bands": 6,
-    "channels": 48,
-    "powers_mw": [
-      25,
-      200,
-      800,
-      "MAX"
-    ],
-    "source": "oficjalny plik JSON producenta SpeedyBee-TX-ULTRA(USA).json (artykuł „TX1600 VTX table” na support.speedybee.cn; 6 pasm A/B/E/F/R/LowRace, wartości Tramp 25/100/200/500, etykiety 25/200/800/MAX) zgodny cyfra w cyfrę z tabelą CLI w niezależnej recenzji Oscara Lianga (oscarliang.com/speedybee-tx1600-ultra-vtx); etykieta „25” bez końcowej spacji (w pliku producenta „25 ” — normalizacja zapisu jak przy SucceX Force); wariant CE producenta ma etykietę „1W6” i nie wchodzi",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "geprc-maten-10w-pro",
-    "model": "GEPRC MATEN 5.8G 10W VTX PRO",
-    "manufacturer": "GEPRC",
-    "protocol": "IRC Tramp",
-    "file": "geprc-maten-10w-pro.json",
-    "bands": 8,
-    "channels": 64,
-    "powers_mw": [
-      25,
-      2500,
-      5000,
-      10000
-    ],
-    "source": "wydruk producenta (manual MATEN 5.8G 10W VTX PRO: pełna tabela 13 pasm x 8 kanałów, moce 25 mW / 2,5 W / 5 W / 10 W / PIT) ze zdjęć ofert AliExpress oficjalnego sklepu GEPRC, zgodny cyfra w cyfrę z własnym dumpem CLI producenta (geprc.com, plik MATEN-5.8G-10W-VTX-PRO-IRC-Tramp104CH.txt: te same pasma i wartości 25/2500/5000/10000, etykiety 25/2W5/5W/10W). Plik zawiera 8 z 13 pasm (limit 64 kanałów Betaflight) — pełna lista wszystkich pasm na stronie modelu. Model dodany decyzją właściciela bazy, który miał ten nadajnik",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "geprc-maten-1-2g-5w-pro",
-    "model": "GEPRC MATEN 1.2G 5W VTX PRO",
-    "manufacturer": "GEPRC",
-    "protocol": "IRC Tramp",
-    "file": "geprc-maten-1-2g-5w-pro.json",
-    "bands": 2,
-    "channels": 16,
-    "powers_mw": [
-      25,
-      400,
-      800,
-      5000
-    ],
-    "source": "oficjalny dump CLI producenta (geprc.com, plik MATEN-1.2G-5W-VTX-PRO-IRC-Tramp1080-1360M.txt: pasma BAND_A 1080-1360 i BAND_B 1200-1340, wartości 25/400/800/5000, etykiety 25/400/800/5W); te same zestawy częstotliwości pasm A i B oraz 16 kanałów potwierdza niezależny sprzedawca (rc-store.com.ua), a karta produktu producenta podaje ten sam zakres 1080-1360 MHz i moce 25/400/800/5000 mW/Pit",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "geprc-maten-1-2g-2w",
-    "model": "GEPRC MATEN 1.2G 2W VTX",
-    "manufacturer": "GEPRC",
-    "protocol": "IRC Tramp",
-    "file": "geprc-maten-1-2g-2w.json",
-    "bands": 1,
-    "channels": 8,
-    "powers_mw": [
-      25,
-      400,
-      800,
-      2000
-    ],
-    "source": "materiały producenta zgodne cyfra w cyfrę w trzech miejscach: specyfikacja (9 kanałów 1080/1120/1160/1200/1240/1280/1320/1360/1220, moce 25/400/800/2000/Pit, IRC Tramp, zakres 1080–1360 MHz), tabela obsługi przyciskiem (CH1–CH9) oraz wydruk na obudowie nadajnika (CH1/1080, CH2/1120, CH3/1160, CH4/1200, CH5/1240, CH6/1280, CH7/1320, CH8/1360, CH9/1220); zdjęcia materiałów producenta dosłał właściciel bazy, który miał ten nadajnik. Plik zawiera 8 z 9 kanałów w kolejności producenta (tabela Betaflight przyjmuje maksymalnie 8 kanałów w paśmie) — pełna lista 9 kanałów na stronie modelu. Model dodany decyzją właściciela bazy",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "tbs-unify-pro32-dp",
-    "model": "TBS Unify Pro32 DP",
-    "manufacturer": "TBS Team Blacksheep",
-    "protocol": "SmartAudio",
-    "file": "tbs-unify-pro32-dp.json",
-    "bands": 6,
-    "channels": 48,
-    "powers_mw": [
-      10,
-      25,
-      100,
-      200,
-      400,
-      500,
-      999,
-      "3k"
-    ],
-    "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify Pro32DP - SA 2.1 - with standard channels available”: 6 pasm A/B/E/F/R/L, wartości SA 10/14/20/23/26/27/30/65, etykiety 10/25/100/200/400/500/999/3k); tabela zgodna cyfra w cyfrę z kompilacją fpv-db.com oraz reprodukcją tabeli producenta u niezależnego sprzedawcy bzbuas.com. Wersja „all channels” z tego samego pliku jest wadliwa u źródła (dwa razy „band 9”, BAND_T tylko 7 częstotliwości) i nie wchodzi — patrz rejestr",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28",
-    "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
-  },
-  {
-    "id": "tbs-unify-pro32-hv-v11",
-    "model": "TBS Unify Pro32 HV (rewizja producenta v1.1)",
-    "manufacturer": "TBS Team Blacksheep",
-    "protocol": "SmartAudio",
-    "file": "tbs-unify-pro32-hv-v11.json",
-    "bands": 6,
-    "channels": 48,
-    "powers_mw": [
-      25,
-      100,
-      400,
-      1000
-    ],
-    "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify Pro32 HV - SA 2.1”: 6 pasm A/B/E/F/R/L, wartości SA 14/20/26/36, etykiety 25/100/400/1W+); tabela zgodna cyfra w cyfrę z niezależną kompilacją fpv-db.com",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28",
-    "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
-  },
-  {
-    "id": "tbs-unify-pro32-nano-v11",
-    "model": "TBS Unify Pro32 Nano 5G8 (rewizja producenta v1.1)",
-    "manufacturer": "TBS Team Blacksheep",
-    "protocol": "SmartAudio",
-    "file": "tbs-unify-pro32-nano-v11.json",
-    "bands": 6,
-    "channels": 48,
-    "powers_mw": [
-      25,
-      100,
-      400,
-      "MAX"
-    ],
-    "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify Pro32 Nano - SA 2.1”: 6 pasm A/B/E/F/R/L, wartości SA 14/20/26/36, etykiety 25/100/400/MAX); tabela zgodna cyfra w cyfrę z niezależną kompilacją fpv-db.com",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28",
-    "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
-  },
-  {
-    "id": "tbs-unify-evo-v11",
-    "model": "TBS Unify EVO (rewizja producenta v1.1)",
-    "manufacturer": "TBS Team Blacksheep",
-    "protocol": "SmartAudio",
-    "file": "tbs-unify-evo-v11.json",
-    "bands": 6,
-    "channels": 48,
-    "powers_mw": [
-      25,
-      100,
-      500,
-      800
-    ],
-    "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify EVO 5G8 (HV) - SA 2.1”: 6 pasm A/B/E/F/R/L, wartości SA 14/20/27/36, etykiety 25/100/500/800); tabela zgodna cyfra w cyfrę z niezależną kompilacją fpv-db.com",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "skyzone-vt1225",
-    "model": "Skyzone VT1225",
-    "manufacturer": "Skyzone",
-    "protocol": "IRC Tramp",
-    "file": "skyzone-vt1225.json",
-    "bands": 2,
-    "channels": 16,
-    "powers_mw": [
-      25,
-      800,
-      1600,
-      2500
-    ],
-    "source": "oficjalny plik producenta BTFL_vtxtable_20240621_VT1225.json (strona pobierania skyzonefpv.com): pasma SKYZONEA 1080–1360 i SKYZONEB 960–1400, poziomy o wartościach 1/2/3/4 i etykietach 25/800/HIG/MAX; siatki i drabinka 25/800/1600/2500 mW zgodne cyfra w cyfrę z niezależnym sprzedawcą rcdrone.top i kompilacją fpv-db.com (HIG = 1600, MAX = 2500); etykieta „25” bez końcowej spacji (w pliku producenta „25 ” — normalizacja zapisu jak przy SucceX Force)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "ft-vtx-1-2g-4w",
-    "model": "FT VTX 1.2GHz 4W",
-    "manufacturer": "FT Systems",
-    "protocol": "IRC Tramp",
-    "file": "ft-vtx-1-2g-4w.json",
-    "bands": 2,
-    "channels": 16,
-    "powers_mw": [
-      25,
-      2000,
-      4000
-    ],
-    "source": "oficjalny plik ustawień producenta FT VTX 1D2.json (archiwum FT-VTX-1D2.zip ze strony ft.systems): BAND_A 1080–1360, BAND_B 1258 i zera (układ 9 kanałów w 2 pasmach, jak Matek 1G3SE), poziomy 9/25/2000/4000 z etykietami 0/25/2W/4W; tabela częstotliwości z oficjalnego manuala producenta (CH1–CH9: 1080 1120 1160 1200 1240 1280 1320 1360 1258) zgodna cyfra w cyfrę; kompilacja fpv-db.com identyczna; nazwy pasm i etykiety bez końcowych spacji (normalizacja zapisu); poziom 9/„0” to PIT — poza powers_mw, jak przy Mateku",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28",
-    "manual": "https://ft.systems/wp-content/uploads/2025/08/FT_VTX_instruction_1.2_GHz.pdf"
-  },
-  {
-    "id": "hglrc-zeus-vtx-800mw",
-    "model": "Zeus VTX 800mW",
-    "manufacturer": "HGLRC",
-    "protocol": "IRC Tramp",
-    "file": "hglrc-zeus-vtx-800mw.json",
-    "bands": 5,
-    "channels": 40,
-    "powers_mw": [
-      25,
-      100,
-      200,
-      400,
-      800
-    ],
-    "source": "oficjalny plik producenta Zeus_VTX_800mw_V2.0.json (CDN sklepu HGLRC, linkowany ze strony produktu Zeus VTX 800mW): pasma BOSCAM_A/BOSCAM_B/FATSHARK/RACEBAND/IMD6, moce 25/100/200/400/800; zgodny cyfra w cyfrę z niezależną kompilacją fpv-db.com; manual producenta potwierdza drabinkę PIT/25/100/200/400/800 mW oraz 5 pasm i 40 kanałów; nazwa „IMD6” i etykieta „25” bez końcowych spacji (w pliku producenta z dopełnieniem spacjami — normalizacja zapisu)",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  },
-  {
-    "id": "geprc-maten-3-3g-5w-pro",
-    "model": "GEPRC MATEN 3.3G 5W VTX PRO",
-    "manufacturer": "GEPRC",
-    "protocol": "IRC Tramp",
-    "file": "geprc-maten-3-3g-5w-pro.json",
-    "bands": 6,
-    "channels": 48,
-    "powers_mw": [
-      25,
-      200,
-      1600,
-      5000
-    ],
-    "source": "oficjalny dump CLI producenta (geprc.com, plik MATEN-3.3G-5W-VTX-PRO-IRC-Tramp.txt: 6 pasm BAND_A–BAND_F, 3083–3495 MHz, wartości 25/200/1600/5000, etykiety 25/200/1W6/MAX) zgodny cyfra w cyfrę z listą pasm na karcie produktu producenta oraz z niezależną kompilacją fpv-db.com; niezależni sprzedawcy (rc-store.com.ua i in.) potwierdzają te same siatki i moce 25/200/1600/5000 mW/Pit",
-    "status": "zweryfikowana",
-    "verified": "2026-12-28"
-  }
+ {
+  "id": "jhemcu-vtx20-600",
+  "model": "JHEMCU RuiBet VTX20-600",
+  "manufacturer": "JHEMCU",
+  "protocol": "IRC Tramp",
+  "file": "jhemcu-vtx20-600.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   100,
+   200,
+   400,
+   600
+  ],
+  "source": "oficjalne repo producenta github.com/jhemcu/FC-ESC-Firmware (folder VTX20-600, plik VTX20-600MW.json z archiwum RAR)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "tbs-unify-pro32-hv",
+  "model": "TBS Unify Pro32 HV (starsza rewizja)",
+  "manufacturer": "TBS Team Blacksheep",
+  "protocol": "SmartAudio",
+  "file": "tbs-unify-pro32-hv.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   100,
+   400,
+   1000
+  ],
+  "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-pro32-hv-global.json)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28",
+  "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
+ },
+ {
+  "id": "tbs-unify-pro32-nano",
+  "model": "TBS Unify Pro32 Nano 5G8 (starsza rewizja)",
+  "manufacturer": "TBS Team Blacksheep",
+  "protocol": "SmartAudio",
+  "file": "tbs-unify-pro32-nano.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   100,
+   400
+  ],
+  "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-pro32-nano-5g8-global.json)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28",
+  "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
+ },
+ {
+  "id": "tbs-unify-evo",
+  "model": "TBS Unify EVO (starsza rewizja)",
+  "manufacturer": "TBS Team Blacksheep",
+  "protocol": "SmartAudio",
+  "file": "tbs-unify-evo.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   100,
+   400,
+   800
+  ],
+  "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-evo-global.json)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "tbs-unify-pro-5g8-hv-race2",
+  "model": "TBS Unify Pro 5G8 HV Race 2",
+  "manufacturer": "TBS Team Blacksheep",
+  "protocol": "SmartAudio",
+  "file": "tbs-unify-pro-5g8-hv-race2.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   100,
+   400
+  ],
+  "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-pro-5g8-hv-race2-global.json)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "akk-fx3-ultimate",
+  "model": "AKK FX3 Ultimate",
+  "manufacturer": "AKK",
+  "protocol": "SmartAudio",
+  "file": "akk-fx3-ultimate.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   200,
+   400,
+   600
+  ],
+  "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/akk/akk-fx3-ultimate-global.json)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "eachine-tx805",
+  "model": "Eachine TX805",
+  "manufacturer": "Eachine",
+  "protocol": "SmartAudio",
+  "file": "eachine-tx805.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   200,
+   600,
+   800
+  ],
+  "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/eachine/eachine-tx805-global.json)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "eachine-tx805s",
+  "model": "Eachine TX805S",
+  "manufacturer": "Eachine",
+  "protocol": "SmartAudio",
+  "file": "eachine-tx805s.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   500,
+   1000,
+   1600
+  ],
+  "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/eachine/eachine-tx805s-global.json)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "t-motor-ft200",
+  "model": "T-Motor FT200",
+  "manufacturer": "T-Motor",
+  "protocol": "SmartAudio",
+  "file": "t-motor-ft200.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   50,
+   200,
+   500
+  ],
+  "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/t-motor/t-motor-ft200-global.json)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "immersionrc-tramp-hv",
+  "model": "ImmersionRC Tramp HV",
+  "manufacturer": "ImmersionRC",
+  "protocol": "IRC Tramp",
+  "file": "immersionrc-tramp-hv.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   100,
+   200,
+   400,
+   600
+  ],
+  "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/immersionrc/irc-tramp-hv-global.json); siatki częstotliwości zgodne cyfra w cyfrę z oficjalną instrukcją ImmersionRC Tramp HV (International Rev 1.2), drabinka mocy 25/100/200/400/600 mW zgodna z dokumentacją Betaflight dla Tramp HV",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28",
+  "manual": "https://myosuploads3.banggood.com/products/20190604/20190604032312TrampHVInstructionManualEnglishv1.2.pdf"
+ },
+ {
+  "id": "jhemcu-vtx30-800",
+  "model": "JHEMCU VTX30-800",
+  "manufacturer": "JHEMCU",
+  "protocol": "IRC Tramp",
+  "file": "jhemcu-vtx30-800.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   100,
+   200,
+   400,
+   800
+  ],
+  "source": "oficjalne repo producenta github.com/jhemcu/FC-ESC-Firmware (folder VTX30-800, plik VTX30-800.json z archiwum RAR); moce zgodne ze specyfikacją u niezależnych sprzedawców (25/100/200/400/800 mW, 40CH, IRC Tramp)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "jhemcu-vtx16-400",
+  "model": "JHEMCU VTX16-400",
+  "manufacturer": "JHEMCU",
+  "protocol": "IRC Tramp",
+  "file": "jhemcu-vtx16-400.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   100,
+   200,
+   300,
+   400
+  ],
+  "source": "oficjalne repo producenta github.com/jhemcu/FC-ESC-Firmware (folder VTX16-400, plik VTX16-400.json z archiwum RAR); moce zgodne ze specyfikacją sprzedawców (Banggood: 25/100/200/300/400 mW, Tramp)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "rdq-mach3",
+  "model": "RDQ Mach 3",
+  "manufacturer": "RDQ (RaceDayQuads)",
+  "protocol": "SmartAudio",
+  "file": "rdq-mach3.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   200,
+   600,
+   1000
+  ],
+  "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/rdq/rdq-mach3-global.json); siatka i moce 25/200/600/1000 mW zgodne z instrukcją producenta i ofertą RaceDayQuads",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "tbs-unify-pro-5g8-v3",
+  "model": "TBS Unify Pro 5G8 V3",
+  "manufacturer": "TBS Team Blacksheep",
+  "protocol": "SmartAudio",
+  "file": "tbs-unify-pro-5g8-v3.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   200,
+   500,
+   800
+  ],
+  "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (sekcja TBS Unify Pro V3, SA 2.0); zgodna cyfra w cyfrę z niezależną kopią fpv-db.com",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28",
+  "manual": "https://github.com/Machtap/SmartAudiov2/raw/refs/heads/master/tbs-unify-pro-5g8-manual.pdf"
+ },
+ {
+  "id": "akk-race-ranger",
+  "model": "AKK Race Ranger 1.6W",
+  "manufacturer": "AKK",
+  "protocol": "SmartAudio",
+  "file": "akk-race-ranger.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   200,
+   400,
+   800,
+   1600
+  ],
+  "source": "oficjalny dokument producenta „AKK VTX Table” (wariant „AKK Race Ranger VTX Table (International Version)”); tabela zgodna cyfra w cyfrę z niezależną kopią vtx.p12s.ru; sprzedawcy potwierdzają wersję International 200/400/800/1600 mW",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "iflight-succex-force",
+  "model": "iFlight SucceX Force",
+  "manufacturer": "iFlight",
+  "protocol": "IRC Tramp",
+  "file": "iflight-succex-force.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   100,
+   400,
+   800
+  ],
+  "source": "struktura i pary Tramp (25/100/400/600→800) z oficjalnego pliku JSON iFlight; pełne pasmo E z oficjalnego manuala producenta (pełna tabela RF); pary mocy zgodne z materiałami iFlight u sprzedawców (GetFPV i in.)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28",
+  "manual": "http://myosuploads3.banggood.com/products/20200601/20200601222115Force800mWVTXManual.pdf"
+ },
+ {
+  "id": "speedybee-tx800",
+  "model": "SpeedyBee TX800",
+  "manufacturer": "SpeedyBee",
+  "protocol": "IRC Tramp",
+  "file": "speedybee-tx800.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   200,
+   400,
+   800
+  ],
+  "source": "manual producenta: pełna siatka A/B/E/F/R i cztery stopnie mocy 25/200/400/800 mW; siatka zgodna cyfra w cyfrę z tabelą w recenzji Oscara Lianga (oscarliang.com/speedybee-tx800); pary Tramp 25/200/400/600→etykiety 25/200/400/800 z oficjalnego pliku JSON producenta (wariant USA, bez zduplikowanego piątego poziomu) i reprodukcji tabeli producenta u sprzedawcy",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28",
+  "manual": "https://www.greathobbies.com/manuals/s/spb/spbtx800_manual.pdf"
+ },
+ {
+  "id": "rush-tiny-tank",
+  "model": "Rush Tiny Tank",
+  "manufacturer": "RushFPV",
+  "protocol": "SmartAudio",
+  "file": "rush-tiny-tank.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   100,
+   200,
+   350
+  ],
+  "source": "oficjalny preset Betaflight (betaflight/firmware-presets, presets/4.3/vtx/rush_sa2.1_vtx_tables.txt, opcja „Tiny Tank”: wartości SA 14/20/23/25, etykiety 25/100/200/350; wariant 48CH daje pełne pasmo E); wartości i etykiety zgodne cyfra w cyfrę z tabelą CLI w recenzji Oscara Lianga (oscarliang.com/rush-vtx-tank-plus-race-mini-tiny), pasma A/B/F/R identyczne w obu źródłach",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "rush-tank-solo",
+  "model": "Rush Tank Solo",
+  "manufacturer": "RushFPV",
+  "protocol": "SmartAudio",
+  "file": "rush-tank-solo.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   400,
+   800,
+   "MAX"
+  ],
+  "source": "oficjalny manual producenta „TANK SOLO 5.8GHz VTX USER MANUAL” (wydruk: siatka 48CH z pasmem LowRace, B5 = 5809 MHz, drabinka PIT/25/400/800/MAX) zgodny cyfra w cyfrę z opcją „Tank Solo” i opcją 48CH oficjalnego presetu Betaflight (betaflight/firmware-presets, presets/4.3/vtx/rush_sa2.1_vtx_tables.txt: wartości SA 14/26/29/32, etykiety 25/400/800/MAX)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "matek-vtx-1g3se",
+  "model": "Matek VTX-1G3SE",
+  "manufacturer": "Matek",
+  "protocol": "IRC Tramp",
+  "file": "matek-vtx-1g3se.json",
+  "bands": 2,
+  "channels": 16,
+  "powers_mw": [
+   25,
+   200,
+   800
+  ],
+  "source": "oficjalny manual producenta Matek (VTX-1G3SE: 9CH INTL 1080/1120/1160/1200/1240/1280/1320/1360/1258 MHz, moce PIT/25/200/800 mW, sterowanie CMS przez wariant protokołu Tramp dla 1.3G) oraz blok CLI producenta (vtxtable bands 2, channels 8; 1G3_A: 1080 1120 1160 1200 1240 1280 1320 1360; 1G3_B: 1080 1120 1160 1200 1258 1280 1320 1360; powervalues 25 200 800) powielony identycznie przez niezależnych sprzedawców (DefianceRC, MercadoRC, Team Legit, RisingSunFPV, FlyingRobot)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "speedybee-tx1600-ultra",
+  "model": "SpeedyBee TX1600 Ultra",
+  "manufacturer": "SpeedyBee",
+  "protocol": "IRC Tramp",
+  "file": "speedybee-tx1600-ultra.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   200,
+   800,
+   "MAX"
+  ],
+  "source": "oficjalny plik JSON producenta SpeedyBee-TX-ULTRA(USA).json (artykuł „TX1600 VTX table” na support.speedybee.cn; 6 pasm A/B/E/F/R/LowRace, wartości Tramp 25/100/200/500, etykiety 25/200/800/MAX) zgodny cyfra w cyfrę z tabelą CLI w niezależnej recenzji Oscara Lianga (oscarliang.com/speedybee-tx1600-ultra-vtx); etykieta „25” bez końcowej spacji (w pliku producenta „25 ” — normalizacja zapisu jak przy SucceX Force); wariant CE producenta ma etykietę „1W6” i nie wchodzi",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "geprc-maten-10w-pro",
+  "model": "GEPRC MATEN 5.8G 10W VTX PRO",
+  "manufacturer": "GEPRC",
+  "protocol": "IRC Tramp",
+  "file": "geprc-maten-10w-pro.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   2500,
+   5000,
+   10000
+  ],
+  "source": "wydruk producenta (manual MATEN 5.8G 10W VTX PRO: pełna tabela 13 pasm x 8 kanałów, moce 25 mW / 2,5 W / 5 W / 10 W / PIT) ze zdjęć ofert AliExpress oficjalnego sklepu GEPRC, zgodny cyfra w cyfrę z własnym dumpem CLI producenta (geprc.com, plik MATEN-5.8G-10W-VTX-PRO-IRC-Tramp104CH.txt: te same pasma i wartości 25/2500/5000/10000, etykiety 25/2W5/5W/10W). Plik zawiera 8 z 13 pasm (limit 64 kanałów Betaflight) — pełna lista wszystkich pasm na stronie modelu. Model dodany decyzją właściciela bazy, który miał ten nadajnik",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "geprc-maten-1-2g-5w-pro",
+  "model": "GEPRC MATEN 1.2G 5W VTX PRO",
+  "manufacturer": "GEPRC",
+  "protocol": "IRC Tramp",
+  "file": "geprc-maten-1-2g-5w-pro.json",
+  "bands": 2,
+  "channels": 16,
+  "powers_mw": [
+   25,
+   400,
+   800,
+   5000
+  ],
+  "source": "oficjalny dump CLI producenta (geprc.com, plik MATEN-1.2G-5W-VTX-PRO-IRC-Tramp1080-1360M.txt: pasma BAND_A 1080-1360 i BAND_B 1200-1340, wartości 25/400/800/5000, etykiety 25/400/800/5W); te same zestawy częstotliwości pasm A i B oraz 16 kanałów potwierdza niezależny sprzedawca (rc-store.com.ua), a karta produktu producenta podaje ten sam zakres 1080-1360 MHz i moce 25/400/800/5000 mW/Pit",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "geprc-maten-1-2g-2w",
+  "model": "GEPRC MATEN 1.2G 2W VTX",
+  "manufacturer": "GEPRC",
+  "protocol": "IRC Tramp",
+  "file": "geprc-maten-1-2g-2w.json",
+  "bands": 1,
+  "channels": 8,
+  "powers_mw": [
+   25,
+   400,
+   800,
+   2000
+  ],
+  "source": "materiały producenta zgodne cyfra w cyfrę w trzech miejscach: specyfikacja (9 kanałów 1080/1120/1160/1200/1240/1280/1320/1360/1220, moce 25/400/800/2000/Pit, IRC Tramp, zakres 1080–1360 MHz), tabela obsługi przyciskiem (CH1–CH9) oraz wydruk na obudowie nadajnika (CH1/1080, CH2/1120, CH3/1160, CH4/1200, CH5/1240, CH6/1280, CH7/1320, CH8/1360, CH9/1220); zdjęcia materiałów producenta dosłał właściciel bazy, który miał ten nadajnik. Plik zawiera 8 z 9 kanałów w kolejności producenta (tabela Betaflight przyjmuje maksymalnie 8 kanałów w paśmie) — pełna lista 9 kanałów na stronie modelu. Model dodany decyzją właściciela bazy",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "tbs-unify-pro32-dp",
+  "model": "TBS Unify Pro32 DP",
+  "manufacturer": "TBS Team Blacksheep",
+  "protocol": "SmartAudio",
+  "file": "tbs-unify-pro32-dp.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   10,
+   25,
+   100,
+   200,
+   400,
+   500,
+   999,
+   "3k"
+  ],
+  "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify Pro32DP - SA 2.1 - with standard channels available”: 6 pasm A/B/E/F/R/L, wartości SA 10/14/20/23/26/27/30/65, etykiety 10/25/100/200/400/500/999/3k); tabela zgodna cyfra w cyfrę z kompilacją fpv-db.com oraz reprodukcją tabeli producenta u niezależnego sprzedawcy bzbuas.com. Wersja „all channels” z tego samego pliku jest wadliwa u źródła (dwa razy „band 9”, BAND_T tylko 7 częstotliwości) i nie wchodzi — patrz rejestr",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28",
+  "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
+ },
+ {
+  "id": "tbs-unify-pro32-hv-v11",
+  "model": "TBS Unify Pro32 HV (rewizja producenta v1.1)",
+  "manufacturer": "TBS Team Blacksheep",
+  "protocol": "SmartAudio",
+  "file": "tbs-unify-pro32-hv-v11.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   100,
+   400,
+   1000
+  ],
+  "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify Pro32 HV - SA 2.1”: 6 pasm A/B/E/F/R/L, wartości SA 14/20/26/36, etykiety 25/100/400/1W+); tabela zgodna cyfra w cyfrę z niezależną kompilacją fpv-db.com",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28",
+  "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
+ },
+ {
+  "id": "tbs-unify-pro32-nano-v11",
+  "model": "TBS Unify Pro32 Nano 5G8 (rewizja producenta v1.1)",
+  "manufacturer": "TBS Team Blacksheep",
+  "protocol": "SmartAudio",
+  "file": "tbs-unify-pro32-nano-v11.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   100,
+   400,
+   "MAX"
+  ],
+  "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify Pro32 Nano - SA 2.1”: 6 pasm A/B/E/F/R/L, wartości SA 14/20/26/36, etykiety 25/100/400/MAX); tabela zgodna cyfra w cyfrę z niezależną kompilacją fpv-db.com",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28",
+  "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
+ },
+ {
+  "id": "tbs-unify-evo-v11",
+  "model": "TBS Unify EVO (rewizja producenta v1.1)",
+  "manufacturer": "TBS Team Blacksheep",
+  "protocol": "SmartAudio",
+  "file": "tbs-unify-evo-v11.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   100,
+   500,
+   800
+  ],
+  "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify EVO 5G8 (HV) - SA 2.1”: 6 pasm A/B/E/F/R/L, wartości SA 14/20/27/36, etykiety 25/100/500/800); tabela zgodna cyfra w cyfrę z niezależną kompilacją fpv-db.com",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "skyzone-vt1225",
+  "model": "Skyzone VT1225",
+  "manufacturer": "Skyzone",
+  "protocol": "IRC Tramp",
+  "file": "skyzone-vt1225.json",
+  "bands": 2,
+  "channels": 16,
+  "powers_mw": [
+   25,
+   800,
+   1600,
+   2500
+  ],
+  "source": "oficjalny plik producenta BTFL_vtxtable_20240621_VT1225.json (strona pobierania skyzonefpv.com): pasma SKYZONEA 1080–1360 i SKYZONEB 960–1400, poziomy o wartościach 1/2/3/4 i etykietach 25/800/HIG/MAX; siatki i drabinka 25/800/1600/2500 mW zgodne cyfra w cyfrę z niezależnym sprzedawcą rcdrone.top i kompilacją fpv-db.com (HIG = 1600, MAX = 2500); etykieta „25” bez końcowej spacji (w pliku producenta „25 ” — normalizacja zapisu jak przy SucceX Force)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "ft-vtx-1-2g-4w",
+  "model": "FT VTX 1.2GHz 4W",
+  "manufacturer": "FT Systems",
+  "protocol": "IRC Tramp",
+  "file": "ft-vtx-1-2g-4w.json",
+  "bands": 2,
+  "channels": 16,
+  "powers_mw": [
+   25,
+   2000,
+   4000
+  ],
+  "source": "oficjalny plik ustawień producenta FT VTX 1D2.json (archiwum FT-VTX-1D2.zip ze strony ft.systems): BAND_A 1080–1360, BAND_B 1258 i zera (układ 9 kanałów w 2 pasmach, jak Matek 1G3SE), poziomy 9/25/2000/4000 z etykietami 0/25/2W/4W; tabela częstotliwości z oficjalnego manuala producenta (CH1–CH9: 1080 1120 1160 1200 1240 1280 1320 1360 1258) zgodna cyfra w cyfrę; kompilacja fpv-db.com identyczna; nazwy pasm i etykiety bez końcowych spacji (normalizacja zapisu); poziom 9/„0” to PIT — poza powers_mw, jak przy Mateku",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28",
+  "manual": "https://ft.systems/wp-content/uploads/2025/08/FT_VTX_instruction_1.2_GHz.pdf"
+ },
+ {
+  "id": "hglrc-zeus-vtx-800mw",
+  "model": "Zeus VTX 800mW",
+  "manufacturer": "HGLRC",
+  "protocol": "IRC Tramp",
+  "file": "hglrc-zeus-vtx-800mw.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   100,
+   200,
+   400,
+   800
+  ],
+  "source": "oficjalny plik producenta Zeus_VTX_800mw_V2.0.json (CDN sklepu HGLRC, linkowany ze strony produktu Zeus VTX 800mW): pasma BOSCAM_A/BOSCAM_B/FATSHARK/RACEBAND/IMD6, moce 25/100/200/400/800; zgodny cyfra w cyfrę z niezależną kompilacją fpv-db.com; manual producenta potwierdza drabinkę PIT/25/100/200/400/800 mW oraz 5 pasm i 40 kanałów; nazwa „IMD6” i etykieta „25” bez końcowych spacji (w pliku producenta z dopełnieniem spacjami — normalizacja zapisu)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "geprc-maten-3-3g-5w-pro",
+  "model": "GEPRC MATEN 3.3G 5W VTX PRO",
+  "manufacturer": "GEPRC",
+  "protocol": "IRC Tramp",
+  "file": "geprc-maten-3-3g-5w-pro.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   200,
+   1600,
+   5000
+  ],
+  "source": "oficjalny dump CLI producenta (geprc.com, plik MATEN-3.3G-5W-VTX-PRO-IRC-Tramp.txt: 6 pasm BAND_A–BAND_F, 3083–3495 MHz, wartości 25/200/1600/5000, etykiety 25/200/1W6/MAX) zgodny cyfra w cyfrę z listą pasm na karcie produktu producenta oraz z niezależną kompilacją fpv-db.com; niezależni sprzedawcy (rc-store.com.ua i in.) potwierdzają te same siatki i moce 25/200/1600/5000 mW/Pit",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "rush-tank-mini",
+  "model": "Rush Tank Mini",
+  "manufacturer": "RushFPV",
+  "protocol": "SmartAudio",
+  "file": "rush-tank-mini.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   200,
+   500,
+   800
+  ],
+  "source": "wydruk producenta w manualu serii TANK (czysta siatka 48CH: pasma A/B/E/F/R/LowRace, B5 = 5809 MHz; tabela mocy serii: 25/200/500/800 mW) zgodny cyfra w cyfrę z oficjalnym presetem Betaflight (betaflight/firmware-presets, rush_sa2.1_vtx_tables.txt: wartości SA 14/23/27/29, etykiety 25/200/500/800) oraz z kompilacją fpv-db.com",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "rush-tank-ultimate-mini",
+  "model": "Rush Tank Ultimate Mini",
+  "manufacturer": "RushFPV",
+  "protocol": "SmartAudio",
+  "file": "rush-tank-ultimate-mini.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   200,
+   500,
+   800
+  ],
+  "source": "wydruk producenta w manualu serii TANK (czysta siatka 48CH: pasma A/B/E/F/R/LowRace, B5 = 5809 MHz; tabela mocy serii: 25/200/500/800 mW) zgodny cyfra w cyfrę z oficjalnym presetem Betaflight (betaflight/firmware-presets, rush_sa2.1_vtx_tables.txt: wartości SA 14/23/27/29, etykiety 25/200/500/800) oraz z kompilacją fpv-db.com",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ }
 ]

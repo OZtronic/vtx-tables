@@ -73,7 +73,9 @@ Betaflight configurator.
 
 **RushFPV**
 
+- [Rush Tank Mini](https://oztronic.github.io/vtx-tables/model/rush-tank-mini.html) — SmartAudio · 6 bands · 48 channels · powers 25/200/500/800 mW
 - [Rush Tank Solo](https://oztronic.github.io/vtx-tables/model/rush-tank-solo.html) — SmartAudio · 6 bands · 48 channels · powers 25/400/800/MAX mW
+- [Rush Tank Ultimate Mini](https://oztronic.github.io/vtx-tables/model/rush-tank-ultimate-mini.html) — SmartAudio · 6 bands · 48 channels · powers 25/200/500/800 mW
 - [Rush Tiny Tank](https://oztronic.github.io/vtx-tables/model/rush-tiny-tank.html) — SmartAudio · 5 bands · 40 channels · powers 25/100/200/350 mW
 
 **Skyzone**
