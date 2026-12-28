@@ -327,5 +327,23 @@
     "source": "oficjalny preset Betaflight (betaflight/firmware-presets, presets/4.3/vtx/rush_sa2.1_vtx_tables.txt, opcja „Tiny Tank”: wartości SA 14/20/23/25, etykiety 25/100/200/350; wariant 48CH daje pełne pasmo E); wartości i etykiety zgodne cyfra w cyfrę z tabelą CLI w recenzji Oscara Lianga (oscarliang.com/rush-vtx-tank-plus-race-mini-tiny), pasma A/B/F/R identyczne w obu źródłach",
     "status": "zweryfikowana",
     "verified": "2026-12-28"
+  },
+  {
+    "id": "rush-tank-solo",
+    "model": "Rush Tank Solo",
+    "manufacturer": "RushFPV",
+    "protocol": "SmartAudio",
+    "file": "rush-tank-solo.json",
+    "bands": 6,
+    "channels": 48,
+    "powers_mw": [
+      25,
+      400,
+      800,
+      "MAX"
+    ],
+    "source": "oficjalny manual producenta „TANK SOLO 5.8GHz VTX USER MANUAL” (wydruk: siatka 48CH z pasmem LowRace, B5 = 5809 MHz, drabinka PIT/25/400/800/MAX) zgodny cyfra w cyfrę z opcją „Tank Solo” i opcją 48CH oficjalnego presetu Betaflight (betaflight/firmware-presets, presets/4.3/vtx/rush_sa2.1_vtx_tables.txt: wartości SA 14/26/29/32, etykiety 25/400/800/MAX)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
   }
 ]
