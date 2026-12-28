@@ -309,5 +309,23 @@
     "status": "zweryfikowana",
     "verified": "2026-12-28",
     "manual": "https://www.greathobbies.com/manuals/s/spb/spbtx800_manual.pdf"
+  },
+  {
+    "id": "rush-tiny-tank",
+    "model": "Rush Tiny Tank",
+    "manufacturer": "RushFPV",
+    "protocol": "SmartAudio",
+    "file": "rush-tiny-tank.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      100,
+      200,
+      350
+    ],
+    "source": "oficjalny preset Betaflight (betaflight/firmware-presets, presets/4.3/vtx/rush_sa2.1_vtx_tables.txt, opcja „Tiny Tank”: wartości SA 14/20/23/25, etykiety 25/100/200/350; wariant 48CH daje pełne pasmo E); wartości i etykiety zgodne cyfra w cyfrę z tabelą CLI w recenzji Oscara Lianga (oscarliang.com/rush-vtx-tank-plus-race-mini-tiny), pasma A/B/F/R identyczne w obu źródłach",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
   }
 ]
