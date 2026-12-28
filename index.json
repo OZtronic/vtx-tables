@@ -416,5 +416,23 @@
     "source": "oficjalny dump CLI producenta (geprc.com, plik MATEN-1.2G-5W-VTX-PRO-IRC-Tramp1080-1360M.txt: pasma BAND_A 1080-1360 i BAND_B 1200-1340, wartości 25/400/800/5000, etykiety 25/400/800/5W); te same zestawy częstotliwości pasm A i B oraz 16 kanałów potwierdza niezależny sprzedawca (rc-store.com.ua), a karta produktu producenta podaje ten sam zakres 1080-1360 MHz i moce 25/400/800/5000 mW/Pit",
     "status": "zweryfikowana",
     "verified": "2026-12-28"
+  },
+  {
+    "id": "geprc-maten-1-2g-2w",
+    "model": "GEPRC MATEN 1.2G 2W VTX",
+    "manufacturer": "GEPRC",
+    "protocol": "IRC Tramp",
+    "file": "geprc-maten-1-2g-2w.json",
+    "bands": 1,
+    "channels": 8,
+    "powers_mw": [
+      25,
+      400,
+      800,
+      2000
+    ],
+    "source": "materiały producenta zgodne cyfra w cyfrę w trzech miejscach: specyfikacja (9 kanałów 1080/1120/1160/1200/1240/1280/1320/1360/1220, moce 25/400/800/2000/Pit, IRC Tramp, zakres 1080–1360 MHz), tabela obsługi przyciskiem (CH1–CH9) oraz wydruk na obudowie nadajnika (CH1/1080, CH2/1120, CH3/1160, CH4/1200, CH5/1240, CH6/1280, CH7/1320, CH8/1360, CH9/1220); zdjęcia materiałów producenta dosłał właściciel bazy, który miał ten nadajnik. Plik zawiera 8 z 9 kanałów w kolejności producenta (tabela Betaflight przyjmuje maksymalnie 8 kanałów w paśmie) — pełna lista 9 kanałów na stronie modelu. Model dodany decyzją właściciela bazy",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
   }
 ]

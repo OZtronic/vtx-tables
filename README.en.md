@@ -36,6 +36,7 @@ Betaflight configurator.
 
 **GEPRC**
 
+- [GEPRC MATEN 1.2G 2W VTX](https://oztronic.github.io/vtx-tables/model/geprc-maten-1-2g-2w.html) — IRC Tramp · 1 bands · 8 channels · powers 25/400/800/2000 mW
 - [GEPRC MATEN 1.2G 5W VTX PRO](https://oztronic.github.io/vtx-tables/model/geprc-maten-1-2g-5w-pro.html) — IRC Tramp · 2 bands · 16 channels · powers 25/400/800/5000 mW
 - [GEPRC MATEN 5.8G 10W VTX PRO](https://oztronic.github.io/vtx-tables/model/geprc-maten-10w-pro.html) — IRC Tramp · 8 bands · 64 channels · powers 25/2500/5000/10000 mW
 
