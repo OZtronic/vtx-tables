@@ -1,0 +1,146 @@
+{
+    "description": "Betaflight VTX Config file for FT Systems FT VTX 4.8-7.2GHz 4W 176CH (IRC Tramp; LOW profile bands, full band list on the model page)",
+    "version": "1.0",
+    "vtx_table": {
+        "bands_list": [
+            {
+                "name": "BAND_Q",
+                "letter": "Q",
+                "is_factory_band": false,
+                "frequencies": [
+                    4867,
+                    4884,
+                    4921,
+                    4958,
+                    4995,
+                    5032,
+                    5069,
+                    5099
+                ]
+            },
+            {
+                "name": "BAND_O",
+                "letter": "O",
+                "is_factory_band": false,
+                "frequencies": [
+                    4990,
+                    5020,
+                    5050,
+                    5080,
+                    5110,
+                    5140,
+                    5170,
+                    5200
+                ]
+            },
+            {
+                "name": "BAND_R",
+                "letter": "R",
+                "is_factory_band": false,
+                "frequencies": [
+                    5325,
+                    5348,
+                    5366,
+                    5384,
+                    5402,
+                    5420,
+                    5438,
+                    5456
+                ]
+            },
+            {
+                "name": "BAND_P",
+                "letter": "P",
+                "is_factory_band": false,
+                "frequencies": [
+                    5333,
+                    5373,
+                    5413,
+                    5453,
+                    5493,
+                    5533,
+                    5573,
+                    5613
+                ]
+            },
+            {
+                "name": "BAND_N",
+                "letter": "N",
+                "is_factory_band": false,
+                "frequencies": [
+                    5362,
+                    5399,
+                    5436,
+                    5473,
+                    5510,
+                    5547,
+                    5584,
+                    5621
+                ]
+            },
+            {
+                "name": "BAND_S",
+                "letter": "S",
+                "is_factory_band": false,
+                "frequencies": [
+                    5474,
+                    5492,
+                    5510,
+                    5528,
+                    5546,
+                    5564,
+                    5582,
+                    5600
+                ]
+            },
+            {
+                "name": "BAND_K",
+                "letter": "K",
+                "is_factory_band": false,
+                "frequencies": [
+                    5705,
+                    5685,
+                    5665,
+                    5645,
+                    5885,
+                    5905,
+                    5925,
+                    5945
+                ]
+            },
+            {
+                "name": "BAND_I",
+                "letter": "I",
+                "is_factory_band": false,
+                "frequencies": [
+                    5865,
+                    5845,
+                    5825,
+                    5805,
+                    5785,
+                    5765,
+                    5745,
+                    5725
+                ]
+            }
+        ],
+        "powerlevels_list": [
+            {
+                "value": 9,
+                "label": "0"
+            },
+            {
+                "value": 25,
+                "label": "25"
+            },
+            {
+                "value": 2000,
+                "label": "2W"
+            },
+            {
+                "value": 4000,
+                "label": "4W"
+            }
+        ]
+    }
+}

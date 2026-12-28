@@ -37,6 +37,8 @@ Betaflight configurator.
 **FT Systems**
 
 - [FT VTX 1.2GHz 4W](https://oztronic.github.io/vtx-tables/model/ft-vtx-1-2g-4w.html) — IRC Tramp · 2 bands · 16 channels · powers 25/2000/4000 mW
+- [FT VTX 4.8–7.2GHz 4W 176CH](https://oztronic.github.io/vtx-tables/model/ft-vtx-4-8-7-2g-4w.html) — IRC Tramp · 8 bands · 64 channels · powers 25/2000/4000 mW
+- [FT VTX 7.2GHz 5W 64CH](https://oztronic.github.io/vtx-tables/model/ft-vtx-7-2g-5w.html) — IRC Tramp · 8 bands · 64 channels · powers 25/2500/5000 mW
 
 **GEPRC**
 
@@ -51,6 +53,7 @@ Betaflight configurator.
 
 **iFlight**
 
+- [iFlight Borg Race 5.8G 200mW](https://oztronic.github.io/vtx-tables/model/iflight-borg-race.html) — IRC Tramp · 2 bands · 16 channels · powers 25/100/200 mW
 - [iFlight SucceX Force](https://oztronic.github.io/vtx-tables/model/iflight-succex-force.html) — IRC Tramp · 5 bands · 40 channels · powers 25/100/400/800 mW
 
 **ImmersionRC**
@@ -73,10 +76,14 @@ Betaflight configurator.
 
 **RushFPV**
 
+- [Rush Max Solo XBAND 4.9G](https://oztronic.github.io/vtx-tables/model/rush-max-solo-xband.html) — IRC Tramp · 1 bands · 8 channels · powers 25/500/1000/2500 mW
 - [Rush Tank Mini](https://oztronic.github.io/vtx-tables/model/rush-tank-mini.html) — SmartAudio · 6 bands · 48 channels · powers 25/200/500/800 mW
 - [Rush Tank Solo](https://oztronic.github.io/vtx-tables/model/rush-tank-solo.html) — SmartAudio · 6 bands · 48 channels · powers 25/400/800/MAX mW
 - [Rush Tank Ultimate Mini](https://oztronic.github.io/vtx-tables/model/rush-tank-ultimate-mini.html) — SmartAudio · 6 bands · 48 channels · powers 25/200/500/800 mW
 - [Rush Tiny Tank](https://oztronic.github.io/vtx-tables/model/rush-tiny-tank.html) — SmartAudio · 5 bands · 40 channels · powers 25/100/200/350 mW
+- [RushFPV 1.3GHz 4W VTX V2](https://oztronic.github.io/vtx-tables/model/rush-1-3g-4w-v2.html) — IRC Tramp · 2 bands · 16 channels · powers 25/200/1000/4000 mW
+- [RushFPV 3.3GHz 2W VTX (BAND-A)](https://oztronic.github.io/vtx-tables/model/rush-3-3g-2w.html) — IRC Tramp · 1 bands · 8 channels · powers 25/200/1000/2000 mW
+- [RushFPV 3.3GHz 4W VTX](https://oztronic.github.io/vtx-tables/model/rush-3-3g-4w.html) — IRC Tramp · 2 bands · 16 channels · powers 25/200/1000/4000 mW
 
 **Skyzone**
 

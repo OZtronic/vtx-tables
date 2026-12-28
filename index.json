@@ -625,5 +625,128 @@
   "source": "wydruk producenta w manualu serii TANK (czysta siatka 48CH: pasma A/B/E/F/R/LowRace, B5 = 5809 MHz; tabela mocy serii: 25/200/500/800 mW) zgodny cyfra w cyfrę z oficjalnym presetem Betaflight (betaflight/firmware-presets, rush_sa2.1_vtx_tables.txt: wartości SA 14/23/27/29, etykiety 25/200/500/800) oraz z kompilacją fpv-db.com",
   "status": "zweryfikowana",
   "verified": "2026-12-28"
+ },
+ {
+  "id": "iflight-borg-race",
+  "model": "iFlight Borg Race 5.8G 200mW",
+  "manufacturer": "iFlight",
+  "protocol": "IRC Tramp",
+  "file": "iflight-borg-race.json",
+  "bands": 2,
+  "channels": 16,
+  "powers_mw": [
+   25,
+   100,
+   200
+  ],
+  "source": "tabela przepisana z instrukcji producenta iFlight BV19232 w kompilacji fpv-db.com (pasma RACEBAND 5658–5917 i LOWRACE 5362–5621, wartości i etykiety Tramp 25/100/200); niezależni sprzedawcy (iflight-rc.eu, hobbydrone.cz) potwierdzają 16CH, IRC Tramp i drabinkę PIT/25/100/200 mW",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "rush-max-solo-xband",
+  "model": "Rush Max Solo XBAND 4.9G",
+  "manufacturer": "RushFPV",
+  "protocol": "IRC Tramp",
+  "file": "rush-max-solo-xband.json",
+  "bands": 1,
+  "channels": 8,
+  "powers_mw": [
+   25,
+   500,
+   1000,
+   2500
+  ],
+  "source": "manual producenta modelu DA30-1 (kopia instrukcji Rush Max Solo X-Band: kanały 4990–5200 MHz co 30 MHz, moce Pit/25/500/1000/2500, IRC Tramp) zgodny cyfra w cyfrę z ofertami niezależnych sprzedawców (fpvkit.com.ua, uangel1988.com, fpvstorerc.com). Inny model niż 5.8G Max Solo",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "ft-vtx-7-2g-5w",
+  "model": "FT VTX 7.2GHz 5W 64CH",
+  "manufacturer": "FT Systems",
+  "protocol": "IRC Tramp",
+  "file": "ft-vtx-7-2g-5w.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   2500,
+   5000
+  ],
+  "source": "oficjalny plik ustawień producenta „7D2 T-5.json\" (ft.systems) zgodny cyfra w cyfrę z tabelą w oficjalnym manualu producenta FT_VTX_7.2-MHZ-5W (str. 4) oraz z kompilacją fpv-db.com; poziomy 9/25/2500/5000 z etykietami 0/25/2.5/5W (poziom 9/„0\" to PIT — poza powers_mw, jak przy FT 1.2G)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "ft-vtx-4-8-7-2g-4w",
+  "model": "FT VTX 4.8–7.2GHz 4W 176CH",
+  "manufacturer": "FT Systems",
+  "protocol": "IRC Tramp",
+  "file": "ft-vtx-4-8-7-2g-4w.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   2000,
+   4000
+  ],
+  "source": "oficjalne pliki CLI producenta (archiwum VTX-4-8-7-2-CLI-1.zip z ft.systems: profile LOW/MID/HIGH, 22 pasma BAND_A–BAND_V) zgodne cyfra w cyfrę z tabelą w oficjalnym manualu producenta FT_VTX_4.8_7.2_GHZ (str. 4) oraz z kompilacją fpv-db.com. Plik zawiera 8 pasm profilu LOW (limit 64 kanałów Betaflight) — pełna lista 22 pasm na stronie modelu. Poziomy 9/25/2000/4000 z etykietami PIT/25/2W/4W (PIT poza powers_mw)",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "rush-3-3g-2w",
+  "model": "RushFPV 3.3GHz 2W VTX (BAND-A)",
+  "manufacturer": "RushFPV",
+  "protocol": "IRC Tramp",
+  "file": "rush-3-3g-2w.json",
+  "bands": 1,
+  "channels": 8,
+  "powers_mw": [
+   25,
+   200,
+   1000,
+   2000
+  ],
+  "source": "oficjalny plik producenta RUSHFPV_3G3_BAND-A(2).json (Dysk RushFPV, kopia w fpv-db.com: BAND-A 3330–3470, wartości 25/200/1000/2000, etykiety 25/200/1/2) zgodny cyfra w cyfrę z arkuszem specyfikacji producenta i tabelami u niezależnych sprzedawców (flasharmy.com.ua, kaimanzhuo.com); protokół IRC Tramp z arkusza producenta. Wariant BAND-B to osobny sprzęt (inny sitodruk obudowy i antena) — producent wydaje dla niego osobny plik",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "rush-3-3g-4w",
+  "model": "RushFPV 3.3GHz 4W VTX",
+  "manufacturer": "RushFPV",
+  "protocol": "IRC Tramp",
+  "file": "rush-3-3g-4w.json",
+  "bands": 2,
+  "channels": 16,
+  "powers_mw": [
+   25,
+   200,
+   1000,
+   4000
+  ],
+  "source": "oficjalny plik producenta RUSH_3G3_4W_VTX.json (Dysk RushFPV, kopia w fpv-db.com: BAND-A 3330–3470, BAND-B 3170–3310, wartości 25/200/1000/4000, etykiety 25/200/1/4) zgodny cyfra w cyfrę z arkuszem specyfikacji producenta (REV. A, 12-05-2024: stopnie PIT/25/200/1000/4000, protokół IRC Tramp), z tabelami sprzedawców (hkcorewing.com, fpvstorerc.com) oraz z niezależnym dumpem w vtx-tables.vercel.app",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
+ },
+ {
+  "id": "rush-1-3g-4w-v2",
+  "model": "RushFPV 1.3GHz 4W VTX V2",
+  "manufacturer": "RushFPV",
+  "protocol": "IRC Tramp",
+  "file": "rush-1-3g-4w-v2.json",
+  "bands": 2,
+  "channels": 16,
+  "powers_mw": [
+   25,
+   200,
+   1000,
+   4000
+  ],
+  "source": "arkusz specyfikacji producenta „1.3GHz 4W Video Transmitter\" REV. A 12-05-2024 (1G3 BAND A 1080–1360, BAND B 1200–1340 z 1258, stopnie PIT/25/200/1000/4000) zgodny cyfra w cyfrę z oficjalnym plikiem producenta RUSHFPV-1G3_4W_newest_VTX.json (kopia w fpv-db.com: wartości 25/200/1000/4000, etykiety 25/200/1/4) oraz z tabelą sprzedawcy rcdrone.top (IRC Tramp). Starszy plik producenta (V1) ma puste pasmo A i inną drabinkę — nie wchodzi",
+  "status": "zweryfikowana",
+  "verified": "2026-12-28"
  }
 ]

@@ -1,0 +1,41 @@
+{
+    "description": "Betaflight VTX Config file for Rush Max Solo XBAND 4.9G (model DA30-1, 2.5W, IRC Tramp)",
+    "version": "1.0",
+    "vtx_table": {
+        "bands_list": [
+            {
+                "name": "XBAND",
+                "letter": "X",
+                "is_factory_band": false,
+                "frequencies": [
+                    4990,
+                    5020,
+                    5050,
+                    5080,
+                    5110,
+                    5140,
+                    5170,
+                    5200
+                ]
+            }
+        ],
+        "powerlevels_list": [
+            {
+                "value": 25,
+                "label": "25"
+            },
+            {
+                "value": 500,
+                "label": "500"
+            },
+            {
+                "value": 1000,
+                "label": "1000"
+            },
+            {
+                "value": 2500,
+                "label": "2500"
+            }
+        ]
+    }
+}
