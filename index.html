@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabele VTX — OZtronic</title>
+<meta name="description" content="Baza zweryfikowanych tabel pasm i mocy nadajników wideo (VTX) projektu FCbridge / OZtronic. Podgląd tabeli i pobranie pliku JSON do Betaflight.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%232ea88a'/%3E%3Cstop offset='.45' stop-color='%231f7a9e'/%3E%3Cstop offset='1' stop-color='%235b4bc4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='24' cy='24' r='24' fill='url(%23g)'/%3E%3Cpath d='M26.5 11 L14.5 27.5 h6 L20.5 37 L33 19.5 h-6.5 z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+body{font-family:system-ui,Arial,sans-serif;background:linear-gradient(180deg,#dbe5ee,#eef2f5);background-attachment:fixed;color:#222;margin:0}
+header{position:relative;background:linear-gradient(90deg,#2ea88a,#1f7a9e 45%,#5b4bc4);color:#fff;text-align:center;padding:24px 14px 26px;box-shadow:0 4px 14px rgba(31,122,158,.35)}
+header h1{margin:8px 0 2px;font-size:26px}
+header p{margin:0;opacity:.92;font-size:14.5px}
+main{max-width:860px;margin:0 auto;padding:18px 12px 30px}
+.card{background:#fff;border:1px solid #dde5ec;border-radius:16px;box-shadow:0 2px 10px rgba(20,40,60,.07);padding:16px 18px;margin-bottom:16px}
+.card h2{font-size:17px;font-weight:800;margin:0 0 6px}
+.card h2::before{content:'';display:inline-block;width:4px;height:16px;border-radius:2px;background:linear-gradient(180deg,#2ea88a,#5b4bc4);margin-right:8px;vertical-align:-2px}
+.card p{line-height:1.5;margin:6px 0}
+.hint{color:#6a7683;font-size:13.5px;line-height:1.5}
+.pill{display:inline-block;padding:3px 12px;border-radius:20px;background:#e8edf1;color:#444;font-size:13px;font-weight:600}
+button{background:#f2f5f7;color:#33414f;border:1px solid #d5dbe1;border-radius:8px;padding:10px 14px;font-size:14px;margin:0 6px 6px 0;cursor:pointer}
+button.pri{background:linear-gradient(90deg,#2ea88a,#1f7a9e);color:#fff;border-color:transparent;box-shadow:0 2px 6px rgba(31,122,158,.35);font-weight:700}
+.dbtn{display:inline-block;padding:10px 16px;margin:0 8px 6px 0;border:2px solid #159a7d;border-radius:10px;background:#e9f6f2;color:#17323b;font-weight:700;font-size:15px;text-decoration:none}
+a{color:#1f7a9e}
+.langbar{margin-top:12px}
+.langbar button{background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.55);font-weight:700;padding:6px 18px;border-radius:10px}
+.langbar button.on{background:#fff;color:#1f5f7e;border-color:#fff}
+input[type=search]{font-size:16px;padding:10px 12px;border-radius:8px;border:1px solid #c9d2da;width:100%;box-sizing:border-box;margin:4px 0 10px}
+.model{display:block;width:100%;text-align:left;background:#f7fafc;border:1px solid #dde4ea;border-radius:12px;padding:12px 14px;margin:0 0 8px;cursor:pointer}
+.model:hover{border-color:#1f7a9e}
+.model.on{border-color:#1f7a9e;background:#e9f6f2;box-shadow:0 2px 8px rgba(31,122,158,.18)}
+.model .nm{font-size:16px;font-weight:800;color:#16222e}
+.model .mt{color:#6a7683;font-size:13px;margin-top:3px;line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chip{background:#eef2f5;border:1px solid #dde4ea;border-radius:6px;padding:2px 7px;font-size:13px}
+.bandh{margin:10px 0 3px;font-size:15px}
+.bandh .fac{color:#6a7683;font-size:12.5px;font-weight:400}
+.meta{color:#6a7683;font-size:13px;line-height:1.6;margin-top:10px}
+.meta b{color:#33414f}
+footer{max-width:860px;margin:0 auto;padding:0 12px 26px;text-align:center;color:#6a7683;font-size:13px;line-height:1.6}
+.err{color:#a33333;font-weight:600}
+</style>
+</head>
+<body>
+<header>
+<svg viewBox="0 0 48 48" width="52" height="52" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="15.5" stroke="#fff" stroke-width="3.2"/><path d="M26.5 11 L14.5 27.5 h6 L20.5 37 L33 19.5 h-6.5 z" fill="#fff"/><circle cx="35" cy="13" r="2.3" fill="#fff"/><circle cx="13" cy="35" r="2.3" fill="#fff"/></svg>
+<h1 data-t="title">Tabele VTX</h1>
+<p data-t="subtitle">Zweryfikowane tabele pasm i mocy nadajników wideo</p>
+<div class="langbar">
+<button id="btnPl" type="button" onclick="setLang('pl')">PL</button>
+<button id="btnEn" type="button" onclick="setLang('en')">EN</button>
+</div>
+</header>
+<main>
+<div class="card">
+<h2 data-t="introT">Baza projektu FCbridge</h2>
+<p data-t="intro">To jest baza tabel VTX projektu FCbridge. Panel FCbridge pobiera stąd tabelę wybranego modelu i wgrywa ją do kontrolera lotu. Tutaj podejrzysz każdą tabelę i pobierzesz jej plik — ten sam, który wgrywa FCbridge i konfigurator Betaflight. Każda tabela jest zweryfikowana przed dodaniem; firmware nigdy nie zgaduje.</p>
+<p>
+<a class="dbtn" href="https://github.com/OZtronic/fcbridge">FCbridge</a>
+<a class="dbtn" href="https://github.com/OZtronic/camtrigger">CamTrigger</a>
+</p>
+</div>
+<div class="card">
+<h2 data-t="pickT">Wybierz model nadajnika</h2>
+<input type="search" id="szukaj" data-tph="searchPh" placeholder="Szukaj modelu, np. Unify albo TX805">
+<div id="lista"><p class="hint" data-t="loading">Ładuję…</p></div>
+<div id="podglad"></div>
+</div>
+<div class="card">
+<h2 data-t="missingT">Brakuje Twojego modelu?</h2>
+<p><span data-t="missing">Zgłoś go w</span> <a href="https://github.com/OZtronic/vtx-tables/issues">Issues</a> <span data-t="missing2">albo komentarzem na kanale</span> <a href="https://www.youtube.com/@FPV-TAXI">FPV-TAXI</a> <span data-t="missing3">— dopiszemy model po weryfikacji tabeli z dwóch niezależnych źródeł. Do tego czasu wgraj tabelę ręcznie w Betaflight.</span></p>
+</div>
+<div class="card">
+<h2 data-t="supportT">Wsparcie</h2>
+<p data-t="support">FCbridge i CamTrigger to darmowe projekty hobbystyczne. Jeśli Ci się przydają, możesz postawić nam kawę:</p>
+<p>
+<a class="dbtn" href="https://ko-fi.com/fpvtaxi">Ko-fi</a>
+<a class="dbtn" href="https://buycoffee.to/fpv-taxi">BuyCoffee</a>
+</p>
+</div>
+</main>
+<footer>
+© 2026 OZtronic · <span data-t="foot">Tabele pochodzą ze źródeł podanych przy każdym modelu i są zebrane jako dane konfiguracyjne dla użytkowników.</span>
+</footer>
+<script>
+var T={
+pl:{title:'Tabele VTX',subtitle:'Zweryfikowane tabele pasm i mocy nadajników wideo',
+introT:'Baza projektu FCbridge',
+intro:'To jest baza tabel VTX projektu FCbridge. Panel FCbridge pobiera stąd tabelę wybranego modelu i wgrywa ją do kontrolera lotu. Tutaj podejrzysz każdą tabelę i pobierzesz jej plik — ten sam, który wgrywa FCbridge i konfigurator Betaflight. Każda tabela jest zweryfikowana przed dodaniem; firmware nigdy nie zgaduje.',
+pickT:'Wybierz model nadajnika',searchPh:'Szukaj modelu, np. Unify albo TX805',loading:'Ładuję…',
+loadErr:'Nie udało się wczytać bazy. Odśwież stronę.',noMatch:'Brak modeli dla tego zapytania.',
+bands:'pasm',channels:'kanałów',previewT:'Tabela do wgrania',factory:'fabryczne',custom:'własne',
+powers:'Poziomy mocy',download:'Pobierz plik JSON',
+dlNote:'Plik wgrasz w konfiguratorze Betaflight (zakładka VTX) albo automatycznie przez FCbridge.',
+protocol:'Protokół',source:'Źródło',verified:'Zweryfikowano',
+variantWarn:'Wybór regionu nie zmienia nadajnika — tabela musi pasować do wersji, którą faktycznie masz w dronie.',
+missingT:'Brakuje Twojego modelu?',missing:'Zgłoś go w',missing2:'albo komentarzem na kanale',
+missing3:'— dopiszemy model po weryfikacji tabeli z dwóch niezależnych źródeł. Do tego czasu wgraj tabelę ręcznie w Betaflight.',
+supportT:'Wsparcie',support:'FCbridge i CamTrigger to darmowe projekty hobbystyczne. Jeśli Ci się przydają, możesz postawić nam kawę:',
+foot:'Tabele pochodzą ze źródeł podanych przy każdym modelu i są zebrane jako dane konfiguracyjne dla użytkowników.'},
+en:{title:'VTX Tables',subtitle:'Verified video transmitter band and power tables',
+introT:'The FCbridge project library',
+intro:'This is the VTX table library of the FCbridge project. The FCbridge panel downloads the table of the model you pick from here and loads it into the flight controller. Here you can preview every table and download its file — the same file FCbridge and the Betaflight configurator load. Every table is verified before it is added; the firmware never guesses.',
+pickT:'Pick your transmitter model',searchPh:'Search a model, e.g. Unify or TX805',loading:'Loading…',
+loadErr:'Could not load the library. Refresh the page.',noMatch:'No models match your search.',
+bands:'bands',channels:'channels',previewT:'Table',factory:'factory',custom:'custom',
+powers:'Power levels',download:'Download the JSON file',
+dlNote:'Load the file in the Betaflight configurator (VTX tab), or automatically with FCbridge.',
+protocol:'Protocol',source:'Source',verified:'Verified',
+variantWarn:'Picking a region does not change your transmitter — the table must match the version you actually have in the quad.',
+missingT:'Your model is missing?',missing:'Report it in',missing2:'or as a comment on the',
+missing3:'channel — we will add the model after verifying its table from two independent sources. Until then, load the table manually in Betaflight.',
+supportT:'Support',support:'FCbridge and CamTrigger are free hobby projects. If they help you, you can buy us a coffee:',
+foot:'The tables come from the sources listed with each model and are collected as configuration data for users.'}
+};
+var lang=localStorage.getItem('vtxweb-lang')||'pl';
+if(!T[lang])lang='pl';
+var indeks=[],wybrany=null,wariant='file';
+function L(k){return T[lang][k];}
+function escHtml(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function setLang(l){lang=l;localStorage.setItem('vtxweb-lang',l);applyLang();}
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.title=L('title')+' — OZtronic';
+  var els=document.querySelectorAll('[data-t]');
+  for(var i=0;i<els.length;i++)els[i].textContent=L(els[i].getAttribute('data-t'));
+  var ph=document.querySelectorAll('[data-tph]');
+  for(var j=0;j<ph.length;j++)ph[j].placeholder=L(ph[j].getAttribute('data-tph'));
+  document.getElementById('btnPl').className=lang==='pl'?'on':'';
+  document.getElementById('btnEn').className=lang==='en'?'on':'';
+  rysujListe();
+  if(wybrany)rysujPodglad();
+}
+function warianty(m){
+  var v=[];
+  if(m.file)v.push({k:'file',etyk:''});
+  if(m.file_fcc)v.push({k:'file_fcc',etyk:'FCC'});
+  if(m.file_lbt)v.push({k:'file_lbt',etyk:'LBT (EU)'});
+  return v;
+}
+function rysujListe(){
+  var d=document.getElementById('lista');if(!d)return;
+  var q=(document.getElementById('szukaj').value||'').toLowerCase();
+  var h='';
+  indeks.forEach(function(m){
+    if(q&&m.model.toLowerCase().indexOf(q)<0&&m.manufacturer.toLowerCase().indexOf(q)<0)return;
+    var on=wybrany&&wybrany.id===m.id;
+    h+='<button type="button" class="model'+(on?' on':'')+'" onclick="wybierz(\''+m.id+'\')">';
+    h+='<span class="nm">'+escHtml(m.model)+'</span> <span class="pill">'+escHtml(m.protocol)+'</span>';
+    h+='<div class="mt">'+escHtml(m.manufacturer)+' · '+m.bands+' '+L('bands')+' · '+m.channels+' '+L('channels')+' · '+m.powers_mw.join('/')+' mW</div>';
+    h+='</button>';
+  });
+  d.innerHTML=h||('<p class="hint">'+L('noMatch')+'</p>');
+}
+function wybierz(id){
+  indeks.forEach(function(m){if(m.id===id)wybrany=m;});
+  if(!wybrany)return;
+  var v=warianty(wybrany);
+  wariant=v[0].k;
+  rysujListe();
+  wczytajTabele();
+}
+function wczytajTabele(){
+  var d=document.getElementById('podglad');
+  d.innerHTML='<p class="hint">'+L('loading')+'</p>';
+  fetch(wybrany[wariant]).then(function(r){return r.json();}).then(function(t){
+    wybrany._tabela=t;
+    rysujPodglad();
+  }).catch(function(){d.innerHTML='<p class="err">'+L('loadErr')+'</p>';});
+}
+function ustawWariant(k){wariant=k;wczytajTabele();}
+function rysujPodglad(){
+  var d=document.getElementById('podglad');if(!d||!wybrany||!wybrany._tabela)return;
+  var t=wybrany._tabela.vtx_table;if(!t){d.innerHTML='';return;}
+  var h='<div style="border-top:1px solid #e3e8ec;margin-top:6px;padding-top:10px">';
+  h+='<div style="font-size:15.5px;font-weight:800;margin-bottom:4px">'+escHtml(wybrany.model)+' — '+L('previewT')+'</div>';
+  var vs=warianty(wybrany);
+  if(vs.length>1){
+    h+='<div style="margin:6px 0">';
+    vs.forEach(function(v){h+='<button type="button" class="'+(wariant===v.k?'pri':'')+'" onclick="ustawWariant(\''+v.k+'\')">'+v.etyk+'</button>';});
+    h+='</div><p class="hint">'+L('variantWarn')+'</p>';
+  }
+  t.bands_list.forEach(function(b){
+    h+='<div class="bandh"><b>'+escHtml(b.letter)+' · '+escHtml(b.name)+'</b> <span class="fac">'+(b.is_factory_band?L('factory'):L('custom'))+'</span></div>';
+    h+='<div class="chips">';
+    b.frequencies.forEach(function(f,i){
+      h+='<span class="chip">'+(i+1)+': <b>'+f+'</b> MHz</span>';
+    });
+    h+='</div>';
+  });
+  h+='<div class="bandh"><b>'+L('powers')+'</b></div><div class="chips">';
+  t.powerlevels_list.forEach(function(p){
+    var et=String(p.label);
+    h+='<span class="chip"><b>'+escHtml(et)+'</b>'+(/^[0-9]+$/.test(et)?' mW':'')+'</span>';
+  });
+  h+='</div>';
+  h+='<p style="margin-top:14px"><a class="dbtn" href="'+escHtml(wybrany[wariant])+'" download="'+escHtml(wybrany[wariant])+'">'+L('download')+'</a></p>';
+  h+='<p class="hint">'+L('dlNote')+'</p>';
+  h+='<div class="meta"><b>'+L('protocol')+':</b> '+escHtml(wybrany.protocol)+' · <b>'+L('verified')+':</b> '+escHtml(wybrany.verified)+'<br><b>'+L('source')+':</b> '+escHtml(wybrany.source)+'</div>';
+  h+='</div>';
+  d.innerHTML=h;
+}
+document.getElementById('szukaj').addEventListener('input',rysujListe);
+fetch('index.json').then(function(r){return r.json();}).then(function(d){
+  indeks=d;applyLang();
+}).catch(function(){
+  document.getElementById('lista').innerHTML='<p class="err">'+L('loadErr')+'</p>';
+  applyLang();
+});
+</script>
+</body>
+</html>

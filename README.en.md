@@ -13,6 +13,15 @@ Every table in this repository is **verified** before it is
 added (rules below). A table that fails the checks never
 enters the index — the firmware never guesses.
 
+## Web app
+
+No need to dig through the files: the same library works as a
+web page —
+**[oztronic.github.io/vtx-tables](https://oztronic.github.io/vtx-tables/)**.
+Pick a model from the list (there is a search box), see the full
+table and download the JSON file, ready to load in the
+Betaflight configurator.
+
 ## Models in the index
 
 | Model (name from the case) | Protocol | Bands | Powers | Source |

@@ -12,6 +12,13 @@ Każda tabela w tym repozytorium jest **zweryfikowana** przed
 dodaniem (zasady niżej). Tabela, która nie przechodzi kontroli,
 nie trafia do indeksu — firmware nigdy nie zgaduje.
 
+## Aplikacja webowa
+
+Nie musisz grzebać w plikach: ta sama baza działa jako strona —
+**[oztronic.github.io/vtx-tables](https://oztronic.github.io/vtx-tables/)**.
+Wybierasz model z listy (jest wyszukiwarka), widzisz całą tabelę
+i pobierasz plik JSON gotowy do wgrania w konfiguratorze Betaflight.
+
 ## Modele w indeksie
 
 | Model (nazwa z obudowy) | Protokół | Pasma | Moce | Źródło |
