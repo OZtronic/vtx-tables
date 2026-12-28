@@ -380,5 +380,41 @@
     "source": "oficjalny plik JSON producenta SpeedyBee-TX-ULTRA(USA).json (artykuł „TX1600 VTX table” na support.speedybee.cn; 6 pasm A/B/E/F/R/LowRace, wartości Tramp 25/100/200/500, etykiety 25/200/800/MAX) zgodny cyfra w cyfrę z tabelą CLI w niezależnej recenzji Oscara Lianga (oscarliang.com/speedybee-tx1600-ultra-vtx); etykieta „25” bez końcowej spacji (w pliku producenta „25 ” — normalizacja zapisu jak przy SucceX Force); wariant CE producenta ma etykietę „1W6” i nie wchodzi",
     "status": "zweryfikowana",
     "verified": "2026-12-28"
+  },
+  {
+    "id": "geprc-maten-10w-pro",
+    "model": "GEPRC MATEN 5.8G 10W VTX PRO",
+    "manufacturer": "GEPRC",
+    "protocol": "IRC Tramp",
+    "file": "geprc-maten-10w-pro.json",
+    "bands": 8,
+    "channels": 64,
+    "powers_mw": [
+      25,
+      2500,
+      5000,
+      10000
+    ],
+    "source": "wydruk producenta (manual MATEN 5.8G 10W VTX PRO: pełna tabela 13 pasm x 8 kanałów, moce 25 mW / 2,5 W / 5 W / 10 W / PIT) ze zdjęć ofert AliExpress oficjalnego sklepu GEPRC, zgodny cyfra w cyfrę z własnym dumpem CLI producenta (geprc.com, plik MATEN-5.8G-10W-VTX-PRO-IRC-Tramp104CH.txt: te same pasma i wartości 25/2500/5000/10000, etykiety 25/2W5/5W/10W). Plik zawiera 8 z 13 pasm (limit 64 kanałów Betaflight) — pełna lista wszystkich pasm na stronie modelu. Model dodany decyzją właściciela bazy, który miał ten nadajnik",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "geprc-maten-1-2g-5w-pro",
+    "model": "GEPRC MATEN 1.2G 5W VTX PRO",
+    "manufacturer": "GEPRC",
+    "protocol": "IRC Tramp",
+    "file": "geprc-maten-1-2g-5w-pro.json",
+    "bands": 2,
+    "channels": 16,
+    "powers_mw": [
+      25,
+      400,
+      800,
+      5000
+    ],
+    "source": "oficjalny dump CLI producenta (geprc.com, plik MATEN-1.2G-5W-VTX-PRO-IRC-Tramp1080-1360M.txt: pasma BAND_A 1080-1360 i BAND_B 1200-1340, wartości 25/400/800/5000, etykiety 25/400/800/5W); te same zestawy częstotliwości pasm A i B oraz 16 kanałów potwierdza niezależny sprzedawca (rc-store.com.ua), a karta produktu producenta podaje ten sam zakres 1080-1360 MHz i moce 25/400/800/5000 mW/Pit",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
   }
 ]

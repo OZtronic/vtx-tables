@@ -21,7 +21,7 @@ main{max-width:860px;margin:0 auto;padding:18px 12px 30px}
 .pill{display:inline-block;padding:3px 12px;border-radius:20px;background:#e8edf1;color:#444;font-size:13px;font-weight:600}
 button{background:#f2f5f7;color:#33414f;border:1px solid #d5dbe1;border-radius:8px;padding:10px 14px;font-size:14px;margin:0 6px 6px 0;cursor:pointer}
 button.pri{background:linear-gradient(90deg,#2ea88a,#1f7a9e);color:#fff;border-color:transparent;box-shadow:0 2px 6px rgba(31,122,158,.35);font-weight:700}
-.dbtn{display:inline-block;padding:10px 16px;margin:0 8px 6px 0;border:2px solid #159a7d;border-radius:10px;background:#e9f6f2;color:#17323b;font-weight:700;font-size:15px;text-decoration:none}
+.dbtn{display:inline-block;padding:10px 16px;margin:0 8px 4px 0;border:2px solid #159a7d;border-radius:10px;background:#e9f6f2;color:#17323b;font-weight:700;font-size:15px;text-decoration:none}
 a{color:#1f7a9e}
 .langbar{margin-top:12px}
 .langbar button{background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.55);font-weight:700;padding:6px 18px;border-radius:10px}
@@ -84,11 +84,7 @@ footer{max-width:860px;margin:0 auto;padding:0 12px 26px;text-align:center;color
 </div>
 <div class="card">
 <h2 data-t="supportT">Wsparcie</h2>
-<p data-t="support">FCbridge i CamTrigger to darmowe projekty hobbystyczne. Jeśli Ci się przydają, możesz postawić nam kawę:</p>
-<p>
-<a class="dbtn" href="https://ko-fi.com/fpvtaxi">Ko-fi</a>
-<a class="dbtn" href="https://buycoffee.to/fpv-taxi">BuyCoffee</a>
-</p>
+<div style="border-top:1px solid #e3e8ec;margin-top:12px;padding-top:12px"><div style="font-size:14px;color:#55606a;margin-bottom:10px" data-t="support">Firmware jest i będzie darmowy — wsparcie jest dobrowolne.</div><a class="dbtn" href="https://ko-fi.com/fpvtaxi" target="_blank" rel="noopener"><span style="color:#159a7d">♥</span> <span data-t="supKofi">Wesprzyj projekt (Ko-fi)</span></a><a class="dbtn" href="https://buycoffee.to/fpv-taxi" target="_blank" rel="noopener"><span style="color:#159a7d">☕︎</span> <span data-t="supCoffee">Postaw kawę (BuyCoffee, BLIK)</span></a></div>
 </div>
 </main>
 <footer>
@@ -109,7 +105,7 @@ protocol:'Protokół',source:'Źródło',verified:'Zweryfikowano',
 variantWarn:'Wybór regionu nie zmienia nadajnika — tabela musi pasować do wersji, którą faktycznie masz w dronie.',
 missingT:'Brakuje Twojego modelu?',missing:'Zgłoś go w',missing2:'albo komentarzem na kanale',
 missing3:'— dopiszemy model po weryfikacji tabeli z dwóch niezależnych źródeł. Do tego czasu wgraj tabelę ręcznie w Betaflight.',
-supportT:'Wsparcie',support:'FCbridge i CamTrigger to darmowe projekty hobbystyczne. Jeśli Ci się przydają, możesz postawić nam kawę:',
+supportT:'Wsparcie',support:'Firmware jest i będzie darmowy — wsparcie jest dobrowolne.',supKofi:'Wesprzyj projekt (Ko-fi)',supCoffee:'Postaw kawę (BuyCoffee, BLIK)',fullT:'Pełna tabela producenta (wszystkie pasma)',
 foot:'Tabele pochodzą ze źródeł podanych przy każdym modelu i są zebrane jako dane konfiguracyjne dla użytkowników.',
 noBfT:'Brak wsparcia dla tabel Betaflight',tagBw:'brak tabel Betaflight',manualT:'Manual producenta',manualOpen:'otwórz manual',manualBrak:'Brak zweryfikowanego linku od producenta.'},
 en:{title:'VTX Tables',subtitle:'Verified video transmitter band and power tables',
@@ -125,7 +121,7 @@ protocol:'Protocol',source:'Source',verified:'Verified',
 variantWarn:'Picking a region does not change your transmitter — the table must match the version you actually have in the quad.',
 missingT:'Your model is missing?',missing:'Report it in',missing2:'or as a comment on the',
 missing3:'channel — we will add the model after verifying its table from two independent sources. Until then, load the table manually in Betaflight.',
-supportT:'Support',support:'FCbridge and CamTrigger are free hobby projects. If they help you, you can buy us a coffee:',
+supportT:'Support',support:'The firmware is and will stay free — support is entirely voluntary.',supKofi:'Support the project (Ko-fi)',supCoffee:'Buy a coffee (BuyCoffee, BLIK)',fullT:'Full manufacturer table (all bands)',
 foot:'The tables come from the sources listed with each model and are collected as configuration data for users.',
 noBfT:'No Betaflight table support',tagBw:'no Betaflight tables',manualT:"Manufacturer's manual",manualOpen:'open the manual',manualBrak:'No verified link from the manufacturer.'},
 de:{title:'VTX-Tabellen',subtitle:'Geprüfte Band- und Leistungstabellen für Videosender',
@@ -141,13 +137,13 @@ protocol:'Protokoll',source:'Quelle',verified:'Geprüft',
 variantWarn:'Die Regionswahl ändert deinen Sender nicht — die Tabelle muss zu der Version passen, die du wirklich im Copter hast.',
 missingT:'Dein Modell fehlt?',missing:'Melde es in den',missing2:'oder als Kommentar auf dem Kanal',
 missing3:'— wir ergänzen das Modell, nachdem wir die Tabelle aus zwei unabhängigen Quellen geprüft haben. Bis dahin lade die Tabelle von Hand in Betaflight.',
-supportT:'Unterstützung',support:'FCbridge und CamTrigger sind kostenlose Hobbyprojekte. Wenn sie dir helfen, kannst du uns einen Kaffee spendieren:',
+supportT:'Unterstützung',support:'Die Firmware ist und bleibt kostenlos — Unterstützung ist freiwillig.',supKofi:'Projekt unterstützen (Ko-fi)',supCoffee:'Einen Kaffee spendieren (BuyCoffee, BLIK)',fullT:'Vollständige Herstellertabelle (alle Bänder)',
 foot:'Die Tabellen stammen aus den bei jedem Modell angegebenen Quellen und sind als Konfigurationsdaten für Nutzer gesammelt.',
 noBfT:'Keine Unterstützung für Betaflight-Tabellen',tagBw:'keine Betaflight-Tabellen',manualT:'Hersteller-Handbuch',manualOpen:'Handbuch öffnen',manualBrak:'Kein geprüfter Link vom Hersteller.'}
 };
 var lang=localStorage.getItem('vtxweb-lang')||'pl';
 if(!T[lang])lang='pl';
-var indeks=[],bezw=[],wybrany=null,wybranyBw=null,wariant='file',otwarte=false,stanTab='ok';
+var indeks=[],bezw=[],pelne=[],wybrany=null,wybranyBw=null,wariant='file',otwarte=false,stanTab='ok';
 function L(k){return T[lang][k];}
 function escHtml(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function setLang(l){lang=l;localStorage.setItem('vtxweb-lang',l);applyLang();}
@@ -311,12 +307,25 @@ function tabelaHtml(){
   h+='</div>';
   h+='<p style="margin-top:14px"><a class="dbtn" href="'+escHtml(wybrany[wariant])+'" download="'+escHtml(wybrany[wariant])+'">'+L('download')+'</a></p>';
   h+='<p class="hint">'+L('dlNote')+'</p>';
+  var pf=null;for(var pi=0;pi<pelne.length;pi++)if(pelne[pi].id===wybrany.id)pf=pelne[pi];
+  if(pf){
+    h+='<div style="border-top:1px solid #e3e8ec;margin-top:12px;padding-top:10px">';
+    h+='<p style="margin:6px 0;line-height:1.5">'+escHtml(pf.info[lang]||pf.info.pl)+'</p>';
+    h+='<div class="bandh"><b>'+L('fullT')+'</b></div>';
+    pf.bands.forEach(function(b){
+      h+='<div class="bandh"><b>'+escHtml(b.letter)+(b.name?' \u00b7 '+escHtml(b.name):'')+'</b></div>';
+      h+='<div class="chips">';
+      b.frequencies.forEach(function(f,i){h+='<span class="chip">'+(i+1)+': <b>'+f+'</b> MHz</span>';});
+      h+='</div>';
+    });
+    h+='</div>';
+  }
   h+='<div class="meta"><b>'+L('protocol')+':</b> '+escHtml(wybrany.protocol)+' · <b>'+L('verified')+':</b> '+escHtml(wybrany.verified)+'<br><b>'+L('source')+':</b> '+escHtml(wybrany.source)+'<br>'+manualLinia(wybrany)+'</div>';
   h+='</div>';
   return h;
 }
 document.getElementById('szukaj').addEventListener('input',rysujListe);
-fetch('bez-wsparcia.json').then(function(r){return r.json();}).then(function(d){bezw=d;}).catch(function(){bezw=[];}).then(function(){
+fetch('bez-wsparcia.json').then(function(r){return r.json();}).then(function(d){bezw=d;}).catch(function(){bezw=[];}).then(function(){return fetch('pelne-tabele.json').then(function(r){return r.json();}).then(function(d){pelne=d;}).catch(function(){pelne=[];});}).then(function(){
 fetch('index.json').then(function(r){return r.json();}).then(function(d){
   indeks=d;
   return Promise.all(indeks.map(function(m){
