@@ -1,0 +1,163 @@
+[
+  {
+    "id": "jhemcu-vtx20-600",
+    "model": "JHEMCU RuiBet VTX20-600",
+    "manufacturer": "JHEMCU",
+    "protocol": "IRC Tramp",
+    "file": "jhemcu-vtx20-600.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      100,
+      200,
+      400,
+      600
+    ],
+    "source": "oficjalne repo producenta github.com/jhemcu/FC-ESC-Firmware (folder VTX20-600, plik VTX20-600MW.json z archiwum RAR)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "tbs-unify-pro32-hv",
+    "model": "TBS Unify Pro32 HV",
+    "manufacturer": "Team BlackSheep",
+    "protocol": "SmartAudio",
+    "file": "tbs-unify-pro32-hv.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      100,
+      400,
+      1000
+    ],
+    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-pro32-hv-global.json)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "tbs-unify-pro32-nano",
+    "model": "TBS Unify Pro32 Nano 5G8",
+    "manufacturer": "Team BlackSheep",
+    "protocol": "SmartAudio",
+    "file": "tbs-unify-pro32-nano.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      100,
+      400
+    ],
+    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-pro32-nano-5g8-global.json)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "tbs-unify-evo",
+    "model": "TBS Unify EVO",
+    "manufacturer": "Team BlackSheep",
+    "protocol": "SmartAudio",
+    "file": "tbs-unify-evo.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      100,
+      400,
+      800
+    ],
+    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-evo-global.json)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "tbs-unify-pro-5g8-hv-race2",
+    "model": "TBS Unify Pro 5G8 HV Race 2",
+    "manufacturer": "Team BlackSheep",
+    "protocol": "SmartAudio",
+    "file": "tbs-unify-pro-5g8-hv-race2.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      100,
+      400
+    ],
+    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-pro-5g8-hv-race2-global.json)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "akk-fx3-ultimate",
+    "model": "AKK FX3 Ultimate",
+    "manufacturer": "AKK",
+    "protocol": "SmartAudio",
+    "file": "akk-fx3-ultimate.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      200,
+      400,
+      600
+    ],
+    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/akk/akk-fx3-ultimate-global.json)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "eachine-tx805",
+    "model": "Eachine TX805",
+    "manufacturer": "Eachine",
+    "protocol": "SmartAudio",
+    "file": "eachine-tx805.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      200,
+      600,
+      800
+    ],
+    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/eachine/eachine-tx805-global.json)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "eachine-tx805s",
+    "model": "Eachine TX805S",
+    "manufacturer": "Eachine",
+    "protocol": "SmartAudio",
+    "file": "eachine-tx805s.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      500,
+      1000,
+      1600
+    ],
+    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/eachine/eachine-tx805s-global.json)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "t-motor-ft200",
+    "model": "T-Motor FT200",
+    "manufacturer": "T-Motor",
+    "protocol": "SmartAudio",
+    "file": "t-motor-ft200.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      50,
+      200,
+      500
+    ],
+    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/t-motor/t-motor-ft200-global.json)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  }
+]
