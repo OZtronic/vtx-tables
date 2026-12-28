@@ -26,19 +26,15 @@ a{color:#1f7a9e}
 .langbar button{background:rgba(255,255,255,.15);color:#fff;border:2px solid rgba(255,255,255,.55);font-weight:700;padding:6px 18px;border-radius:10px}
 .langbar button.on{background:#fff;color:#1f5f7e;border-color:#fff}
 input[type=search]{font-size:16px;padding:10px 12px;border-radius:8px;border:1px solid #c9d2da;width:100%;box-sizing:border-box;margin:4px 0 10px}
-.model{display:block;width:100%;text-align:left;background:#f7fafc;border:1px solid #dde4ea;border-radius:12px;padding:12px 14px;margin:0 0 8px;cursor:pointer}
-.model:hover{border-color:#1f7a9e}
-.model.on{border-color:#1f7a9e;background:#e9f6f2;box-shadow:0 2px 8px rgba(31,122,158,.18)}
-.model .nm{font-size:16px;font-weight:800;color:#16222e}
-.model .mt{color:#6a7683;font-size:13px;margin-top:3px;line-height:1.5}
-.uklad{display:flex;gap:18px;align-items:flex-start}
-.bok{flex:0 0 264px;max-height:680px;overflow-y:auto;padding-right:4px}
-.tresc{flex:1;min-width:0}
 .firma{font-size:12.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#1f5f7e;margin:14px 0 7px;padding-bottom:3px;border-bottom:2px solid #e3e8ec}
 .firma:first-child{margin-top:2px}
-.bok .model{padding:9px 11px;margin:0 0 6px}
-.bok .model .nm{font-size:14.5px}
-@media(max-width:760px){.uklad{flex-direction:column}.bok{flex:none;width:100%;max-height:none;overflow:visible;padding-right:0}.tresc{width:100%}}
+.siatka{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;margin:2px 0 10px}
+.kaf{display:block;width:100%;text-align:left;background:#f7fafc;border:1px solid #dde4ea;border-radius:12px;padding:12px 14px;margin:0;cursor:pointer}
+.kaf:hover{border-color:#1f7a9e}
+.kaf.on{border-color:#1f7a9e;background:#e9f6f2;box-shadow:0 2px 8px rgba(31,122,158,.18)}
+.kaf .nm{font-size:16px;font-weight:800;color:#16222e}
+.kaf .mt{color:#6a7683;font-size:13px;margin-top:3px;line-height:1.5}
+.rozwin{grid-column:1/-1;background:#fff;border:1px solid #1f7a9e;border-radius:12px;padding:8px 14px 12px;box-shadow:0 2px 8px rgba(31,122,158,.14)}
 .chips{display:flex;flex-wrap:wrap;gap:4px}
 .chip{background:#eef2f5;border:1px solid #dde4ea;border-radius:6px;padding:2px 7px;font-size:13px}
 .bandh{margin:10px 0 3px;font-size:15px}
@@ -72,10 +68,8 @@ footer{max-width:860px;margin:0 auto;padding:0 12px 26px;text-align:center;color
 <div class="card">
 <h2 data-t="pickT">Wybierz model nadajnika</h2>
 <input type="search" id="szukaj" data-tph="searchPh" placeholder="Szukaj modelu, np. Unify albo TX805">
-<div class="uklad">
-<div class="bok" id="lista"><p class="hint" data-t="loading">Ładuję…</p></div>
-<div class="tresc"><div id="podglad"><p class="hint" data-t="pickHint">Wybierz model z listy z boku — tu pojawi się jego tabela.</p></div></div>
-</div>
+<p class="hint" data-t="pickHint">Kliknij kafelek modelu — jego tabela rozwinie się pod spodem.</p>
+<div id="lista"><p class="hint" data-t="loading">Ładuję…</p></div>
 </div>
 <div class="card">
 <h2 data-t="missingT">Brakuje Twojego modelu?</h2>
@@ -99,7 +93,7 @@ pl:{title:'Tabele VTX',subtitle:'Zweryfikowane tabele pasm i mocy nadajników wi
 introT:'Baza projektu FCbridge',
 intro:'To jest baza tabel VTX projektu FCbridge. Panel FCbridge pobiera stąd tabelę wybranego modelu i wgrywa ją do kontrolera lotu. Tutaj podejrzysz każdą tabelę i pobierzesz jej plik — ten sam, który wgrywa FCbridge i konfigurator Betaflight. Każda tabela jest zweryfikowana przed dodaniem; firmware nigdy nie zgaduje.',
 pickT:'Wybierz model nadajnika',searchPh:'Szukaj modelu, np. Unify albo TX805',loading:'Ładuję…',
-pickHint:'Wybierz model z listy z boku — tu pojawi się jego tabela.',
+pickHint:'Kliknij kafelek modelu — jego tabela rozwinie się pod spodem.',
 loadErr:'Nie udało się wczytać bazy. Odśwież stronę.',noMatch:'Brak modeli dla tego zapytania.',
 bands:'pasm',channels:'kanałów',previewT:'Tabela do wgrania',factory:'fabryczne',custom:'własne',
 powers:'Poziomy mocy',download:'Pobierz plik JSON',
@@ -114,7 +108,7 @@ en:{title:'VTX Tables',subtitle:'Verified video transmitter band and power table
 introT:'The FCbridge project library',
 intro:'This is the VTX table library of the FCbridge project. The FCbridge panel downloads the table of the model you pick from here and loads it into the flight controller. Here you can preview every table and download its file — the same file FCbridge and the Betaflight configurator load. Every table is verified before it is added; the firmware never guesses.',
 pickT:'Pick your transmitter model',searchPh:'Search a model, e.g. Unify or TX805',loading:'Loading…',
-pickHint:'Pick a model from the list on the side — its table will appear here.',
+pickHint:'Tap a model tile — its table expands right below it.',
 loadErr:'Could not load the library. Refresh the page.',noMatch:'No models match your search.',
 bands:'bands',channels:'channels',previewT:'Table',factory:'factory',custom:'custom',
 powers:'Power levels',download:'Download the JSON file',
@@ -129,7 +123,7 @@ de:{title:'VTX-Tabellen',subtitle:'Geprüfte Band- und Leistungstabellen für Vi
 introT:'Die Bibliothek des FCbridge-Projekts',
 intro:'Das ist die VTX-Tabellenbibliothek des FCbridge-Projekts. Das FCbridge-Panel lädt die Tabelle deines Modells von hier und spielt sie in den Flugcontroller. Hier kannst du jede Tabelle ansehen und ihre Datei herunterladen — dieselbe Datei, die FCbridge und der Betaflight-Konfigurator laden. Jede Tabelle wird vor dem Hinzufügen geprüft; die Firmware rät nie.',
 pickT:'Wähle dein Sendermodell',searchPh:'Modell suchen, z. B. Unify oder TX805',loading:'Lade…',
-pickHint:'Wähle links ein Modell aus der Liste — seine Tabelle erscheint hier.',
+pickHint:'Tippe auf eine Modellkachel — die Tabelle klappt direkt darunter auf.',
 loadErr:'Die Bibliothek konnte nicht geladen werden. Lade die Seite neu.',noMatch:'Keine Modelle für diese Suche.',
 bands:'Bänder',channels:'Kanäle',previewT:'Tabelle',factory:'Werksband',custom:'eigen',
 powers:'Leistungsstufen',download:'JSON-Datei herunterladen',
@@ -143,7 +137,7 @@ foot:'Die Tabellen stammen aus den bei jedem Modell angegebenen Quellen und sind
 };
 var lang=localStorage.getItem('vtxweb-lang')||'pl';
 if(!T[lang])lang='pl';
-var indeks=[],wybrany=null,wariant='file';
+var indeks=[],wybrany=null,wariant='file',otwarte=false,stanTab='ok';
 function L(k){return T[lang][k];}
 function escHtml(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function setLang(l){lang=l;localStorage.setItem('vtxweb-lang',l);applyLang();}
@@ -158,7 +152,6 @@ function applyLang(){
   document.getElementById('btnEn').className=lang==='en'?'on':'';
   document.getElementById('btnDe').className=lang==='de'?'on':'';
   rysujListe();
-  if(wybrany)rysujPodglad();
 }
 function warianty(m){
   var v=[];
@@ -178,38 +171,54 @@ function rysujListe(){
   var nazwy=Object.keys(firmy).sort(function(a,b){return a.localeCompare(b);});
   var h='';
   nazwy.forEach(function(f){
-    h+='<div class="firma">'+escHtml(f)+'</div>';
+    h+='<div class="firma">'+escHtml(f)+'</div><div class="siatka">';
     firmy[f].sort(function(a,b){return a.model.localeCompare(b.model);}).forEach(function(m){
-      var on=wybrany&&wybrany.id===m.id;
-      h+='<button type="button" class="model'+(on?' on':'')+'" onclick="wybierz(\''+m.id+'\')">';
+      var on=otwarte&&wybrany&&wybrany.id===m.id;
+      h+='<button type="button" id="kaf-'+m.id+'" class="kaf'+(on?' on':'')+'" onclick="wybierz(\''+m.id+'\')">';
       h+='<span class="nm">'+escHtml(m.model)+'</span> <span class="pill">'+escHtml(m.protocol)+'</span>';
       h+='<div class="mt">'+m.bands+' '+L('bands')+' · '+m.channels+' '+L('channels')+' · '+m.powers_mw.join('/')+' mW</div>';
       h+='</button>';
     });
+    h+='</div>';
   });
   d.innerHTML=h||('<p class="hint">'+L('noMatch')+'</p>');
+  wstawRozwiniecie();
+}
+function wstawRozwiniecie(){
+  if(!otwarte||!wybrany)return;
+  var kaf=document.getElementById('kaf-'+wybrany.id);
+  if(!kaf)return;
+  var div=document.createElement('div');
+  div.className='rozwin';div.id='rozwin';
+  if(stanTab==='laduje')div.innerHTML='<p class="hint">'+L('loading')+'</p>';
+  else if(stanTab==='blad')div.innerHTML='<p class="err">'+L('loadErr')+'</p>';
+  else div.innerHTML=tabelaHtml();
+  kaf.after(div);
 }
 function wybierz(id){
+  if(otwarte&&wybrany&&wybrany.id===id){otwarte=false;rysujListe();return;}
   indeks.forEach(function(m){if(m.id===id)wybrany=m;});
   if(!wybrany)return;
-  var v=warianty(wybrany);
-  wariant=v[0].k;
-  rysujListe();
-  wczytajTabele();
+  otwarte=true;
+  wariant=warianty(wybrany)[0].k;
+  if(wybrany._tabela&&wybrany._plik===wybrany[wariant]){stanTab='ok';rysujListe();}
+  else{stanTab='laduje';rysujListe();pobierzTabele();}
 }
-function wczytajTabele(){
-  var d=document.getElementById('podglad');
-  d.innerHTML='<p class="hint">'+L('loading')+'</p>';
-  fetch(wybrany[wariant]).then(function(r){return r.json();}).then(function(t){
-    wybrany._tabela=t;
-    rysujPodglad();
-    if(window.innerWidth<760&&d.scrollIntoView)d.scrollIntoView({behavior:'smooth',block:'start'});
-  }).catch(function(){d.innerHTML='<p class="err">'+L('loadErr')+'</p>';});
+function pobierzTabele(){
+  var m=wybrany,plik=m[wariant];
+  fetch(plik).then(function(r){return r.json();}).then(function(t){
+    m._tabela=t;m._plik=plik;
+    if(wybrany===m&&otwarte){stanTab='ok';rysujListe();}
+  }).catch(function(){if(wybrany===m&&otwarte){stanTab='blad';rysujListe();}});
 }
-function ustawWariant(k){wariant=k;wczytajTabele();}
-function rysujPodglad(){
-  var d=document.getElementById('podglad');if(!d||!wybrany||!wybrany._tabela)return;
-  var t=wybrany._tabela.vtx_table;if(!t){d.innerHTML='';return;}
+function ustawWariant(k){
+  wariant=k;
+  if(wybrany._tabela&&wybrany._plik===wybrany[k]){stanTab='ok';rysujListe();}
+  else{stanTab='laduje';rysujListe();pobierzTabele();}
+}
+function tabelaHtml(){
+  if(!wybrany||!wybrany._tabela)return '';
+  var t=wybrany._tabela.vtx_table;if(!t)return '';
   var h='<div style="padding-top:2px">';
   h+='<div style="font-size:15.5px;font-weight:800;margin-bottom:4px">'+escHtml(wybrany.model)+' — '+L('previewT')+'</div>';
   var vs=warianty(wybrany);
@@ -236,7 +245,7 @@ function rysujPodglad(){
   h+='<p class="hint">'+L('dlNote')+'</p>';
   h+='<div class="meta"><b>'+L('protocol')+':</b> '+escHtml(wybrany.protocol)+' · <b>'+L('verified')+':</b> '+escHtml(wybrany.verified)+'<br><b>'+L('source')+':</b> '+escHtml(wybrany.source)+'</div>';
   h+='</div>';
-  d.innerHTML=h;
+  return h;
 }
 document.getElementById('szukaj').addEventListener('input',rysujListe);
 fetch('index.json').then(function(r){return r.json();}).then(function(d){
