@@ -159,5 +159,98 @@
     "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/t-motor/t-motor-ft200-global.json)",
     "status": "zweryfikowana",
     "verified": "2026-12-28"
+  },
+  {
+    "id": "immersionrc-tramp-hv",
+    "model": "ImmersionRC Tramp HV",
+    "manufacturer": "ImmersionRC",
+    "protocol": "IRC Tramp",
+    "file": "immersionrc-tramp-hv.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      100,
+      200,
+      400,
+      600
+    ],
+    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/immersionrc/irc-tramp-hv-global.json); siatki częstotliwości zgodne cyfra w cyfrę z oficjalną instrukcją ImmersionRC Tramp HV (International Rev 1.2), drabinka mocy 25/100/200/400/600 mW zgodna z dokumentacją Betaflight dla Tramp HV",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "jhemcu-vtx30-800",
+    "model": "JHEMCU VTX30-800",
+    "manufacturer": "JHEMCU",
+    "protocol": "IRC Tramp",
+    "file": "jhemcu-vtx30-800.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      100,
+      200,
+      400,
+      800
+    ],
+    "source": "oficjalne repo producenta github.com/jhemcu/FC-ESC-Firmware (folder VTX30-800, plik VTX30-800.json z archiwum RAR); moce zgodne ze specyfikacją u niezależnych sprzedawców (25/100/200/400/800 mW, 40CH, IRC Tramp)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "jhemcu-vtx16-400",
+    "model": "JHEMCU VTX16-400",
+    "manufacturer": "JHEMCU",
+    "protocol": "IRC Tramp",
+    "file": "jhemcu-vtx16-400.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      100,
+      200,
+      300,
+      400
+    ],
+    "source": "oficjalne repo producenta github.com/jhemcu/FC-ESC-Firmware (folder VTX16-400, plik VTX16-400.json z archiwum RAR); moce zgodne ze specyfikacją sprzedawców (Banggood: 25/100/200/300/400 mW, Tramp)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "rdq-mach3",
+    "model": "RDQ Mach 3",
+    "manufacturer": "RDQ (RaceDayQuads)",
+    "protocol": "SmartAudio",
+    "file": "rdq-mach3.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      200,
+      600,
+      1000
+    ],
+    "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/rdq/rdq-mach3-global.json); siatka i moce 25/200/600/1000 mW zgodne z instrukcją producenta i ofertą RaceDayQuads",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "tbs-unify-pro-5g8-v3",
+    "model": "TBS Unify Pro 5G8 V3",
+    "manufacturer": "Team BlackSheep",
+    "protocol": "SmartAudio",
+    "file": "tbs-unify-pro-5g8-v3.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      200,
+      500,
+      800
+    ],
+    "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (sekcja TBS Unify Pro V3, SA 2.0); zgodna cyfra w cyfrę z niezależną kopią fpv-db.com",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
   }
 ]
