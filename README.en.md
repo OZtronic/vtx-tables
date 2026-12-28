@@ -76,7 +76,7 @@ Betaflight configurator.
 
 - [T-Motor FT200](https://oztronic.github.io/vtx-tables/model/t-motor-ft200.html) — SmartAudio · 5 bands · 40 channels · powers 25/50/200/500 mW
 
-**Team BlackSheep**
+**TBS Team Blacksheep**
 
 - [TBS Unify EVO (rewizja producenta v1.1)](https://oztronic.github.io/vtx-tables/model/tbs-unify-evo-v11.html) — SmartAudio · 6 bands · 48 channels · powers 25/100/500/800 mW
 - [TBS Unify EVO (starsza rewizja)](https://oztronic.github.io/vtx-tables/model/tbs-unify-evo.html) — SmartAudio · 5 bands · 40 channels · powers 25/100/400/800 mW

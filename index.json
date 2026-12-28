@@ -21,7 +21,7 @@
   {
     "id": "tbs-unify-pro32-hv",
     "model": "TBS Unify Pro32 HV (starsza rewizja)",
-    "manufacturer": "Team BlackSheep",
+    "manufacturer": "TBS Team Blacksheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-pro32-hv.json",
     "bands": 5,
@@ -40,7 +40,7 @@
   {
     "id": "tbs-unify-pro32-nano",
     "model": "TBS Unify Pro32 Nano 5G8 (starsza rewizja)",
-    "manufacturer": "Team BlackSheep",
+    "manufacturer": "TBS Team Blacksheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-pro32-nano.json",
     "bands": 5,
@@ -58,7 +58,7 @@
   {
     "id": "tbs-unify-evo",
     "model": "TBS Unify EVO (starsza rewizja)",
-    "manufacturer": "Team BlackSheep",
+    "manufacturer": "TBS Team Blacksheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-evo.json",
     "bands": 5,
@@ -76,7 +76,7 @@
   {
     "id": "tbs-unify-pro-5g8-hv-race2",
     "model": "TBS Unify Pro 5G8 HV Race 2",
-    "manufacturer": "Team BlackSheep",
+    "manufacturer": "TBS Team Blacksheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-pro-5g8-hv-race2.json",
     "bands": 5,
@@ -241,7 +241,7 @@
   {
     "id": "tbs-unify-pro-5g8-v3",
     "model": "TBS Unify Pro 5G8 V3",
-    "manufacturer": "Team BlackSheep",
+    "manufacturer": "TBS Team Blacksheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-pro-5g8-v3.json",
     "bands": 5,
@@ -441,7 +441,7 @@
   {
     "id": "tbs-unify-pro32-dp",
     "model": "TBS Unify Pro32 DP",
-    "manufacturer": "Team BlackSheep",
+    "manufacturer": "TBS Team Blacksheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-pro32-dp.json",
     "bands": 6,
@@ -464,7 +464,7 @@
   {
     "id": "tbs-unify-pro32-hv-v11",
     "model": "TBS Unify Pro32 HV (rewizja producenta v1.1)",
-    "manufacturer": "Team BlackSheep",
+    "manufacturer": "TBS Team Blacksheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-pro32-hv-v11.json",
     "bands": 6,
@@ -483,7 +483,7 @@
   {
     "id": "tbs-unify-pro32-nano-v11",
     "model": "TBS Unify Pro32 Nano 5G8 (rewizja producenta v1.1)",
-    "manufacturer": "Team BlackSheep",
+    "manufacturer": "TBS Team Blacksheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-pro32-nano-v11.json",
     "bands": 6,
@@ -502,7 +502,7 @@
   {
     "id": "tbs-unify-evo-v11",
     "model": "TBS Unify EVO (rewizja producenta v1.1)",
-    "manufacturer": "Team BlackSheep",
+    "manufacturer": "TBS Team Blacksheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-evo-v11.json",
     "bands": 6,
