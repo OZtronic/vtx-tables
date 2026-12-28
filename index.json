@@ -34,7 +34,8 @@
     ],
     "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-pro32-hv-global.json)",
     "status": "zweryfikowana",
-    "verified": "2026-12-28"
+    "verified": "2026-12-28",
+    "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
   },
   {
     "id": "tbs-unify-pro32-nano",
@@ -252,7 +253,8 @@
     ],
     "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (sekcja TBS Unify Pro V3, SA 2.0); zgodna cyfra w cyfrę z niezależną kopią fpv-db.com",
     "status": "zweryfikowana",
-    "verified": "2026-12-28"
+    "verified": "2026-12-28",
+    "manual": "https://github.com/Machtap/SmartAudiov2/raw/refs/heads/master/tbs-unify-pro-5g8-manual.pdf"
   },
   {
     "id": "akk-race-ranger",
@@ -434,5 +436,28 @@
     "source": "materiały producenta zgodne cyfra w cyfrę w trzech miejscach: specyfikacja (9 kanałów 1080/1120/1160/1200/1240/1280/1320/1360/1220, moce 25/400/800/2000/Pit, IRC Tramp, zakres 1080–1360 MHz), tabela obsługi przyciskiem (CH1–CH9) oraz wydruk na obudowie nadajnika (CH1/1080, CH2/1120, CH3/1160, CH4/1200, CH5/1240, CH6/1280, CH7/1320, CH8/1360, CH9/1220); zdjęcia materiałów producenta dosłał właściciel bazy, który miał ten nadajnik. Plik zawiera 8 z 9 kanałów w kolejności producenta (tabela Betaflight przyjmuje maksymalnie 8 kanałów w paśmie) — pełna lista 9 kanałów na stronie modelu. Model dodany decyzją właściciela bazy",
     "status": "zweryfikowana",
     "verified": "2026-12-28"
+  },
+  {
+    "id": "tbs-unify-pro32-dp",
+    "model": "TBS Unify Pro32 DP",
+    "manufacturer": "Team BlackSheep",
+    "protocol": "SmartAudio",
+    "file": "tbs-unify-pro32-dp.json",
+    "bands": 6,
+    "channels": 48,
+    "powers_mw": [
+      10,
+      25,
+      100,
+      200,
+      400,
+      500,
+      999,
+      "3k"
+    ],
+    "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify Pro32DP - SA 2.1 - with standard channels available”: 6 pasm A/B/E/F/R/L, wartości SA 10/14/20/23/26/27/30/65, etykiety 10/25/100/200/400/500/999/3k); tabela zgodna cyfra w cyfrę z kompilacją fpv-db.com oraz reprodukcją tabeli producenta u niezależnego sprzedawcy bzbuas.com. Wersja „all channels” z tego samego pliku jest wadliwa u źródła (dwa razy „band 9”, BAND_T tylko 7 częstotliwości) i nie wchodzi — patrz rejestr",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28",
+    "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
   }
 ]
