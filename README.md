@@ -75,12 +75,15 @@ i pobierasz plik JSON gotowy do wgrania w konfiguratorze Betaflight.
 
 **Team BlackSheep**
 
-- [TBS Unify EVO](https://oztronic.github.io/vtx-tables/model/tbs-unify-evo.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/400/800 mW
+- [TBS Unify EVO (rewizja producenta v1.1)](https://oztronic.github.io/vtx-tables/model/tbs-unify-evo-v11.html) — SmartAudio · 6 pasm · 48 kanałów · moce 25/100/500/800 mW
+- [TBS Unify EVO (starsza rewizja)](https://oztronic.github.io/vtx-tables/model/tbs-unify-evo.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/400/800 mW
 - [TBS Unify Pro 5G8 HV Race 2](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro-5g8-hv-race2.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/400 mW
 - [TBS Unify Pro 5G8 V3](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro-5g8-v3.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/200/500/800 mW
 - [TBS Unify Pro32 DP](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro32-dp.html) — SmartAudio · 6 pasm · 48 kanałów · moce 10/25/100/200/400/500/999/3k mW
-- [TBS Unify Pro32 HV](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro32-hv.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/400/1000 mW
-- [TBS Unify Pro32 Nano 5G8](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro32-nano.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/400 mW
+- [TBS Unify Pro32 HV (rewizja producenta v1.1)](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro32-hv-v11.html) — SmartAudio · 6 pasm · 48 kanałów · moce 25/100/400/1000 mW
+- [TBS Unify Pro32 HV (starsza rewizja)](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro32-hv.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/400/1000 mW
+- [TBS Unify Pro32 Nano 5G8 (rewizja producenta v1.1)](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro32-nano-v11.html) — SmartAudio · 6 pasm · 48 kanałów · moce 25/100/400/MAX mW
+- [TBS Unify Pro32 Nano 5G8 (starsza rewizja)](https://oztronic.github.io/vtx-tables/model/tbs-unify-pro32-nano.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/400 mW
 
 
 Wszystkie tabele zweryfikowano 2026-12-28.

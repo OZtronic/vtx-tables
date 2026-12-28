@@ -20,7 +20,7 @@
   },
   {
     "id": "tbs-unify-pro32-hv",
-    "model": "TBS Unify Pro32 HV",
+    "model": "TBS Unify Pro32 HV (starsza rewizja)",
     "manufacturer": "Team BlackSheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-pro32-hv.json",
@@ -39,7 +39,7 @@
   },
   {
     "id": "tbs-unify-pro32-nano",
-    "model": "TBS Unify Pro32 Nano 5G8",
+    "model": "TBS Unify Pro32 Nano 5G8 (starsza rewizja)",
     "manufacturer": "Team BlackSheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-pro32-nano.json",
@@ -52,11 +52,12 @@
     ],
     "source": "github.com/Jackjan4/betaflight-vtx-tables (tables/tbs/tbs-unify-pro32-nano-5g8-global.json)",
     "status": "zweryfikowana",
-    "verified": "2026-12-28"
+    "verified": "2026-12-28",
+    "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
   },
   {
     "id": "tbs-unify-evo",
-    "model": "TBS Unify EVO",
+    "model": "TBS Unify EVO (starsza rewizja)",
     "manufacturer": "Team BlackSheep",
     "protocol": "SmartAudio",
     "file": "tbs-unify-evo.json",
@@ -459,5 +460,61 @@
     "status": "zweryfikowana",
     "verified": "2026-12-28",
     "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
+  },
+  {
+    "id": "tbs-unify-pro32-hv-v11",
+    "model": "TBS Unify Pro32 HV (rewizja producenta v1.1)",
+    "manufacturer": "Team BlackSheep",
+    "protocol": "SmartAudio",
+    "file": "tbs-unify-pro32-hv-v11.json",
+    "bands": 6,
+    "channels": 48,
+    "powers_mw": [
+      25,
+      100,
+      400,
+      1000
+    ],
+    "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify Pro32 HV - SA 2.1”: 6 pasm A/B/E/F/R/L, wartości SA 14/20/26/36, etykiety 25/100/400/1W+); tabela zgodna cyfra w cyfrę z niezależną kompilacją fpv-db.com",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28",
+    "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
+  },
+  {
+    "id": "tbs-unify-pro32-nano-v11",
+    "model": "TBS Unify Pro32 Nano 5G8 (rewizja producenta v1.1)",
+    "manufacturer": "Team BlackSheep",
+    "protocol": "SmartAudio",
+    "file": "tbs-unify-pro32-nano-v11.json",
+    "bands": 6,
+    "channels": 48,
+    "powers_mw": [
+      25,
+      100,
+      400,
+      "MAX"
+    ],
+    "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify Pro32 Nano - SA 2.1”: 6 pasm A/B/E/F/R/L, wartości SA 14/20/26/36, etykiety 25/100/400/MAX); tabela zgodna cyfra w cyfrę z niezależną kompilacją fpv-db.com",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28",
+    "manual": "https://www.rotorama.com/assets/docs/488a146b2ce8a373d1f6b1c4128dda7c/32894-1/tbs-unify-pro32-manual.pdf"
+  },
+  {
+    "id": "tbs-unify-evo-v11",
+    "model": "TBS Unify EVO (rewizja producenta v1.1)",
+    "manufacturer": "Team BlackSheep",
+    "protocol": "SmartAudio",
+    "file": "tbs-unify-evo-v11.json",
+    "bands": 6,
+    "channels": 48,
+    "powers_mw": [
+      25,
+      100,
+      500,
+      800
+    ],
+    "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify EVO 5G8 (HV) - SA 2.1”: 6 pasm A/B/E/F/R/L, wartości SA 14/20/27/36, etykiety 25/100/500/800); tabela zgodna cyfra w cyfrę z niezależną kompilacją fpv-db.com",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
   }
 ]
