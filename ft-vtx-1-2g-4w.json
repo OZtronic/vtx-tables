@@ -1,0 +1,56 @@
+{
+    "description": "Betaflight VTX Config file for FT Systems FT VTX 1.2GHz 4W (1.2 GHz, IRC Tramp)",
+    "version": "1.0",
+    "vtx_table": {
+        "bands_list": [
+            {
+                "frequencies": [
+                    1080,
+                    1120,
+                    1160,
+                    1200,
+                    1240,
+                    1280,
+                    1320,
+                    1360
+                ],
+                "is_factory_band": false,
+                "letter": "A",
+                "name": "BAND_A"
+            },
+            {
+                "frequencies": [
+                    1258,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "is_factory_band": false,
+                "letter": "B",
+                "name": "BAND_B"
+            }
+        ],
+        "powerlevels_list": [
+            {
+                "label": "0",
+                "value": 9
+            },
+            {
+                "label": "25",
+                "value": 25
+            },
+            {
+                "label": "2W",
+                "value": 2000
+            },
+            {
+                "label": "4W",
+                "value": 4000
+            }
+        ]
+    }
+}

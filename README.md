@@ -31,11 +31,20 @@ i pobierasz plik JSON gotowy do wgrania w konfiguratorze Betaflight.
 - [Eachine TX805](https://oztronic.github.io/vtx-tables/model/eachine-tx805.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/200/600/800 mW
 - [Eachine TX805S](https://oztronic.github.io/vtx-tables/model/eachine-tx805s.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/500/1000/1600 mW
 
+**FT Systems**
+
+- [FT VTX 1.2GHz 4W](https://oztronic.github.io/vtx-tables/model/ft-vtx-1-2g-4w.html) — IRC Tramp · 2 pasm · 16 kanałów · moce 25/2000/4000 mW
+
 **GEPRC**
 
 - [GEPRC MATEN 1.2G 2W VTX](https://oztronic.github.io/vtx-tables/model/geprc-maten-1-2g-2w.html) — IRC Tramp · 1 pasm · 8 kanałów · moce 25/400/800/2000 mW
 - [GEPRC MATEN 1.2G 5W VTX PRO](https://oztronic.github.io/vtx-tables/model/geprc-maten-1-2g-5w-pro.html) — IRC Tramp · 2 pasm · 16 kanałów · moce 25/400/800/5000 mW
+- [GEPRC MATEN 3.3G 5W VTX PRO](https://oztronic.github.io/vtx-tables/model/geprc-maten-3-3g-5w-pro.html) — IRC Tramp · 6 pasm · 48 kanałów · moce 25/200/1600/5000 mW
 - [GEPRC MATEN 5.8G 10W VTX PRO](https://oztronic.github.io/vtx-tables/model/geprc-maten-10w-pro.html) — IRC Tramp · 8 pasm · 64 kanałów · moce 25/2500/5000/10000 mW
+
+**HGLRC**
+
+- [Zeus VTX 800mW](https://oztronic.github.io/vtx-tables/model/hglrc-zeus-vtx-800mw.html) — IRC Tramp · 5 pasm · 40 kanałów · moce 25/100/200/400/800 mW
 
 **iFlight**
 
@@ -63,6 +72,10 @@ i pobierasz plik JSON gotowy do wgrania w konfiguratorze Betaflight.
 
 - [Rush Tank Solo](https://oztronic.github.io/vtx-tables/model/rush-tank-solo.html) — SmartAudio · 6 pasm · 48 kanałów · moce 25/400/800/MAX mW
 - [Rush Tiny Tank](https://oztronic.github.io/vtx-tables/model/rush-tiny-tank.html) — SmartAudio · 5 pasm · 40 kanałów · moce 25/100/200/350 mW
+
+**Skyzone**
+
+- [Skyzone VT1225](https://oztronic.github.io/vtx-tables/model/skyzone-vt1225.html) — IRC Tramp · 2 pasm · 16 kanałów · moce 25/800/1600/2500 mW
 
 **SpeedyBee**
 

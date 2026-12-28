@@ -516,5 +516,78 @@
     "source": "oficjalny plik TBS team-blacksheep.com/media/files/vtx-table-for-betaflight.txt (v1.1, sekcja „TBS Unify EVO 5G8 (HV) - SA 2.1”: 6 pasm A/B/E/F/R/L, wartości SA 14/20/27/36, etykiety 25/100/500/800); tabela zgodna cyfra w cyfrę z niezależną kompilacją fpv-db.com",
     "status": "zweryfikowana",
     "verified": "2026-12-28"
+  },
+  {
+    "id": "skyzone-vt1225",
+    "model": "Skyzone VT1225",
+    "manufacturer": "Skyzone",
+    "protocol": "IRC Tramp",
+    "file": "skyzone-vt1225.json",
+    "bands": 2,
+    "channels": 16,
+    "powers_mw": [
+      25,
+      800,
+      1600,
+      2500
+    ],
+    "source": "oficjalny plik producenta BTFL_vtxtable_20240621_VT1225.json (strona pobierania skyzonefpv.com): pasma SKYZONEA 1080–1360 i SKYZONEB 960–1400, poziomy o wartościach 1/2/3/4 i etykietach 25/800/HIG/MAX; siatki i drabinka 25/800/1600/2500 mW zgodne cyfra w cyfrę z niezależnym sprzedawcą rcdrone.top i kompilacją fpv-db.com (HIG = 1600, MAX = 2500); etykieta „25” bez końcowej spacji (w pliku producenta „25 ” — normalizacja zapisu jak przy SucceX Force)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "ft-vtx-1-2g-4w",
+    "model": "FT VTX 1.2GHz 4W",
+    "manufacturer": "FT Systems",
+    "protocol": "IRC Tramp",
+    "file": "ft-vtx-1-2g-4w.json",
+    "bands": 2,
+    "channels": 16,
+    "powers_mw": [
+      25,
+      2000,
+      4000
+    ],
+    "source": "oficjalny plik ustawień producenta FT VTX 1D2.json (archiwum FT-VTX-1D2.zip ze strony ft.systems): BAND_A 1080–1360, BAND_B 1258 i zera (układ 9 kanałów w 2 pasmach, jak Matek 1G3SE), poziomy 9/25/2000/4000 z etykietami 0/25/2W/4W; tabela częstotliwości z oficjalnego manuala producenta (CH1–CH9: 1080 1120 1160 1200 1240 1280 1320 1360 1258) zgodna cyfra w cyfrę; kompilacja fpv-db.com identyczna; nazwy pasm i etykiety bez końcowych spacji (normalizacja zapisu); poziom 9/„0” to PIT — poza powers_mw, jak przy Mateku",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28",
+    "manual": "https://ft.systems/wp-content/uploads/2025/08/FT_VTX_instruction_1.2_GHz.pdf"
+  },
+  {
+    "id": "hglrc-zeus-vtx-800mw",
+    "model": "Zeus VTX 800mW",
+    "manufacturer": "HGLRC",
+    "protocol": "IRC Tramp",
+    "file": "hglrc-zeus-vtx-800mw.json",
+    "bands": 5,
+    "channels": 40,
+    "powers_mw": [
+      25,
+      100,
+      200,
+      400,
+      800
+    ],
+    "source": "oficjalny plik producenta Zeus_VTX_800mw_V2.0.json (CDN sklepu HGLRC, linkowany ze strony produktu Zeus VTX 800mW): pasma BOSCAM_A/BOSCAM_B/FATSHARK/RACEBAND/IMD6, moce 25/100/200/400/800; zgodny cyfra w cyfrę z niezależną kompilacją fpv-db.com; manual producenta potwierdza drabinkę PIT/25/100/200/400/800 mW oraz 5 pasm i 40 kanałów; nazwa „IMD6” i etykieta „25” bez końcowych spacji (w pliku producenta z dopełnieniem spacjami — normalizacja zapisu)",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
+  },
+  {
+    "id": "geprc-maten-3-3g-5w-pro",
+    "model": "GEPRC MATEN 3.3G 5W VTX PRO",
+    "manufacturer": "GEPRC",
+    "protocol": "IRC Tramp",
+    "file": "geprc-maten-3-3g-5w-pro.json",
+    "bands": 6,
+    "channels": 48,
+    "powers_mw": [
+      25,
+      200,
+      1600,
+      5000
+    ],
+    "source": "oficjalny dump CLI producenta (geprc.com, plik MATEN-3.3G-5W-VTX-PRO-IRC-Tramp.txt: 6 pasm BAND_A–BAND_F, 3083–3495 MHz, wartości 25/200/1600/5000, etykiety 25/200/1W6/MAX) zgodny cyfra w cyfrę z listą pasm na karcie produktu producenta oraz z niezależną kompilacją fpv-db.com; niezależni sprzedawcy (rc-store.com.ua i in.) potwierdzają te same siatki i moce 25/200/1600/5000 mW/Pit",
+    "status": "zweryfikowana",
+    "verified": "2026-12-28"
   }
 ]
