@@ -1027,5 +1027,24 @@
   "source": "manual producenta RushFPV (tabela wariantu 48CH) oraz oficjalny preset Betaflight (firmware-presets, rush_sa2.1_vtx_tables.txt — wariant 48CH); w tabeli vtx-tables.vercel.app literówka 5999 zamiast 5809 w paśmie B",
   "status": "zweryfikowana",
   "verified": "2027-01-01"
+ },
+ {
+  "id": "bcube-vtx800",
+  "model": "B-CUBE VTX800",
+  "manufacturer": "B-CUBE",
+  "protocol": "IRC Tramp",
+  "file": "bcube-vtx800.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   200,
+   400,
+   800,
+   1600
+  ],
+  "source": "oficjalne repo producenta github.com/BCUBE-RC/VTX800 (plik VTX800.json, tag v1.0) zgodne cyfra w cyfrę ze zrzutem tabeli z oferty AliExpress; protokół IRC Tramp wg instrukcji producenta",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
  }
 ]

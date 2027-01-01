@@ -35,6 +35,10 @@ Betaflight configurator.
 
 - [Axisflying TERK 5.8G 3W VTX](https://oztronic.github.io/vtx-tables/model/axisflying-terk-5-8g-3w.html) — IRC Tramp · 7 bands · 56 channels · powers 25/400/600/1600/3000 mW
 
+**B-CUBE**
+
+- [B-CUBE VTX800](https://oztronic.github.io/vtx-tables/model/bcube-vtx800.html) — IRC Tramp · 5 bands · 40 channels · powers 25/200/400/800/1600 mW
+
 **DEC1**
 
 - [DEC1 VTX D1 2.5W](https://oztronic.github.io/vtx-tables/model/dec1-vtx-d1.html) — SmartAudio · 8 bands · 64 channels · powers 25/500/1000/2500 mW
