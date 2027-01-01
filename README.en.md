@@ -26,8 +26,18 @@ Betaflight configurator.
 
 **AKK**
 
+- [AKK FX2 Dominator](https://oztronic.github.io/vtx-tables/model/akk-fx2-dominator.html) — SmartAudio · 5 bands · 40 channels · powers 250/500/1000/2000 mW
 - [AKK FX3 Ultimate](https://oztronic.github.io/vtx-tables/model/akk-fx3-ultimate.html) — SmartAudio · 5 bands · 40 channels · powers 25/200/400/600 mW
 - [AKK Race Ranger 1.6W](https://oztronic.github.io/vtx-tables/model/akk-race-ranger.html) — SmartAudio · 5 bands · 40 channels · powers 200/400/800/1600 mW
+- [AKK Ultra Long Range](https://oztronic.github.io/vtx-tables/model/akk-ultra-long-range.html) — SmartAudio · 5 bands · 40 channels · powers 250/500/1000/2000/3000 mW
+
+**Axisflying**
+
+- [Axisflying TERK 5.8G 3W VTX](https://oztronic.github.io/vtx-tables/model/axisflying-terk-5-8g-3w.html) — IRC Tramp · 7 bands · 56 channels · powers 25/400/600/1600/3000 mW
+
+**DEC1**
+
+- [DEC1 VTX D1 2.5W](https://oztronic.github.io/vtx-tables/model/dec1-vtx-d1.html) — SmartAudio · 8 bands · 64 channels · powers 25/500/1000/2500 mW
 
 **Eachine**
 
@@ -36,7 +46,9 @@ Betaflight configurator.
 
 **Foxeer**
 
+- [Foxeer Reaper Extreme V2 2.5W 5.8GHz](https://oztronic.github.io/vtx-tables/model/foxeer-reaper-extreme-v2.html) — IRC Tramp · 8 bands · 64 channels · powers 25/200/500/1500/2500 mW
 - [Foxeer Reaper Infinity 4.9-6.0G 10W](https://oztronic.github.io/vtx-tables/model/foxeer-reaper-infinity.html) — IRC Tramp · 8 bands · 64 channels · powers 1000/2500/5000/7500/10000 mW
+- [Foxeer Reaper Infinity 5W 5.8GHz 40CH](https://oztronic.github.io/vtx-tables/model/foxeer-reaper-infinity-5w.html) — IRC Tramp · 5 bands · 40 channels · powers 50/500/1000/2500/5000 mW
 
 **FT Systems**
 
@@ -50,6 +62,7 @@ Betaflight configurator.
 - [GEPRC MATEN 1.2G 5W VTX PRO](https://oztronic.github.io/vtx-tables/model/geprc-maten-1-2g-5w-pro.html) — IRC Tramp · 2 bands · 16 channels · powers 25/400/800/5000 mW
 - [GEPRC MATEN 3.3G 5W VTX PRO](https://oztronic.github.io/vtx-tables/model/geprc-maten-3-3g-5w-pro.html) — IRC Tramp · 6 bands · 48 channels · powers 25/200/1600/5000 mW
 - [GEPRC MATEN 5.8G 10W VTX PRO](https://oztronic.github.io/vtx-tables/model/geprc-maten-10w-pro.html) — IRC Tramp · 8 bands · 64 channels · powers 25/2500/5000/10000 mW
+- [GEPRC MATEN 5.8G 2.5W VTX PRO](https://oztronic.github.io/vtx-tables/model/geprc-maten-5-8g-2-5w-pro.html) — IRC Tramp · 8 bands · 64 channels · powers 25/200/600/1600/2500 mW
 
 **HGLRC**
 
@@ -57,6 +70,7 @@ Betaflight configurator.
 
 **iFlight**
 
+- [iFlight BLITZ Whoop 5.8G 2.5W VTX](https://oztronic.github.io/vtx-tables/model/iflight-blitz-whoop-5-8g-2-5w.html) — IRC Tramp · 5 bands · 40 channels · powers 25/400/1000/2500 mW
 - [iFlight Borg Race 5.8G 200mW](https://oztronic.github.io/vtx-tables/model/iflight-borg-race.html) — IRC Tramp · 2 bands · 16 channels · powers 25/100/200 mW
 - [iFlight SucceX Force](https://oztronic.github.io/vtx-tables/model/iflight-succex-force.html) — IRC Tramp · 5 bands · 40 channels · powers 25/100/400/800 mW
 
@@ -64,15 +78,25 @@ Betaflight configurator.
 
 - [ImmersionRC Tramp HV](https://oztronic.github.io/vtx-tables/model/immersionrc-tramp-hv.html) — IRC Tramp · 5 bands · 40 channels · powers 25/100/200/400/600 mW
 
+**Jaribel**
+
+- [Jaribel 4.9G VTX 1600](https://oztronic.github.io/vtx-tables/model/jaribel-4-9g-1600.html) — IRC Tramp · 1 bands · 8 channels · powers 25/400/800/1600 mW
+
 **JHEMCU**
 
 - [JHEMCU RuiBet VTX20-600](https://oztronic.github.io/vtx-tables/model/jhemcu-vtx20-600.html) — IRC Tramp · 5 bands · 40 channels · powers 25/100/200/400/600 mW
 - [JHEMCU VTX16-400](https://oztronic.github.io/vtx-tables/model/jhemcu-vtx16-400.html) — IRC Tramp · 5 bands · 40 channels · powers 25/100/200/300/400 mW
+- [JHEMCU VTX2W5 5.8G 2500mW](https://oztronic.github.io/vtx-tables/model/jhemcu-vtx2w5-2500mw.html) — IRC Tramp · 5 bands · 40 channels · powers 25/400/800/1500/2500 mW
 - [JHEMCU VTX30-800](https://oztronic.github.io/vtx-tables/model/jhemcu-vtx30-800.html) — IRC Tramp · 5 bands · 40 channels · powers 25/100/200/400/800 mW
 
 **Matek**
 
 - [Matek VTX-1G3SE](https://oztronic.github.io/vtx-tables/model/matek-vtx-1g3se.html) — IRC Tramp · 2 bands · 16 channels · powers 25/200/800 mW
+
+**Peak**
+
+- [Peak THOR T35 3W](https://oztronic.github.io/vtx-tables/model/peak-thor-t35.html) — SmartAudio · 8 bands · 64 channels · powers 25/200/500/1000/3000 mW
+- [Peak THOR T78 3W](https://oztronic.github.io/vtx-tables/model/peak-thor-t78.html) — SmartAudio · 5 bands · 40 channels · powers 25/200/500/1000/3000 mW
 
 **RDQ (RaceDayQuads)**
 
@@ -81,10 +105,12 @@ Betaflight configurator.
 **RushFPV**
 
 - [Rush Max Solo XBAND 4.9G](https://oztronic.github.io/vtx-tables/model/rush-max-solo-xband.html) — IRC Tramp · 1 bands · 8 channels · powers 25/500/1000/2500 mW
+- [Rush Max Solo 5.8G](https://oztronic.github.io/vtx-tables/model/rush-max-solo-5-8g.html) — SmartAudio · 6 bands · 48 channels · powers 25/500/1000/2500 mW
 - [Rush Tank Mini](https://oztronic.github.io/vtx-tables/model/rush-tank-mini.html) — SmartAudio · 6 bands · 48 channels · powers 25/200/500/800 mW
 - [Rush Tank Solo](https://oztronic.github.io/vtx-tables/model/rush-tank-solo.html) — SmartAudio · 6 bands · 48 channels · powers 25/400/800/MAX mW
 - [Rush Tank Ultimate Mini](https://oztronic.github.io/vtx-tables/model/rush-tank-ultimate-mini.html) — SmartAudio · 6 bands · 48 channels · powers 25/200/500/800 mW
 - [Rush Tiny Tank](https://oztronic.github.io/vtx-tables/model/rush-tiny-tank.html) — SmartAudio · 5 bands · 40 channels · powers 25/100/200/350 mW
+- [RushFPV 5.8/4.9GHz Dual-Band 2.5W](https://oztronic.github.io/vtx-tables/model/rush-dual-band-2-5w.html) — IRC Tramp · 7 bands · 56 channels · powers 25/200/1000/2500 mW
 - [RushFPV 1.3GHz 4W VTX V2](https://oztronic.github.io/vtx-tables/model/rush-1-3g-4w-v2.html) — IRC Tramp · 2 bands · 16 channels · powers 25/200/1000/4000 mW
 - [RushFPV 3.3GHz 2W VTX (BAND-A)](https://oztronic.github.io/vtx-tables/model/rush-3-3g-2w.html) — IRC Tramp · 1 bands · 8 channels · powers 25/200/1000/2000 mW
 - [RushFPV 3.3GHz 4W VTX](https://oztronic.github.io/vtx-tables/model/rush-3-3g-4w.html) — IRC Tramp · 2 bands · 16 channels · powers 25/200/1000/4000 mW
@@ -116,6 +142,9 @@ Betaflight configurator.
 
 
 All tables verified on 2026-12-28.
+Update 2027-01-01: 14 models added, each verified against two
+independent sources (the vtx-tables.vercel.app table cross-checked
+with the manufacturer’s file, manual or product page).
 
 ## How verification works
 

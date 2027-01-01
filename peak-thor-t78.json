@@ -1,0 +1,105 @@
+{
+    "description": "Betaflight VTX Config file for Peak THOR T78 3W",
+    "version": "1.0",
+    "vtx_table": {
+        "bands_list": [
+            {
+                "name": "BOSCAM_A",
+                "letter": "A",
+                "is_factory_band": true,
+                "frequencies": [
+                    7200,
+                    7220,
+                    7240,
+                    7260,
+                    7280,
+                    7300,
+                    7320,
+                    7340
+                ]
+            },
+            {
+                "name": "BOSCAM_B",
+                "letter": "B",
+                "is_factory_band": true,
+                "frequencies": [
+                    7360,
+                    7380,
+                    7400,
+                    7420,
+                    7440,
+                    7460,
+                    7480,
+                    7500
+                ]
+            },
+            {
+                "name": "BOSCAM_E",
+                "letter": "E",
+                "is_factory_band": true,
+                "frequencies": [
+                    7520,
+                    7540,
+                    7560,
+                    7580,
+                    7600,
+                    7620,
+                    7640,
+                    7680
+                ]
+            },
+            {
+                "name": "FATSHARK",
+                "letter": "F",
+                "is_factory_band": true,
+                "frequencies": [
+                    7700,
+                    7720,
+                    7740,
+                    7760,
+                    7780,
+                    7800,
+                    7820,
+                    7840
+                ]
+            },
+            {
+                "name": "RACEBAND",
+                "letter": "R",
+                "is_factory_band": true,
+                "frequencies": [
+                    7860,
+                    7880,
+                    7900,
+                    7920,
+                    7940,
+                    7960,
+                    7980,
+                    8000
+                ]
+            }
+        ],
+        "powerlevels_list": [
+            {
+                "value": 0,
+                "label": "25"
+            },
+            {
+                "value": 1,
+                "label": "200"
+            },
+            {
+                "value": 2,
+                "label": "500"
+            },
+            {
+                "value": 3,
+                "label": "1W"
+            },
+            {
+                "value": 4,
+                "label": "3W"
+            }
+        ]
+    }
+}

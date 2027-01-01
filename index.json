@@ -767,5 +767,265 @@
   "source": "Siatka: plik producenta (download.foxeer.com, profil LX A/B/E/F/R/H/L/X) zgodny cyfra w cyfre z wydrukiem manuala i zestawieniem fpv-db. Moce: specyfikacja producenta (SKU MR1841) i manual podaja drabinke 1/2.5/5/7.5/10 W; plik JSON producenta ma na pierwszym stopniu bledna etykiete „500” i wartosci z szablonu (25/100/200/400/600) - w naszym pliku wpisane sa wartosci ze specyfikacji. Nadajnik ma 10 pasm (80 kanalow); plik zawiera profil LX z pasmem 4,9 GHz (limit 64 kanalow Betaflight), pelna lista 10 pasm na stronie modelu. Model dodany decyzja wlasciciela bazy (moc powyzej 5000 mW, jak GEPRC MATEN 10W PRO)",
   "status": "zweryfikowana",
   "verified": "2026-12-28"
+ },
+ {
+  "id": "akk-fx2-dominator",
+  "model": "AKK FX2 Dominator",
+  "manufacturer": "AKK",
+  "protocol": "SmartAudio",
+  "file": "akk-fx2-dominator.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   250,
+   500,
+   1000,
+   2000
+  ],
+  "source": "oficjalny dokument producenta „AKK VTX Tables\" (akktek.com) zgodny cyfra w cyfrę z tabelą vtx-tables.vercel.app",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "akk-ultra-long-range",
+  "model": "AKK Ultra Long Range",
+  "manufacturer": "AKK",
+  "protocol": "SmartAudio",
+  "file": "akk-ultra-long-range.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   250,
+   500,
+   1000,
+   2000,
+   3000
+  ],
+  "source": "oficjalny dokument producenta „AKK VTX Tables\" (akktek.com) zgodny co do częstotliwości i poziomów mocy z tabelą vtx-tables.vercel.app (wariant 5.8)",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "axisflying-terk-5-8g-3w",
+  "model": "Axisflying TERK 5.8G 3W VTX",
+  "manufacturer": "Axisflying",
+  "protocol": "IRC Tramp",
+  "file": "axisflying-terk-5-8g-3w.json",
+  "bands": 7,
+  "channels": 56,
+  "powers_mw": [
+   25,
+   400,
+   600,
+   1600,
+   3000
+  ],
+  "source": "oficjalny manual producenta (TERKVTX58G3W.pdf, axisflying.com) zgodny z tabelą fpv-db.com; w tabeli vtx-tables.vercel.app literówka 5999 zamiast 5809 w paśmie B",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "dec1-vtx-d1",
+  "model": "DEC1 VTX D1 2.5W",
+  "manufacturer": "DEC1",
+  "protocol": "SmartAudio",
+  "file": "dec1-vtx-d1.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   500,
+   1000,
+   2500
+  ],
+  "source": "karta produktu producenta z plikami tabel (603700fpv.com.ua) zgodna z tabelą sklepu flymod.net i vtx-tables.vercel.app — łącznie z kanałem 5999 MHz w paśmie B i pasmem S, które producent publikuje właśnie w tej postaci",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "foxeer-reaper-extreme-v2",
+  "model": "Foxeer Reaper Extreme V2 2.5W 5.8GHz",
+  "manufacturer": "Foxeer",
+  "protocol": "IRC Tramp",
+  "file": "foxeer-reaper-extreme-v2.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   200,
+   500,
+   1500,
+   2500
+  ],
+  "source": "oficjalny plik producenta Foxeer (download.foxeer.com, FOXeER Reaper Extreme V2 2.5W VTX Frequency Table) zgodny cyfra w cyfrę z tabelą vtx-tables.vercel.app (wariant „5.8 v2\")",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "foxeer-reaper-infinity-5w",
+  "model": "Foxeer Reaper Infinity 5W 5.8GHz 40CH",
+  "manufacturer": "Foxeer",
+  "protocol": "IRC Tramp",
+  "file": "foxeer-reaper-infinity-5w.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   50,
+   500,
+   1000,
+   2500,
+   5000
+  ],
+  "source": "oficjalny plik producenta Foxeer (download.foxeer.com, Foxeer 5W Infinity Reaper VTX Table) zgodny cyfra w cyfrę z tabelą vtx-tables.vercel.app",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "geprc-maten-5-8g-2-5w-pro",
+  "model": "GEPRC MATEN 5.8G 2.5W VTX PRO",
+  "manufacturer": "GEPRC",
+  "protocol": "IRC Tramp",
+  "file": "geprc-maten-5-8g-2-5w-pro.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   200,
+   600,
+   1600,
+   2500
+  ],
+  "source": "oficjalny plik producenta GEPRC (geprc.com, MATEN-5.8G-2.5W-VTX-PRO-IRC-Tramp.txt) zgodny z tabelą fpv-db.com; w tabeli vtx-tables.vercel.app literówka 5548 zamiast 5546 w paśmie O",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "iflight-blitz-whoop-5-8g-2-5w",
+  "model": "iFlight BLITZ Whoop 5.8G 2.5W VTX",
+  "manufacturer": "iFlight",
+  "protocol": "IRC Tramp",
+  "file": "iflight-blitz-whoop-5-8g-2-5w.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   400,
+   1000,
+   2500
+  ],
+  "source": "oficjalny plik producenta iFlight (shop.iflight.com, BLITZ Whoop 5.8G 2.5W VTX (US).json) zgodny cyfra w cyfrę z tabelą vtx-tables.vercel.app",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "jaribel-4-9g-1600",
+  "model": "Jaribel 4.9G VTX 1600",
+  "manufacturer": "Jaribel",
+  "protocol": "IRC Tramp",
+  "file": "jaribel-4-9g-1600.json",
+  "bands": 1,
+  "channels": 8,
+  "powers_mw": [
+   25,
+   400,
+   800,
+   1600
+  ],
+  "source": "oficjalny sklep producenta jaribel.net (wiersz pasma X w tabelach nadajników 4,9 GHz producenta) oraz specyfikacja modelu w sklepie flymod.net, zgodne z tabelą vtx-tables.vercel.app",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "jhemcu-vtx2w5-2500mw",
+  "model": "JHEMCU VTX2W5 5.8G 2500mW",
+  "manufacturer": "JHEMCU",
+  "protocol": "IRC Tramp",
+  "file": "jhemcu-vtx2w5-2500mw.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   400,
+   800,
+   1500,
+   2500
+  ],
+  "source": "oficjalne repo producenta github.com/jhemcu/FC-ESC-Firmware (plik JHEMCU VTX2W5.json); tabela vtx-tables.vercel.app zgodna poza literówką 5999 zamiast 5809 w paśmie B i błędną deklaracją liczby pasm (6 zamiast 5)",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "peak-thor-t35",
+  "model": "Peak THOR T35 3W",
+  "manufacturer": "Peak",
+  "protocol": "SmartAudio",
+  "file": "peak-thor-t35.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   200,
+   500,
+   1000,
+   3000
+  ],
+  "source": "oficjalna karta produktu producenta Kimpok (kimpok.com) zgodna cyfra w cyfrę z tabelą vtx-tables.vercel.app",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "peak-thor-t78",
+  "model": "Peak THOR T78 3W",
+  "manufacturer": "Peak",
+  "protocol": "SmartAudio",
+  "file": "peak-thor-t78.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   200,
+   500,
+   1000,
+   3000
+  ],
+  "source": "oficjalna karta produktu producenta Kimpok (kimpok.com) zgodna z tabelą vtx-tables.vercel.app po przeskalowaniu zapisu częstotliwości do pełnych MHz",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "rush-dual-band-2-5w",
+  "model": "RushFPV 5.8/4.9GHz Dual-Band 2.5W",
+  "manufacturer": "RushFPV",
+  "protocol": "IRC Tramp",
+  "file": "rush-dual-band-2-5w.json",
+  "bands": 7,
+  "channels": 56,
+  "powers_mw": [
+   25,
+   200,
+   1000,
+   2500
+  ],
+  "source": "plik producenta RushFPV (folder VTX Table na Google Drive producenta, odczyt fpv-db.com) zgodny co do częstotliwości i wartości mocy z tabelą vtx-tables.vercel.app; etykiety mocy w czytelnej postaci (25/200/1W/2W5) zamiast fabrycznych PA1–PA4 z pliku producenta",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "rush-max-solo-5-8g",
+  "model": "Rush Max Solo 5.8G",
+  "manufacturer": "RushFPV",
+  "protocol": "SmartAudio",
+  "file": "rush-max-solo-5-8g.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   500,
+   1000,
+   2500
+  ],
+  "source": "manual producenta RushFPV (tabela wariantu 48CH) oraz oficjalny preset Betaflight (firmware-presets, rush_sa2.1_vtx_tables.txt — wariant 48CH); w tabeli vtx-tables.vercel.app literówka 5999 zamiast 5809 w paśmie B",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
  }
 ]
