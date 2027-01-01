@@ -1046,5 +1046,327 @@
   "source": "oficjalne repo producenta github.com/BCUBE-RC/VTX800 (plik VTX800.json, tag v1.0) zgodne cyfra w cyfrę ze zrzutem tabeli z oferty AliExpress; protokół IRC Tramp wg instrukcji producenta",
   "status": "zweryfikowana",
   "verified": "2027-01-01"
+ },
+ {
+  "id": "foxeer-reaper-extreme-3w-v2",
+  "model": "Foxeer Reaper Extreme 3W V2",
+  "manufacturer": "Foxeer",
+  "protocol": "IRC Tramp",
+  "file": "foxeer-reaper-extreme-3w-v2.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   200,
+   500,
+   1500,
+   3000
+  ],
+  "source": "Tabela Betaflight z oficjalnego pliku JSON Foxeera (wariant 8 pasm A B E F R H L X dla wersji 80CH) zweryfikowana cyfra w cyfrę z niezależną bazą fpv-db.com oraz siatką częstotliwości na stronie produktu producenta; moce 25/200/500 mW/1,5 W/3 W, sterowanie IRC Tramp.",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "geprc-maten-5-8g-3w-pro-v2",
+  "model": "GEPRC MATEN 5.8G 3W VTX PRO V2",
+  "manufacturer": "GEPRC",
+  "protocol": "IRC Tramp",
+  "file": "geprc-maten-5-8g-3w-pro-v2.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   200,
+   600,
+   1600,
+   "MAX"
+  ],
+  "source": "Tabela Betaflight (IRC Tramp) potwierdzona w oficjalnym dumpie CLI GEPRC dla wersji V2 (plik 104CH) oraz niezależnie na fpv-db.com; sklep BZB UAS publikuje zgodną tabelę częstotliwości 13 pasm i te same moce. 8 pasm po 8 kanałów, wszystkie oznaczone CUSTOM, 5 poziomów mocy 25/200/600/1600/3000 mW (etykiety 25, 200, 600, 1W6, MAX). Wersja V2 obsługuje 104 kanały — pasma H, X, J, K i Z GEPRC podaje w pliku jako zakomentowane zamienniki pasma O.",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "betafpv-a02",
+  "model": "BetaFPV A02 VTX",
+  "manufacturer": "BetaFPV",
+  "protocol": "SmartAudio",
+  "file": "betafpv-a02.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   200,
+   500,
+   800
+  ],
+  "source": "Producent BetaFPV (plik CLI A02.txt w support BetaFPV) zgodny z niezależną tabelą Oscar Liang; fpv-db powtarza tabelę producenta 1:1.",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01",
+  "manual": "https://support.betafpv.com/hc/en-us/articles/4410949062809-CLI-for-VTX"
+ },
+ {
+  "id": "tbs-unify-pro-5g8-hv",
+  "model": "TBS Unify Pro 5G8 HV",
+  "manufacturer": "TBS Team Blacksheep",
+  "protocol": "SmartAudio",
+  "file": "tbs-unify-pro-5g8-hv.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   200,
+   500,
+   800
+  ],
+  "source": "Tabela producenta TBS (plik vtx-table-for-betaflight.txt, SmartAudio 2.0) potwierdzona niezależnie przez fpv-db oraz manual TBS Unify Pro 5G8 HV: 5 pasm fabrycznych po 8 kanałów, moce 25/200/500/800 mW (powervalues 0/1/2/3).",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01",
+  "manual": "https://www.team-blacksheep.com/tbs-unify-pro-5g8-manual.pdf"
+ },
+ {
+  "id": "happymodel-ovx306",
+  "model": "Happymodel OVX306",
+  "manufacturer": "Happymodel",
+  "protocol": "SmartAudio",
+  "file": "happymodel-ovx306.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   0,
+   "RCE",
+   25,
+   100,
+   400
+  ],
+  "source": "Producent Happymodel (oficjalny wpis OVX306, tabela pod nagłówkiem SMARTAUDIO) zgodny 1:1 ze sklepem CubeFPV publikującym pełną tabelę oraz z fpv-db.",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01",
+  "manual": "https://www.happymodel.cn/index.php/2022/02/25/happymodel-ovx306-openvtx-5-8g-48ch-400mw-vtx-replacement-of-whoop_vtx/"
+ },
+ {
+  "id": "foxeer-reaper-nano-v2",
+  "model": "Foxeer Reaper Nano V2",
+  "manufacturer": "Foxeer",
+  "protocol": "IRC Tramp",
+  "file": "foxeer-reaper-nano-v2.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   100,
+   200,
+   350
+  ],
+  "source": "Tabela Betaflight z oficjalnego pliku JSON Foxeera (8 pasm, bez pasma O usuniętego przez samego producenta z powodu limitu 64 kanałów) zweryfikowana cyfra w cyfrę z niezależną bazą fpv-db.com i siatką na stronie produktu producenta; moce 25/100/200/350 mW, sterowanie IRC Tramp.",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "geprc-maten-5-8g-5w-pro",
+  "model": "GEPRC MATEN 5.8G 5W VTX PRO",
+  "manufacturer": "GEPRC",
+  "protocol": "IRC Tramp",
+  "file": "geprc-maten-5-8g-5w-pro.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   300,
+   600,
+   1600,
+   3000,
+   5000
+  ],
+  "source": "Tabela Betaflight (IRC Tramp) potwierdzona w oficjalnym dumpie CLI GEPRC oraz niezależnie na fpv-db.com i w sklepie BZB UAS, który publikuje identyczną, pełną tabelę CLI. 8 pasm po 8 kanałów, wszystkie oznaczone CUSTOM, 5 poziomów mocy 300/600/1600/3000/5000 mW (etykiety 300, 600, 1W6, 3W, 5W).",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01",
+  "manual": "https://geprc.com/wp-content/uploads/2026/11/MATEN-5.8G-5W-VTX-PRO-Manual-V2.0.pdf"
+ },
+ {
+  "id": "geprc-maten-5-8g-3w-pro",
+  "model": "GEPRC MATEN 5.8G 3W VTX PRO",
+  "manufacturer": "GEPRC",
+  "protocol": "IRC Tramp",
+  "file": "geprc-maten-5-8g-3w-pro.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   200,
+   600,
+   1600,
+   "MAX"
+  ],
+  "source": "Tabela Betaflight (IRC Tramp) wersji V1 (80 kanałów) potwierdzona w oficjalnym dumpie CLI GEPRC z 2025/07 oraz niezależnie na fpv-db.com. 8 pasm po 8 kanałów, wszystkie oznaczone CUSTOM, 5 poziomów mocy 25/200/600/1600/3000 mW (etykiety 25, 200, 600, 1W6, MAX). Poza główną ósemką plik V1 podaje tylko pasma H i X jako zakomentowane zamienniki pasma O — tym różni się od pliku V2 (104 kanały, pasma H, X, J, K, Z).",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "geprc-maten-5-8g-4w-pro",
+  "model": "GEPRC MATEN 5.8G 4W VTX PRO",
+  "manufacturer": "GEPRC",
+  "protocol": "IRC Tramp",
+  "file": "geprc-maten-5-8g-4w-pro.json",
+  "bands": 8,
+  "channels": 64,
+  "powers_mw": [
+   25,
+   200,
+   1600,
+   "MAX"
+  ],
+  "source": "Tabela Betaflight (IRC Tramp) potwierdzona w oficjalnym dumpie CLI GEPRC oraz niezależnie na fpv-db.com. 8 pasm po 8 kanałów, wszystkie oznaczone CUSTOM, 4 poziomy mocy 25/200/1600/4000 mW (etykiety 25, 200, 1W6, MAX).",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "iflight-blitz-5-8g-1-6w",
+  "model": "iFlight BLITZ 5.8G 1.6W VTX",
+  "manufacturer": "iFlight",
+  "protocol": "IRC Tramp",
+  "file": "iflight-blitz-5-8g-1-6w.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   400,
+   800,
+   1600
+  ],
+  "source": "Manual producenta iFlight (shop.iflight.com, BLITZ 1.6W VTX Instructions) oraz fpv-db.com - tabela Betaflight skopiowana z pliku producenta; siatka częstotliwości zgodna także z manuals.plus i manualem Rotoramy.",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01",
+  "manual": "https://shop.iflight.com/index.php?route=product/product/download&download_id=244"
+ },
+ {
+  "id": "iflight-blitz-whoop-1-6w",
+  "model": "iFlight BLITZ Whoop 1.6W VTX",
+  "manufacturer": "iFlight",
+  "protocol": "IRC Tramp",
+  "file": "iflight-blitz-whoop-1-6w.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   400,
+   800,
+   1600
+  ],
+  "source": "Manual producenta iFlight (shop.iflight.com, B013728 BLITZ Whoop 1.6W VTX Instructions) oraz fpv-db.com; siatkę 6 pasm potwierdza manual EN w Rotorama.",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01",
+  "manual": "https://shop.iflight.com/index.php?route=product/product/download&download_id=503"
+ },
+ {
+  "id": "jhemcu-tran-3016w",
+  "model": "JHEMCU RuiBet Tran-3016W",
+  "manufacturer": "JHEMCU",
+  "protocol": "IRC Tramp",
+  "file": "jhemcu-tran-3016w.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   200,
+   400,
+   800,
+   "MAX"
+  ],
+  "source": "Pełna tabela CLI na vtx.p12s.ru oraz tabela kanałów i mocy na rcdrone.top (z odnośnikiem do tabeli JSON producenta na GitHubie); specyfikacja producenta JHEMCU potwierdza moce i IRC Tramp.",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
+ },
+ {
+  "id": "rush-tank-plus",
+  "model": "Rush Tank Plus",
+  "manufacturer": "RushFPV",
+  "protocol": "SmartAudio",
+  "file": "rush-tank-plus.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   25,
+   200,
+   500,
+   800
+  ],
+  "source": "oficjalny plik producenta RUSH_TANK_ULTIMATE_PLUS_SA2.1_37CH.json (folder Google Drive RushFPV linkowany z Download Center rushfpv.net, przytoczony na fpv-db.com) zgodny cyfra w cyfrę z presetem Betaflight Rush SA2.1 (opcja Tank Ultimate Plus/Mini/II, wersja 37CH)",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01",
+  "manual": "https://myosuploads3.banggood.com/products/20190920/20190920030040RushTankManual_watermark.pdf"
+ },
+ {
+  "id": "rush-tank-ii-ultimate",
+  "model": "Rush Tank II Ultimate",
+  "manufacturer": "RushFPV",
+  "protocol": "SmartAudio",
+  "file": "rush-tank-ii-ultimate.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   200,
+   500,
+   800
+  ],
+  "source": "oficjalny plik producenta RUSH_TANK_ULTIMATE_II_SA2.1_48CH.json (folder Google Drive RushFPV linkowany z Download Center rushfpv.net, przytoczony na fpv-db.com) zgodny cyfra w cyfrę z presetem Betaflight Rush SA2.1 po wybraniu opcji 48CH (opcja mocy Tank Ultimate Plus/Mini/II)",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01",
+  "manual": "https://myosuploads3.banggood.com/products/20190920/20190920030040RushTankManual_watermark.pdf"
+ },
+ {
+  "id": "foxeer-reaper-3-3g-4w",
+  "model": "Foxeer Reaper 3.3G 4W",
+  "manufacturer": "Foxeer",
+  "protocol": "IRC Tramp",
+  "file": "foxeer-reaper-3-3g-4w.json",
+  "bands": 5,
+  "channels": 40,
+  "powers_mw": [
+   250,
+   500,
+   1000,
+   2000,
+   4000
+  ],
+  "source": "Tabela Betaflight z oficjalnego pliku JSON Foxeera zweryfikowana cyfra w cyfrę ze stroną produktu i manualem producenta oraz niezależną bazą fpv-db.com; 5 pasm A–E (3170–3630 MHz), moce 250/500 mW/1 W/2 W/4 W, sterowanie IRC Tramp.",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01",
+  "manual": "https://download.foxeer.com/Reaper_4W_3.3G_VTX_Manual.pdf"
+ },
+ {
+  "id": "ft-vtx-3-3g-4w",
+  "model": "FT VTX 3.3GHz 4W",
+  "manufacturer": "FT Systems",
+  "protocol": "IRC Tramp",
+  "file": "ft-vtx-3-3g-4w.json",
+  "bands": 2,
+  "channels": 16,
+  "powers_mw": [
+   0,
+   25,
+   2000,
+   4000
+  ],
+  "source": "Plik ustawień producenta FT Systems (FT-VTX-3D3.zip z 'FT VTX 3D3.json', link 'Settings File' na stronie produktu) oraz fpv-db.com; częstotliwości zgodne z manualem producenta FT_VTX_3.3-GHZ.pdf str. 4.",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01",
+  "manual": "https://ft.systems/wp-content/uploads/2025/08/FT_VTX_3.3-GHZ.pdf"
+ },
+ {
+  "id": "ft-vtx-5-8g-4w-96ch",
+  "model": "FT VTX 5.8GHz 4W 96CH",
+  "manufacturer": "FT Systems",
+  "protocol": "IRC Tramp",
+  "file": "ft-vtx-5-8g-4w-96ch.json",
+  "bands": 6,
+  "channels": 48,
+  "powers_mw": [
+   25,
+   2000,
+   4000
+  ],
+  "source": "Plik ustawień producenta FT Systems (VTX-5D8-CLI-2.zip, '5D8 CLI A-D bands.txt', link 'Settings File' na stronie produktu) oraz fpv-db.com; komórki zgodne z manualem producenta FT_VTX_4.9-6-GHZ.pdf str. 4.",
+  "status": "zweryfikowana",
+  "verified": "2027-01-01"
  }
 ]

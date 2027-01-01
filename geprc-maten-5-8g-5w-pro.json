@@ -1,0 +1,150 @@
+{
+    "description": "Betaflight VTX Config file for GEPRC MATEN 5.8G 5W VTX PRO",
+    "version": "1.0",
+    "vtx_table": {
+        "bands_list": [
+            {
+                "name": "BOSCAM_A",
+                "letter": "A",
+                "is_factory_band": false,
+                "frequencies": [
+                    5865,
+                    5845,
+                    5825,
+                    5805,
+                    5785,
+                    5765,
+                    5745,
+                    5725
+                ]
+            },
+            {
+                "name": "BOSCAM_B",
+                "letter": "B",
+                "is_factory_band": false,
+                "frequencies": [
+                    5733,
+                    5752,
+                    5771,
+                    5790,
+                    5809,
+                    5828,
+                    5847,
+                    5866
+                ]
+            },
+            {
+                "name": "BOSCAM_E",
+                "letter": "E",
+                "is_factory_band": false,
+                "frequencies": [
+                    5705,
+                    5685,
+                    5665,
+                    5645,
+                    5885,
+                    5905,
+                    5925,
+                    5945
+                ]
+            },
+            {
+                "name": "FATSHARK",
+                "letter": "F",
+                "is_factory_band": false,
+                "frequencies": [
+                    5740,
+                    5760,
+                    5780,
+                    5800,
+                    5820,
+                    5840,
+                    5860,
+                    5880
+                ]
+            },
+            {
+                "name": "RACEBAND",
+                "letter": "R",
+                "is_factory_band": false,
+                "frequencies": [
+                    5658,
+                    5695,
+                    5732,
+                    5769,
+                    5806,
+                    5843,
+                    5880,
+                    5917
+                ]
+            },
+            {
+                "name": "BAND_L",
+                "letter": "L",
+                "is_factory_band": false,
+                "frequencies": [
+                    5362,
+                    5399,
+                    5436,
+                    5473,
+                    5510,
+                    5547,
+                    5584,
+                    5621
+                ]
+            },
+            {
+                "name": "BAND_U",
+                "letter": "U",
+                "is_factory_band": false,
+                "frequencies": [
+                    5325,
+                    5348,
+                    5366,
+                    5384,
+                    5402,
+                    5420,
+                    5438,
+                    5456
+                ]
+            },
+            {
+                "name": "BAND_O",
+                "letter": "O",
+                "is_factory_band": false,
+                "frequencies": [
+                    5474,
+                    5492,
+                    5510,
+                    5528,
+                    5546,
+                    5564,
+                    5582,
+                    5600
+                ]
+            }
+        ],
+        "powerlevels_list": [
+            {
+                "value": 300,
+                "label": "300"
+            },
+            {
+                "value": 600,
+                "label": "600"
+            },
+            {
+                "value": 1600,
+                "label": "1W6"
+            },
+            {
+                "value": 3000,
+                "label": "3W"
+            },
+            {
+                "value": 5000,
+                "label": "5W"
+            }
+        ]
+    }
+}
