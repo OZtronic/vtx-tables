@@ -7,5 +7,16 @@
       "en": "No SmartAudio or IRC Tramp protocol — channels and power are set with DIP switches and a button on the transmitter, so there is no table Betaflight could load.",
       "de": "Kein SmartAudio- und kein IRC-Tramp-Protokoll — Kanäle und Leistung werden per DIP-Schalter und Taste am Sender eingestellt, daher gibt es keine Tabelle, die Betaflight laden könnte."
     }
+  },
+  {
+    "firma": "FuriousFPV",
+    "model": "Stealth Long Range 2.4GHz",
+    "pasmo": 2400,
+    "manual": "https://img.banggood.com/file/products/20180720043731UsermanualStealthLongRange2.4GHz.pdf",
+    "powod": {
+      "pl": "Brak protokołu SmartAudio i IRC Tramp — producent zapowiadał sterowanie z kontrolera lotu własnym protokołem FuriousFPV (w instrukcji: „release soon”), który nigdy nie stał się standardem Betaflight, więc nie istnieje tabela, którą Betaflight mógłby wgrać. Kanał i moc ustawia się przyciskiem i diodą RGB na nadajniku. Według instrukcji producenta: 2 pasma × 8 kanałów, 2370–2510 MHz, moce 25/200/500/800 mW.",
+      "en": "No SmartAudio or IRC Tramp protocol — the manufacturer announced flight-controller control via its own FuriousFPV protocol (manual: “release soon”), which never became a Betaflight standard, so there is no table Betaflight could load. Channel and power are set with a button and the RGB LED on the transmitter. Per the manufacturer's manual: 2 bands × 8 channels, 2370–2510 MHz, power levels 25/200/500/800 mW.",
+      "de": "Kein SmartAudio- und kein IRC-Tramp-Protokoll — der Hersteller kündigte die Steuerung über den Flugcontroller mit seinem eigenen FuriousFPV-Protokoll an (Handbuch: „release soon“), das nie zum Betaflight-Standard wurde; daher gibt es keine Tabelle, die Betaflight laden könnte. Kanal und Leistung werden per Taste und RGB-LED am Sender eingestellt. Laut Herstellerhandbuch: 2 Bänder × 8 Kanäle, 2370–2510 MHz, Leistungen 25/200/500/800 mW."
+    }
   }
 ]

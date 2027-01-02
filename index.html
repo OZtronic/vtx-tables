@@ -1918,6 +1918,13 @@ footer{max-width:860px;margin:0 auto;padding:0 12px 26px;text-align:center;color
 <div class="chips"><span class="chip"><b>25 mW</b></span><span class="chip"><b>200 mW</b></span><span class="chip"><b>1 mW</b></span><span class="chip"><b>4 mW</b></span></div>
 <p class="statlinks"><a class="dbtn" href="rush-3-3g-4w.json" download="rush-3-3g-4w.json">Pobierz plik JSON</a> <a href="model/rush-3-3g-4w.html">Strona modelu: RushFPV 3.3GHz 4W VTX</a></p>
 </div>
+<div class="pasmo">2.4 GHz</div>
+<div class="firma">FuriousFPV</div>
+<div class="statmodel">
+<h3>Stealth Long Range 2.4GHz</h3>
+<p style="margin:6px 0"><b>Brak wsparcia dla tabel Betaflight</b></p>
+<p style="margin:6px 0;line-height:1.5">Brak protokołu SmartAudio i IRC Tramp — producent zapowiadał sterowanie z kontrolera lotu własnym protokołem FuriousFPV (w instrukcji: „release soon”), który nigdy nie stał się standardem Betaflight, więc nie istnieje tabela, którą Betaflight mógłby wgrać. Kanał i moc ustawia się przyciskiem i diodą RGB na nadajniku. Według instrukcji producenta: 2 pasma × 8 kanałów, 2370–2510 MHz, moce 25/200/500/800 mW.</p>
+</div>
 <div class="pasmo">1.2 GHz</div>
 <div class="firma">FT Systems</div>
 <div class="statmodel">
@@ -2133,12 +2140,20 @@ function rysujListe(){
     bwPas.push(b);
   });
   if(bwPas.length){
-    // Modele bez tabeli nie maja zakresu czestotliwosci — trafiaja do sekcji 5.8 GHz
-    // (jedyny taki wpis, TS832, to nadajnik 5.8 GHz; inny przypadek wymagalby znacznika pasma w bez-wsparcia.json).
-    var klucze0=Object.keys(sekcje);
-    var cel=sekcje[5800]||(klucze0.length?sekcje[Math.max.apply(null,klucze0)]:null);
-    if(!cel){cel=sekcje[5800]={etyk:'5.8 GHz',firmy:{}};}
-    bwPas.forEach(function(b){(cel.firmy[b.firma]=cel.firmy[b.firma]||[]).push({_bw:b});});
+    // Modele bez tabeli nie maja zakresu czestotliwosci — bez znacznika pasma trafiaja
+    // do sekcji 5.8 GHz (tak jest z TS832). Wpis ze znacznikiem "pasmo" w bez-wsparcia.json
+    // trafia do wlasnej sekcji (np. FuriousFPV Stealth 2.4 GHz do sekcji 2.4 GHz).
+    var etykP={433:'433 MHz',900:'900 MHz',1200:'1.2 GHz',2400:'2.4 GHz',3300:'3.3 GHz',4900:'4.9 GHz',5800:'5.8 GHz',6000:'6 GHz'};
+    bwPas.forEach(function(b){
+      var cel=null;
+      if(b.pasmo&&etykP[b.pasmo])cel=sekcje[b.pasmo]||(sekcje[b.pasmo]={etyk:etykP[b.pasmo],firmy:{}});
+      if(!cel){
+        var klucze0=Object.keys(sekcje);
+        cel=sekcje[5800]||(klucze0.length?sekcje[Math.max.apply(null,klucze0)]:null);
+        if(!cel)cel=sekcje[5800]={etyk:'5.8 GHz',firmy:{}};
+      }
+      (cel.firmy[b.firma]=cel.firmy[b.firma]||[]).push({_bw:b});
+    });
   }
   var klucze=Object.keys(sekcje).sort(function(a,b){return b-a;});
   var h='';
